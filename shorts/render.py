@@ -16,7 +16,8 @@ Scene kinds (vary them per video, YouTube penalises same-template spam):
              2-4 options <= 28 chars, question <= 90 chars, answer = 0-based index.
              Correct option is revealed ~60% through the scene, so ask in "say" then answer.
   photo    : {"query": "Steam Deck", "caption": "Valve's handheld"}
-             Real photo from Wikimedia Commons (query <= 60 chars, caption <= 40). Falls back to a
+             Real photos from Wikimedia Commons (query <= 60 chars, caption <= 40): up to 3
+             different shots of the query, cut every ~2s with varied pan/zoom. Falls back to a
              big-text scene if no licence-safe photo is found.
   clip     : {"query": "color cycling", "caption": "Water 'animates' by palette"}
              Short real video/animated GIF from Wikimedia Commons (plays up to 8s). Falls back to a
@@ -27,6 +28,9 @@ Scene kinds (vary them per video, YouTube penalises same-template spam):
   timeline : {"events": [{"year": "1998", "text": "First worm spreads"}, ...]}
              3-5 events top to bottom, year <= 10 chars, text <= 30 chars.
 Every scene also has "say": the narration.
+Drawn scenes (title/big/steps/versus/bars/quiz/timeline/notes) sit on a darkened real photo, not a
+synthetic gradient: optional "backdrop": "Nintendo 64" picks it, otherwise the nearest photo/clip/game
+query in the script is used (gradient only if nothing is found).
 """
 import functools
 import hashlib
@@ -154,16 +158,72 @@ class Renderer:
                     continue
                 sc = dict(sc, kind="photo")  # no clip found: try a still photo instead
             if sc.get("kind") == "photo":
-                hit = media.fetch(sc.get("query", ""))
-                if hit:
-                    self.photos[i] = Image.open(hit[0]).convert("RGB")
-                    self.credits.append(f'{sc["query"]}: {hit[1]}')
+                hits = media.fetch_many(sc.get("query", ""), 3)
+                ims = []
+                for path, credit in hits:
+                    try:
+                        ims.append(Image.open(path).convert("RGB"))
+                        line = f'{sc["query"]}: {credit}'
+                        if line not in self.credits:
+                            self.credits.append(line)
+                    except Exception:
+                        pass
+                if ims:
+                    self.photos[i] = ims
+        self.backdrops = self._load_backdrops() if width == W else {}
         self.bg_base = self._gradient()
         self.grid = self._grid()
         self.blobs = [(self.rng.random(), self.rng.random(), self.rng.uniform(0.15, 0.35),
                        self.rng.uniform(0.05, 0.12), self.rng.random() * 6.28) for _ in range(4)]
         self.particles = [(self.rng.random() * W, self.rng.random() * H, self.rng.uniform(10, 40),
                            self.rng.choice(glyphs)) for _ in range(28)]
+
+    MEDIA_KINDS = ("photo", "clip", "game")
+
+    def _load_backdrops(self):
+        """A darkened, softly blurred real photo behind each drawn scene (no synthetic look)."""
+        scenes = self.s.get("scenes", [])
+        cache, out = {}, {}
+        for i, sc in enumerate(scenes):
+            if sc.get("kind") in self.MEDIA_KINDS:
+                continue
+            q = sc.get("backdrop")
+            if not q:  # nearest media scene, looking back first then forward
+                order = list(range(i - 1, -1, -1)) + list(range(i + 1, len(scenes)))
+                q = next((scenes[j].get("query") for j in order
+                          if scenes[j].get("kind") in self.MEDIA_KINDS and scenes[j].get("query")), None)
+            if not q:
+                continue
+            if q not in cache:
+                hits = media.fetch_many(q, 3)
+                cache[q] = [h for h in hits]
+            hits = cache[q]
+            if not hits:
+                continue
+            path, credit = hits[i % len(hits)]  # different shot per scene where possible
+            try:
+                im = Image.open(path).convert("RGB")
+            except Exception:
+                continue
+            f = max(W * 1.12 / im.width, H * 1.12 / im.height)
+            im = im.resize((int(im.width * f) + 1, int(im.height * f) + 1), Image.LANCZOS)
+            im = im.filter(ImageFilter.GaussianBlur(5))
+            im = Image.blend(im, Image.new("RGB", im.size, (0, 0, 0)), 0.55)
+            out[i] = (im.convert("RGBA"), self.rng.random() * 6.28)
+            line = f"{q}: {credit}"
+            if line not in self.credits:
+                self.credits.append(line)
+        return out
+
+    def backdrop(self, idx, t):
+        bd = self.backdrops.get(idx)
+        if not bd:
+            return None
+        im, ang = bd
+        dx, dy = im.width - W, im.height - H
+        k = (math.sin(t * 0.18 + ang) + 1) / 2  # slow drift across the spare 12%
+        x, y = int(dx * k), int(dy * (1 - k))
+        return im.crop((x, y, x + W, y + H))
 
     # ---------- background ----------
     def _gradient(self):
@@ -284,16 +344,32 @@ class Renderer:
         self._show_media(frame, sc, p, dur, Image.open(files[i]).convert("RGBA"))
 
     def scene_photo(self, frame, sc, p, dur, idx=None):
-        im = self.photos.get(idx)
-        if im is None:  # no photo found: degrade to a big-text scene
+        ims = self.photos.get(idx)
+        if not ims:  # no photo found: degrade to a big-text scene
             return self.scene_big(frame, {"big": sc.get("caption", sc.get("query", ""))[:18],
                                           "sub": ""}, p, dur)
         _, _, pw, ph, _ = self._media_box()
-        z = 1.0 + 0.08 * p  # slow Ken Burns zoom
+        n = max(1, min(len(ims), int(dur // 1.8)))  # a new shot every ~2s
+        pos = p * n
+        k = min(int(pos), n - 1)
+        q = pos - k
+        im = ims[k % len(ims)]
+        r = random.Random(f"{self.s['id']}-{idx}-{k}")
+        z0, z1 = (1.0, 1.14) if r.random() < 0.6 else (1.14, 1.0)  # zoom in or out
+        ax, ay = r.uniform(0.2, 0.8), r.uniform(0.25, 0.75)        # where the move drifts to
+        z = z0 + (z1 - z0) * q
         sc_f = max(pw / im.width, ph / im.height) * z
-        rs = im.resize((int(im.width * sc_f), int(im.height * sc_f)), Image.BILINEAR)
-        l, t = (rs.width - pw) // 2, (rs.height - ph) // 2
-        self._show_media(frame, sc, p, dur, rs.crop((l, t, l + pw, t + ph)).convert("RGBA"))
+        rs = im.resize((int(im.width * sc_f) + 1, int(im.height * sc_f) + 1), Image.BILINEAR)
+        l = int((rs.width - pw) * (0.5 + (ax - 0.5) * q))
+        t = int((rs.height - ph) * (0.5 + (ay - 0.5) * q))
+        crop = rs.crop((l, t, l + pw, t + ph)).convert("RGBA")
+        if k > 0 and q < 0.12:  # quick dissolve from the previous shot
+            prev = ims[(k - 1) % len(ims)]
+            f2 = max(pw / prev.width, ph / prev.height) * 1.0
+            pr = prev.resize((int(prev.width * f2) + 1, int(prev.height * f2) + 1), Image.BILINEAR)
+            l2, t2 = (pr.width - pw) // 2, (pr.height - ph) // 2
+            crop = Image.blend(pr.crop((l2, t2, l2 + pw, t2 + ph)).convert("RGBA"), crop, q / 0.12)
+        self._show_media(frame, sc, 1.0 if k > 0 else p, dur, crop)
 
     def scene_title(self, frame, sc, p, dur):
         k = back_out(p * dur / 0.45)
@@ -779,7 +855,7 @@ class Renderer:
     def frame_at(self, t, timeline, words, total):
         """One portrait Short frame (RGBA) at time t."""
         idx = self.scene_index(t, timeline)
-        frame = self.background(t)
+        frame = self.backdrop(idx, t) or self.background(t)
         self.draw_scene(frame, idx, t, timeline)
         self.chrome(frame, t, total)  # after the scene so full-screen photos/clips keep the bar
         self.captions(frame, words, t)

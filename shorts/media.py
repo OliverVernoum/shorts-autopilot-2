@@ -41,7 +41,7 @@ def _strip(html):
     return re.sub(r"<[^>]+>", "", html or "").strip()
 
 
-def _search(query):
+def _search_all(query):
     params = {
         "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6,
         "gsrsearch": query, "gsrlimit": 12, "prop": "imageinfo",
@@ -49,6 +49,7 @@ def _search(query):
     }
     data = json.loads(_get(API + "?" + urllib.parse.urlencode(params)))
     pages = sorted(data.get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
+    hits = []
     for pg in pages:
         info = (pg.get("imageinfo") or [{}])[0]
         meta = info.get("extmetadata", {})
@@ -61,8 +62,13 @@ def _search(query):
             continue
         who = _strip(meta.get("Artist", {}).get("value", "")) or "Wikimedia Commons"
         credit = f"{who[:60]} / {lic} / Wikimedia Commons"
-        return info.get("thumburl") or info["url"], credit
-    return None
+        hits.append((info.get("thumburl") or info["url"], credit))
+    return hits
+
+
+def _search(query):
+    hits = _search_all(query)
+    return hits[0] if hits else None
 
 
 def fetch(query):
@@ -83,6 +89,32 @@ def fetch(query):
     except Exception as e:  # network or API trouble must never break a render
         print(f"[media] {query!r}: {e}")
         return None
+
+
+def fetch_many(query, n=3):
+    """-> up to n different licence-safe photos [(path, credit), ...] for one query. Never raises."""
+    try:
+        os.makedirs(CACHE, exist_ok=True)
+        key = "m" + hashlib.md5(query.lower().encode()).hexdigest()[:15]
+        meta = os.path.join(CACHE, key + ".json")
+        if os.path.exists(meta):
+            got = [tuple(x) for x in json.load(open(meta)) if os.path.exists(x[0])]
+            if got:
+                return got[:n]
+        got = []
+        for i, (url, credit) in enumerate(_search_all(query)[:n]):
+            path = os.path.join(CACHE, f"{key}_{i}.jpg")
+            try:
+                with open(path, "wb") as f:
+                    f.write(_get(url, 40))
+                got.append((path, credit))
+            except Exception as e:
+                print(f"[media] {query!r} #{i}: {e}")
+        json.dump(got, open(meta, "w"))
+        return got
+    except Exception as e:
+        print(f"[media] {query!r}: {e}")
+        return []
 
 
 VIDEO_MIME = {"video/webm", "application/ogg", "video/ogg", "video/mp4", "image/gif"}
