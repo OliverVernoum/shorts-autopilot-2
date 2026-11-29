@@ -9,7 +9,7 @@ chmod 600 "$K"
 SSH="ssh -i $K -o StrictHostKeyChecking=accept-new"
 ENV=""; for f in shorts.env "$HOME/.shorts.env"; do [ -f "$f" ] && { ENV="$f"; break; }; done
 [ -n "$ENV" ] || { echo "No shorts.env found - run: bash server/first-run.sh"; exit 1; }
-$SSH "$S" 'curl -fsSL https://raw.githubusercontent.com/OliverVernoum/shorts-autopilot-2/main/server/setup.sh | bash'
+$SSH "$S" 'curl -fsSL https://raw.githubusercontent.com/OliverVernoum/shorts-autopilot-2/main/server/setup.sh -o /tmp/setup.sh && bash /tmp/setup.sh < /dev/null'
 scp -i "$K" "$ENV" "$S:.shorts.env"
 $SSH "$S" 'chmod 600 ~/.shorts.env'
 echo

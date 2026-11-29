@@ -5,8 +5,9 @@ set -euo pipefail
 REPO=OliverVernoum/shorts-autopilot-2
 DIR="$HOME/shorts-autopilot-2"
 
-sudo apt-get update -q
-sudo apt-get install -y -q ffmpeg python3-venv git
+export DEBIAN_FRONTEND=noninteractive NEEDRESTART_MODE=a
+sudo -E apt-get update -q < /dev/null
+sudo -E apt-get install -y -q ffmpeg python3-venv git < /dev/null
 
 [ -d "$DIR" ] || git clone -q "https://github.com/$REPO.git" "$DIR"
 cd "$DIR"
