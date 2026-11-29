@@ -25,8 +25,7 @@ chmod +x server/tick.sh
 
 # schedule (server clock is UTC; tick.sh uses UTC itself either way)
 ( crontab -l 2>/dev/null | grep -v shorts-autopilot-2/server/tick.sh
-  echo "7 * * * * $DIR/server/tick.sh short >> $HOME/shorts-short.log 2>&1"
-  echo "37 * * * * $DIR/server/tick.sh long >> $HOME/shorts-long.log 2>&1" ) | crontab -
+  echo "7 * * * * $DIR/server/tick.sh batch >> $HOME/shorts-batch.log 2>&1" ) | crontab -
 
 touch "$HOME/.shorts.env"; chmod 600 "$HOME/.shorts.env"
 echo
@@ -34,4 +33,4 @@ echo "== Setup done. Two things left =="
 echo "1. Add this as a deploy key WITH write access at https://github.com/$REPO/settings/keys/new :"
 cat "$HOME/.ssh/shorts_deploy.pub"
 echo "2. Copy your shorts.env from the Mac to ~/.shorts.env on this server (see README)."
-echo "Then test:  $DIR/server/tick.sh test"
+echo "Then test:  $DIR/server/tick.sh test   (uploads run hourly: tick.sh batch)"
