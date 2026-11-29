@@ -67,6 +67,10 @@ case "$mode" in
     python -m shorts.dedupe 2>&1 | tee -a "$log"   # never re-upload what's already on a channel
     python -m shorts.run --batch 2>&1 | tee -a "$log"
     python -m shorts.instagram 2>&1 | tee -a "$log"
+    # what's popular right now, for the script writers, once a day
+    if [ "$(sed -n 1p .state/trends 2>/dev/null)" != "$today" ]; then
+      python -m shorts.trends 2>&1 | tee -a "$log" && echo "$today" > .state/trends
+    fi
     # viewer comments for the script writers, once a day
     if [ "$(sed -n 1p .state/comments 2>/dev/null)" != "$today" ]; then
       python -m shorts.comments 2>&1 | tee -a "$log" && echo "$today" > .state/comments
