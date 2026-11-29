@@ -1,11 +1,36 @@
+::warning::[cyber] REPEAT on YouTube: https://youtube.com/shorts/7rUjlpIDElY 'One line of text that can break a login page' repeats https://youtube.com/shorts/4uBEXb4sR9U - delete it in YouTube Studio
+::warning::[cyber] REPEAT on YouTube: https://youtube.com/shorts/B3wgEO9GIPk 'What a VPN hides from others, and what it doesn't' repeats https://youtube.com/shorts/EXW0nTx8f90 - delete it in YouTube Studio
+::warning::[cyber] REPEAT on YouTube: https://youtube.com/shorts/HCt-S7BFvAM 'Passkeys vs passwords: what actually changes?' repeats https://youtube.com/shorts/WC3wwGXUqh4 - delete it in YouTube Studio
+::warning::[cyber] REPEAT on YouTube: https://youtube.com/shorts/SlTtgcm3S0c 'Man-in-the-middle attacks in under a minute' repeats https://youtube.com/shorts/APjC1iCOI3U - delete it in YouTube Studio
+::warning::[cyber] REPEAT on YouTube: https://youtube.com/shorts/jJTfSJHslH4 'The 5 stages of a ransomware attack, and how to stop each' repeats https://youtube.com/shorts/fKP19_xSQZ0 - delete it in YouTube Studio
+::warning::[cyber] REPEAT on YouTube: https://youtube.com/shorts/nUuom7QoH_8 'How passwords actually get stolen — and the 4 habits that stop it' repeats https://youtube.com/shorts/9bNtOeEj6zc - delete it in YouTube Studio
+[cyber] 36 videos on the channel, titles saved to youtube_titles.txt
+::warning::[gaming] REPEAT on YouTube: https://youtube.com/shorts/4ZVtQMQma5E 'GTA VI: the 13-year wait, in one timeline' repeats https://youtube.com/shorts/QyV4CiN4e7E - delete it in YouTube Studio
+::warning::[gaming] REPEAT on YouTube: https://youtube.com/shorts/ZaKreSxk6Sk 'Pac-Man's ghosts aren't random. Each has a rule' repeats https://youtube.com/shorts/v7ctFYwg11o - delete it in YouTube Studio
+::warning::[gaming] REPEAT on YouTube: https://youtube.com/shorts/2C7EUqX4XM4 'Game Awards 2026: the six Game of the Year nominees' repeats https://youtube.com/shorts/cSJMONfvrpg - delete it in YouTube Studio
+::warning::[gaming] REPEAT on YouTube: https://youtube.com/shorts/XJisQewanhU 'How Ocarina of Time's lock-on button works' repeats https://youtube.com/shorts/TWBOnw_0P-I - delete it in YouTube Studio
+[gaming] 19 videos on the channel, titles saved to youtube_titles.txt
 [gaming] long-form queue empty, nothing to publish
 [cyber] long-form queue empty, nothing to publish
-[cyber] rendered 010-vpn-truth (46.6s)
-Uploading to channel: Plain Text Threats
-[cyber] uploaded **What a VPN hides from others, and what it doesn't** -> https://youtube.com/shorts/B3wgEO9GIPk (scheduled 2026-11-30T08:07:00Z)
-[cyber] rendered 011-mitm (47.9s)
-Uploading to channel: Plain Text Threats
-[cyber] uploaded **Man-in-the-middle attacks in under a minute** -> https://youtube.com/shorts/SlTtgcm3S0c (scheduled 2026-11-30T17:07:00Z)
-daily upload budget (6) used; next run carries on
-scheduled up to: {"long-cyber": "2026-11-27T15:07:00+00:00", "short-cyber": "2026-11-30T17:07:00+00:00", "short-gaming": "2026-11-30T19:07:00+00:00"}; uploads today 6/6
-run at 2026-11-29T11:10:51Z (batch)
+::warning::[gaming] only 3 scripts left in queue
+[media] video 'ytsearch1:Blue Scuti The First Time Somebody Has Ever Beat Tetris': w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+[gaming] rendered g008-tetris-level-29-kill-screen (46.3s)
+Uploading to channel: Boss Room Archive
+  88%
+[gaming] uploaded **Tetris' 'kill screen' wasn't the end after all** -> https://youtube.com/shorts/dOx3qrHumMA (scheduled 2026-12-01T10:07:00Z)
+::warning::[gaming] only 2 scripts left in queue
+[media] video 'ytsearch1:Super Mario 64 backwards long jump endless stairs': w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+[media] steam: no trailer found for 'Super Mario 64' (0 search hits)
+[gaming] rendered g009-mario-64-blj-explained (39.5s)
+Uploading to channel: Boss Room Archive
+[gaming] uploaded **Mario 64's backwards long jump, explained** -> https://youtube.com/shorts/99NAjkgLB8g (scheduled 2026-12-01T19:07:00Z)
+::warning::[cyber] queue empty, nothing to publish
+::warning::[gaming] only 1 scripts left in queue
+[media] video 'ytsearch1:Atari landfill dig Alamogordo 2014 E.T. cartridges unearthed': w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+[gaming] rendered g010-et-burial-myth-vs-fact (39.8s)
+Uploading to channel: Boss Room Archive
+[gaming] uploaded **The Atari E.T. burial: what was really in the ground** -> https://youtube.com/shorts/gPbJcskkghs (scheduled 2026-12-02T10:07:00Z)
+scheduled up to: {"long-cyber": "2026-11-27T15:07:00+00:00", "short-cyber": "2026-11-30T17:07:00+00:00", "short-gaming": "2026-12-02T10:07:00+00:00"}; uploads today 3/6
+::warning::[gaming] comments not fetched: HttpError: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/commentThreads?part=snippet&allThreadsRelatedToChannelId=UCqL1Y-01xuiKHaqKGaFMbQw&maxResults=100&order=time&textFormat=plainTex
+::warning::[cyber] comments not fetched: HttpError: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/commentThreads?part=snippet&allThreadsRelatedToChannelId=UCNVwgMHbfoPBbx3OwWz8w7g&maxResults=100&order=time&textFormat=plainTex
+run at 2026-11-29T12:18:31Z (batch)
