@@ -9,28 +9,11 @@
 ::warning::[gaming] REPEAT on YouTube: https://youtube.com/shorts/ZaKreSxk6Sk 'Pac-Man's ghosts aren't random. Each has a rule' repeats https://youtube.com/shorts/v7ctFYwg11o - delete it in YouTube Studio
 ::warning::[gaming] REPEAT on YouTube: https://youtube.com/shorts/2C7EUqX4XM4 'Game Awards 2026: the six Game of the Year nominees' repeats https://youtube.com/shorts/cSJMONfvrpg - delete it in YouTube Studio
 ::warning::[gaming] REPEAT on YouTube: https://youtube.com/shorts/XJisQewanhU 'How Ocarina of Time's lock-on button works' repeats https://youtube.com/shorts/TWBOnw_0P-I - delete it in YouTube Studio
-[gaming] 19 videos on the channel, titles saved to youtube_titles.txt
+[gaming] 22 videos on the channel, titles saved to youtube_titles.txt
 [gaming] long-form queue empty, nothing to publish
 [cyber] long-form queue empty, nothing to publish
-::warning::[gaming] only 3 scripts left in queue
-[media] video 'ytsearch1:Blue Scuti The First Time Somebody Has Ever Beat Tetris': w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
-[gaming] rendered g008-tetris-level-29-kill-screen (46.3s)
-Uploading to channel: Boss Room Archive
-  88%
-[gaming] uploaded **Tetris' 'kill screen' wasn't the end after all** -> https://youtube.com/shorts/dOx3qrHumMA (scheduled 2026-12-01T10:07:00Z)
-::warning::[gaming] only 2 scripts left in queue
-[media] video 'ytsearch1:Super Mario 64 backwards long jump endless stairs': w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
-[media] steam: no trailer found for 'Super Mario 64' (0 search hits)
-[gaming] rendered g009-mario-64-blj-explained (39.5s)
-Uploading to channel: Boss Room Archive
-[gaming] uploaded **Mario 64's backwards long jump, explained** -> https://youtube.com/shorts/99NAjkgLB8g (scheduled 2026-12-01T19:07:00Z)
 ::warning::[cyber] queue empty, nothing to publish
-::warning::[gaming] only 1 scripts left in queue
-[media] video 'ytsearch1:Atari landfill dig Alamogordo 2014 E.T. cartridges unearthed': w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
-[gaming] rendered g010-et-burial-myth-vs-fact (39.8s)
-Uploading to channel: Boss Room Archive
-[gaming] uploaded **The Atari E.T. burial: what was really in the ground** -> https://youtube.com/shorts/gPbJcskkghs (scheduled 2026-12-02T10:07:00Z)
 scheduled up to: {"long-cyber": "2026-11-27T15:07:00+00:00", "short-cyber": "2026-11-30T17:07:00+00:00", "short-gaming": "2026-12-02T10:07:00+00:00"}; uploads today 3/6
-::warning::[gaming] comments not fetched: HttpError: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/commentThreads?part=snippet&allThreadsRelatedToChannelId=UCqL1Y-01xuiKHaqKGaFMbQw&maxResults=100&order=time&textFormat=plainTex
-::warning::[cyber] comments not fetched: HttpError: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/commentThreads?part=snippet&allThreadsRelatedToChannelId=UCNVwgMHbfoPBbx3OwWz8w7g&maxResults=100&order=time&textFormat=plainTex
-run at 2026-11-29T12:18:31Z (batch)
+[cyber] trends: 100 items (skipped: reddit: HTTP Error 403: Blocked)
+[gaming] trends: 93 items (skipped: reddit: HTTP Error 403: Blocked)
+run at 2026-11-29T13:07:07Z (batch)

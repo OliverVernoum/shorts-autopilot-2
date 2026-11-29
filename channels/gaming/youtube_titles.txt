@@ -17,3 +17,6 @@ Pac-Man's ghosts aren't random. Each has a rule
 Space Invaders speeds up because of a hardware limit
 Super Mario's bushes are secretly clouds
 TEST: Celeste secretly cheats to help you win
+Tetris' 'kill screen' wasn't the end after all
+Mario 64's backwards long jump, explained
+The Atari E.T. burial: what was really in the ground
