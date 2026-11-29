@@ -25,8 +25,8 @@ git config user.email "oliververnoum@outlook.com"
 chmod +x server/tick.sh
 
 # schedule (server clock is UTC; tick.sh uses UTC itself either way)
-( crontab -l 2>/dev/null | grep -v shorts-autopilot-2/server/tick.sh
-  echo "7 * * * * $DIR/server/tick.sh batch >> $HOME/shorts-batch.log 2>&1" ) | crontab -
+{ crontab -l 2>/dev/null | grep -v shorts-autopilot-2/server/tick.sh || true
+  echo "7 * * * * $DIR/server/tick.sh batch >> $HOME/shorts-batch.log 2>&1"; } | crontab -
 
 touch "$HOME/.shorts.env"; chmod 600 "$HOME/.shorts.env"
 echo
