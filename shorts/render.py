@@ -22,6 +22,11 @@ Scene kinds (vary them per video, YouTube penalises same-template spam):
   clip     : {"query": "color cycling", "caption": "Water 'animates' by palette"}
              Short real video/animated GIF from Wikimedia Commons (plays up to 8s). Falls back to a
              photo, then big text. Use it whenever motion explains the point.
+  video    : {"search": "Blue Scuti Tetris level 157 crash", "start": 2330, "caption": "The run that crashed it"}
+             Up to 8s of a specific real moment on YouTube (a record run, a reveal, an event):
+             "search" (top result) or "url", from "start" seconds. Credited to the uploader.
+             Falls back to a photo of "query" (if given), then big text. Use it when the video
+             is ABOUT that moment; keep it short (commentary, not a re-upload).
   game     : {"query": "Elden Ring", "caption": "Official trailer footage"}
              Real footage of a CURRENT game (query = exact game title): Steam trailer, else official
              trailer via yt-dlp, else a Commons clip/photo, else big text. Plays up to 8s.
@@ -143,6 +148,12 @@ class Renderer:
         glyphs = channel.get("glyphs", "01{}<>#$/\\:;")
         self.photos, self.credits, self.clips = {}, [], {}
         for i, sc in enumerate(script.get("scenes", [])):
+            if sc.get("kind") == "video":
+                hit = media.fetch_video(sc.get("search"), sc.get("url"), int(sc.get("start", 0)))
+                if hit and self._load_clip(i, hit[0]):
+                    self.credits.append(hit[1])
+                    continue
+                sc = dict(sc, kind="photo", query=sc.get("query") or sc.get("search", ""))
             if sc.get("kind") == "game":
                 hit = media.fetch_game(sc.get("query", ""))
                 nth = sum(1 for s2 in script["scenes"][:i] if s2.get("kind") == "game"
@@ -178,7 +189,7 @@ class Renderer:
         self.particles = [(self.rng.random() * W, self.rng.random() * H, self.rng.uniform(10, 40),
                            self.rng.choice(glyphs)) for _ in range(28)]
 
-    MEDIA_KINDS = ("photo", "clip", "game")
+    MEDIA_KINDS = ("photo", "clip", "game", "video")
 
     def _load_backdrops(self):
         """Real photos behind each drawn scene (no synthetic look). Each drawn scene gets its own
@@ -872,7 +883,8 @@ class Renderer:
                 "quiz": self.scene_quiz, "timeline": self.scene_timeline,
                 "photo": lambda f, s, p, d: self.scene_photo(f, s, p, d, idx),
                 "clip": lambda f, s, p, d: self.scene_clip(f, s, p, d, idx),
-                "game": lambda f, s, p, d: self.scene_clip(f, s, p, d, idx)}
+                "game": lambda f, s, p, d: self.scene_clip(f, s, p, d, idx),
+                "video": lambda f, s, p, d: self.scene_clip(f, s, p, d, idx)}
         st, dur = timeline[idx]
         span = dur + GAP
         p = min(max((t - st) / span, 0), 1)

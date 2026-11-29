@@ -1,12 +1,12 @@
 {
   "id": "g008-tetris-level-29-kill-screen",
   "title": "Tetris' 'kill screen' wasn't the end after all",
-  "description": "NES Tetris was thought unbeatable past level 29. Players broke that, and in 2023 a teenager crashed the game.",
+  "description": "NES Tetris was thought unbeatable past level 29, until hypertapping, rolling and a 13-year-old called Blue Scuti crashed the game at level 157.",
   "tags": [
     "Tetris",
     "NES Tetris",
-    "speedrun",
     "Blue Scuti",
+    "Tetris world record",
     "gaming records"
   ],
   "series_tag": "#G008",
@@ -15,37 +15,61 @@
       "kind": "title",
       "big": "Tetris was 'unbeatable'",
       "sub": "until a 13-year-old crashed it",
-      "say": "For years, NES Tetris was considered impossible past level twenty nine. Then players kept proving that wrong."
+      "backdrop": "Nintendo Entertainment System",
+      "say": "For decades, NES Tetris was thought impossible past level twenty nine. Then a thirteen year old made the game itself give up."
     },
     {
-      "kind": "steps",
-      "steps": [
-        "2011: Thor Aackerlund beats 29",
-        "2018: Joseph Saelee hits 31",
-        "2020: hypertappers reach 38"
+      "kind": "game",
+      "query": "Tetris Forever",
+      "caption": "Classic Tetris footage",
+      "say": "Level twenty nine is where pieces hit top speed, falling a row every frame. Normal tapping can't keep up, so it became the kill screen."
+    },
+    {
+      "kind": "bars",
+      "title": "Highest level reached",
+      "unit": "lvl",
+      "backdrop": "NES controller",
+      "bars": [
+        {
+          "label": "Aackerlund 2011",
+          "value": 30
+        },
+        {
+          "label": "Saelee 2018",
+          "value": 31
+        },
+        {
+          "label": "Blue Scuti 2023",
+          "value": 157
+        }
       ],
-      "say": "In 2011, Thor Aackerlund showed level twenty nine could be beaten. Joseph Saelee reached level thirty one in 2018, and hypertappers hit thirty eight by 2020."
-    },
-    {
-      "kind": "big",
-      "big": "Level 29",
-      "sub": "pieces fall 1 row per frame",
-      "say": "On level twenty nine, pieces fall one row every frame. That's too fast for almost everyone, so for years it looked like a hard wall."
+      "say": "In 2011, Thor Aackerlund reached level thirty by hypertapping, vibrating his thumb. Joseph Saelee pushed it to thirty one in 2018."
     },
     {
       "kind": "photo",
       "query": "NES controller",
-      "caption": "Rolling, not tapping",
-      "say": "A technique called rolling, developed in 2020, let players survive that speed. On December twenty first, 2023, thirteen year old Willis Gibson played past level one forty eight, and the game crashed at level one fifty seven."
+      "caption": "Rolling: drumming the controller",
+      "say": "Then in 2020, a player called Cheez found rolling: drumming fingers on the back of the controller to press the D-pad faster than any thumb."
+    },
+    {
+      "kind": "video",
+      "search": "Blue Scuti The First Time Somebody Has Ever Beat Tetris",
+      "start": 2326,
+      "query": "Tetris",
+      "caption": "The moment the game froze",
+      "say": "On December twenty first, 2023, Blue Scuti reached level one fifty seven, cleared a single line, and the game froze. Over six point eight million points."
     },
     {
       "kind": "big",
-      "big": "157",
-      "sub": "crash level, Dec 2023",
-      "say": "That crash is popularly counted as beating Tetris, since the game can't truly be won. Follow for more record breakers and gaming history."
+      "big": "1st human",
+      "sub": "to crash NES Tetris",
+      "backdrop": "Nintendo Entertainment System",
+      "say": "Only an AI had crashed it before. Follow for more gaming records that weren't supposed to fall."
     }
   ],
   "sources": [
-    "https://en.wikipedia.org/wiki/Tetris_(NES_video_game)"
+    "https://en.wikipedia.org/wiki/Tetris_(NES_video_game)",
+    "https://en.wikipedia.org/wiki/Willis_Gibson",
+    "https://www.guinnessworldrecords.com/world-records/764734-first-player-to-reach-the-killscreen-in-tetris-nes"
   ]
 }

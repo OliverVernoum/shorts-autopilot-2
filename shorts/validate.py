@@ -6,7 +6,7 @@ import json
 import re
 import sys
 
-KINDS = {"title", "big", "terminal", "notes", "steps", "versus", "bars", "quiz", "timeline", "photo", "clip", "game"}
+KINDS = {"title", "big", "terminal", "notes", "steps", "versus", "bars", "quiz", "timeline", "photo", "clip", "game", "video"}
 
 
 def check_scene(i, sc):
@@ -61,6 +61,13 @@ def check_scene(i, sc):
             errs.append(f"scene {i}: quiz needs 2-4 options <= 28 chars")
         elif not isinstance(ans, int) or isinstance(ans, bool) or not 0 <= ans < len(opts):
             errs.append(f"scene {i}: quiz answer must be an option index 0-{len(opts) - 1}")
+    if k == "video":
+        if not (sc.get("search") or sc.get("url")):
+            errs.append(f"scene {i}: video needs search or url")
+        if not isinstance(sc.get("start", 0), (int, float)) or sc.get("start", 0) < 0:
+            errs.append(f"scene {i}: video start must be seconds >= 0")
+        if len(sc.get("caption", "")) > 40:
+            errs.append(f"scene {i}: video caption > 40 chars")
     if k in ("photo", "clip", "game"):
         if not 3 <= len(sc.get("query", "")) <= 60:
             errs.append(f"scene {i}: {k} needs query 3-60 chars")

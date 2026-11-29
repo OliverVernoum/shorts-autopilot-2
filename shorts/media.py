@@ -254,3 +254,40 @@ def fetch_game(query):
     except Exception as e:
         print(f"[media] game {query!r}: {e}")
         return None
+
+
+# ---------- a specific real moment (record runs, events): short clip of a YouTube video ----------
+def fetch_video(search=None, url=None, start=0, length=8):
+    """-> (path, credit) for `length` s from `start` of a YouTube video (url, or the top result of
+    `search`), or None. Only that section is downloaded. Used for short commentary clips of real
+    moments (a record run, a reveal); the credit names the uploader. Never raises."""
+    import shutil
+    import subprocess
+    try:
+        if not shutil.which("yt-dlp") or not (search or url):
+            return None
+        os.makedirs(CACHE, exist_ok=True)
+        key = "y" + hashlib.md5(f"{url or search}|{start}|{length}".lower().encode()).hexdigest()[:15]
+        meta = os.path.join(CACHE, key + ".json")
+        if os.path.exists(meta):
+            m = json.load(open(meta))
+            if os.path.exists(m["path"]):
+                return m["path"], m["credit"]
+        target = url or f"ytsearch1:{search}"
+        r = subprocess.run(
+            ["yt-dlp", "-q", "--no-playlist", "-f", "mp4[height<=720]/bestvideo[height<=720]/best",
+             "--download-sections", f"*{start}-{start + length}", "--force-keyframes-at-cuts",
+             "-o", os.path.join(CACHE, key + ".%(ext)s"),
+             "--print", "after_move:%(filepath)s|||%(channel)s|||%(title)s", target],
+            capture_output=True, text=True, timeout=300)
+        line = (r.stdout or "").strip().splitlines()[-1:] or [""]
+        if r.returncode != 0 or "|||" not in line[0]:
+            print(f"[media] video {target!r}: {(r.stderr or '').strip()[-200:]}")
+            return None
+        path, chan, title = line[0].split("|||", 2)
+        credit = f"Clip: {title[:60]} / {chan} (YouTube), short excerpt for commentary"
+        json.dump({"credit": credit, "path": path}, open(meta, "w"))
+        return path, credit
+    except Exception as e:
+        print(f"[media] video {search or url!r}: {e}")
+        return None

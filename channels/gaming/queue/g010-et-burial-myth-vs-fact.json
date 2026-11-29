@@ -1,13 +1,13 @@
 {
   "id": "g010-et-burial-myth-vs-fact",
   "title": "The Atari E.T. burial: what was really in the ground",
-  "description": "Atari buried games in a New Mexico landfill in 1983. When diggers returned in 2014, they found a different story than the myth.",
+  "description": "The Atari E.T. landfill legend says millions of cartridges were buried in New Mexico. The 2014 dig in Alamogordo found a different story.",
   "tags": [
     "Atari",
-    "E.T. burial",
-    "video game crash",
-    "gaming history",
-    "retro gaming"
+    "E.T.",
+    "Atari 2600",
+    "video game burial",
+    "gaming history"
   ],
   "series_tag": "#G010",
   "scenes": [
@@ -15,10 +15,18 @@
       "kind": "title",
       "big": "The great E.T. burial",
       "sub": "what was really in the ground",
+      "backdrop": "Atari 2600",
       "say": "In 1983, Atari dumped games in a New Mexico landfill. The legend says millions of E.T. cartridges. The truth is stranger."
     },
     {
+      "kind": "photo",
+      "query": "E.T. Atari 2600",
+      "caption": "The game behind the legend",
+      "say": "E.T. was rushed out for Christmas 1982, and unsold games piled up as the video game market crashed."
+    },
+    {
       "kind": "versus",
+      "backdrop": "Alamogordo",
       "left": {
         "label": "Myth",
         "items": [
@@ -30,34 +38,35 @@
         "label": "Fact",
         "items": [
           "About 728,000 carts",
-          "59 games found"
+          "Many different games"
         ]
       },
-      "say": "Atari's own manager said only about seven hundred twenty eight thousand cartridges were buried, across many different games, not just one."
+      "say": "Atari's own manager said only about seven hundred twenty eight thousand cartridges went in, across lots of different games."
     },
     {
-      "kind": "steps",
-      "steps": [
-        "Sept 1983: landfill, New Mexico",
-        "Apr 26, 2014: excavation",
-        "About 1,300 carts recovered"
-      ],
-      "say": "Diggers returned on April twenty sixth, 2014, for the documentary Atari: Game Over. They recovered about thirteen hundred cartridges."
+      "kind": "video",
+      "search": "Atari landfill dig Alamogordo 2014 E.T. cartridges unearthed",
+      "start": 5,
+      "query": "Atari video game burial",
+      "caption": "The 2014 dig in Alamogordo",
+      "say": "On April twenty sixth, 2014, diggers returned for the documentary Atari: Game Over, and recovered about thirteen hundred cartridges."
     },
     {
       "kind": "photo",
-      "query": "Alamogordo",
-      "caption": "Alamogordo, New Mexico",
-      "say": "The E.T. share is unknown. Designer Howard Scott Warshaw doubted millions were ever destroyed, and Atari made about five million copies, selling roughly one and a half million."
+      "query": "Atari video game burial",
+      "caption": "Cartridges from the dump",
+      "say": "E.T. was in there, but so were plenty of other Atari games."
     },
     {
       "kind": "big",
       "big": "728,000",
-      "sub": "buried, not millions",
-      "say": "So the myth was bigger than the dump, and the truth is still a great story. Follow for more gaming history, myths busted."
+      "sub": "cartridges, not millions",
+      "backdrop": "Atari 2600",
+      "say": "So the myth was bigger than the dump, but the truth is still a great story. Follow for more gaming myths busted."
     }
   ],
   "sources": [
-    "https://en.wikipedia.org/wiki/Atari_video_game_burial"
+    "https://en.wikipedia.org/wiki/Atari_video_game_burial",
+    "https://en.wikipedia.org/wiki/E.T._the_Extra-Terrestrial_(video_game)"
   ]
 }
