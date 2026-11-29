@@ -17,8 +17,8 @@ python3 -m venv .venv
 
 # push access: a deploy key just for this repo
 [ -f "$HOME/.ssh/shorts_deploy" ] || ssh-keygen -q -t ed25519 -N "" -f "$HOME/.ssh/shorts_deploy" -C shorts-server
-ssh-keyscan -q github.com >> "$HOME/.ssh/known_hosts" 2>/dev/null
-git config core.sshCommand "ssh -i $HOME/.ssh/shorts_deploy -o IdentitiesOnly=yes"
+# GitHub over SSH on port 443 (works even where port 22 is blocked); host key accepted on first use
+git config core.sshCommand "ssh -i $HOME/.ssh/shorts_deploy -o IdentitiesOnly=yes -o StrictHostKeyChecking=accept-new -o HostName=ssh.github.com -o Port=443"
 git remote set-url origin "git@github.com:$REPO.git"
 git config user.name "Oliver Vernoum"
 git config user.email "oliververnoum@outlook.com"
