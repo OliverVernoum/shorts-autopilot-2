@@ -1,0 +1,19 @@
+::warning::[cyber] REPEAT on YouTube: https://youtube.com/shorts/7rUjlpIDElY 'One line of text that can break a login page' repeats https://youtube.com/shorts/4uBEXb4sR9U - delete it in YouTube Studio
+::warning::[cyber] REPEAT on YouTube: https://youtube.com/shorts/B3wgEO9GIPk 'What a VPN hides from others, and what it doesn't' repeats https://youtube.com/shorts/EXW0nTx8f90 - delete it in YouTube Studio
+::warning::[cyber] REPEAT on YouTube: https://youtube.com/shorts/HCt-S7BFvAM 'Passkeys vs passwords: what actually changes?' repeats https://youtube.com/shorts/WC3wwGXUqh4 - delete it in YouTube Studio
+::warning::[cyber] REPEAT on YouTube: https://youtube.com/shorts/SlTtgcm3S0c 'Man-in-the-middle attacks in under a minute' repeats https://youtube.com/shorts/APjC1iCOI3U - delete it in YouTube Studio
+::warning::[cyber] REPEAT on YouTube: https://youtube.com/shorts/jJTfSJHslH4 'The 5 stages of a ransomware attack, and how to stop each' repeats https://youtube.com/shorts/fKP19_xSQZ0 - delete it in YouTube Studio
+::warning::[cyber] REPEAT on YouTube: https://youtube.com/shorts/nUuom7QoH_8 'How passwords actually get stolen — and the 4 habits that stop it' repeats https://youtube.com/shorts/9bNtOeEj6zc - delete it in YouTube Studio
+[cyber] 012-zero-day.json is already on the channel ('What is a zero-day, and why do they sell for millions?') -> rejected/
+[cyber] 013-social-engineering.json is already on the channel ('4 pressure tactics scammers use to hijack your judgement') -> rejected/
+[cyber] 014-public-key.json is already on the channel ('Public-key encryption explained with paint') -> rejected/
+[cyber] 015-malicious-links.json is already on the channel ('How to spot a malicious link without clicking it') -> rejected/
+[cyber] 016-red-blue-purple.json is already on the channel ('Red team vs blue team vs purple team: which job is yours?') -> rejected/
+[cyber] 36 videos on the channel, titles saved to youtube_titles.txt
+::warning::[gaming] REPEAT on YouTube: https://youtube.com/shorts/4ZVtQMQma5E 'GTA VI: the 13-year wait, in one timeline' repeats https://youtube.com/shorts/QyV4CiN4e7E - delete it in YouTube Studio
+::warning::[gaming] REPEAT on YouTube: https://youtube.com/shorts/ZaKreSxk6Sk 'Pac-Man's ghosts aren't random. Each has a rule' repeats https://youtube.com/shorts/v7ctFYwg11o - delete it in YouTube Studio
+::warning::[gaming] REPEAT on YouTube: https://youtube.com/shorts/2C7EUqX4XM4 'Game Awards 2026: the six Game of the Year nominees' repeats https://youtube.com/shorts/cSJMONfvrpg - delete it in YouTube Studio
+::warning::[gaming] REPEAT on YouTube: https://youtube.com/shorts/XJisQewanhU 'How Ocarina of Time's lock-on button works' repeats https://youtube.com/shorts/TWBOnw_0P-I - delete it in YouTube Studio
+[gaming] g007-celeste-secretly-helps-you.json is already on the channel ('TEST: Celeste secretly cheats to help you win') -> rejected/
+[gaming] 19 videos on the channel, titles saved to youtube_titles.txt
+run at 2026-11-29T11:50:57Z (dedupe)
