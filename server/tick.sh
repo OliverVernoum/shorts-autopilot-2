@@ -64,6 +64,7 @@ case "$mode" in
     done < longform.txt ;;
   batch)
     log=status/last-run-batch.txt; : > "$log"
+    python -m shorts.dedupe 2>&1 | tee -a "$log"   # never re-upload what's already on a channel
     python -m shorts.run --batch 2>&1 | tee -a "$log"
     python -m shorts.instagram 2>&1 | tee -a "$log"
     # viewer comments for the script writers, once a day
@@ -79,7 +80,10 @@ case "$mode" in
     if [ "$(sed -n 1p .state/comments 2>/dev/null)" != "$today" ]; then
       python -m shorts.comments 2>&1 | tee -a "$log" && echo "$today" > .state/comments
     fi ;;
-  *) echo "usage: tick.sh short|long|batch|render|upload|test"; exit 2 ;;
+  dedupe)
+    log=status/last-run-dedupe.txt; : > "$log"
+    python -m shorts.dedupe 2>&1 | tee -a "$log" ;;
+  *) echo "usage: tick.sh short|long|batch|render|upload|test|dedupe"; exit 2 ;;
 esac
 
 [ -s "$log" ] || exit 0
