@@ -53,6 +53,15 @@ Server cron (server/tick.sh)  ── next script → edge-tts voice → animated
 
 No GitHub Actions: the server (or Mac) does all rendering and uploading, and commits queue changes back here.
 
+## Instagram Reels
+
+`shorts/instagram.py` runs after each batch upload and posts every Short to Instagram Reels once
+its YouTube slot arrives (Instagram can't schedule via the API). Needs an Instagram Professional
+account per channel and a Meta developer app with "Instagram API with Instagram login": generate
+a token per account there, then `.venv/bin/python ig_setup.py` and `bash server/to-server.sh`.
+Long-form isn't cross-posted. TikTok isn't automated: TikTok's API audit rejects tools that only
+post to your own accounts, so unaudited apps can only post privately.
+
 ## Adding another channel
 
 1. Copy `channels/cyber` to `channels/<slug>`, then edit `channel.json` and empty the queue.
