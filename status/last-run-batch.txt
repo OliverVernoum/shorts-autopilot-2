@@ -1,24 +1,11 @@
 [gaming] long-form queue empty, nothing to publish
 [cyber] long-form queue empty, nothing to publish
-[gaming] rendered g004-pacman-ghost-ai (38.2s)
-Uploading to channel: Boss Room Archive
-  70%
-[gaming] uploaded **Pac-Man's ghosts aren't random. Each has a rule** -> https://youtube.com/shorts/ZaKreSxk6Sk (scheduled 2026-11-29T19:07:00Z)
-[cyber] rendered 009-passkeys (48.9s)
-Uploading to channel: Plain Text Threats
-[cyber] uploaded **Passkeys vs passwords: what actually changes?** -> https://youtube.com/shorts/HCt-S7BFvAM (scheduled 2026-11-29T17:07:00Z)
-[gaming] rendered g005-space-invaders-speedup (36.4s)
-Uploading to channel: Boss Room Archive
-[gaming] uploaded **Space Invaders speeds up because of a hardware limit** -> https://youtube.com/shorts/cdhUnm5zYBg (scheduled 2026-11-30T10:07:00Z)
-[gaming] rendered g006-mario-bushes-are-clouds (39.0s)
-Uploading to channel: Boss Room Archive
-[gaming] uploaded **Super Mario's bushes are secretly clouds** -> https://youtube.com/shorts/65ZaP4z-mjE (scheduled 2026-11-30T19:07:00Z)
 [cyber] rendered 010-vpn-truth (46.6s)
-::error::[cyber] short for Mon 08:07Z: TransportError: HTTPSConnectionPool(host='oauth2.googleapis.com', port=443): Max retries exceeded with url: /token (Caused by NameResolutionError("HTTPSConnection(host='oauth2.googleapis.com', port=443): Failed to resolve 'oauth2.googleapis.com' ([Errno 8] nodename nor servname provided, or not know
-[media] clip 'Celeste': <urlopen error [Errno 8] nodename nor servname provided, or not known>
-[media] 'Celeste': <urlopen error [Errno 8] nodename nor servname provided, or not known>
-::error::[gaming] short for Tue 10:07Z: RuntimeError: edge-tts failed: Cannot connect to host speech.platform.bing.com:443 ssl:<ssl.SSLContext object at 0x109d92750> [nodename nor servname provided, or not known]
-scheduled up to: {"long-cyber": "2026-11-27T15:07:00+00:00", "short-cyber": "2026-11-29T17:07:00+00:00", "short-gaming": "2026-11-30T19:07:00+00:00"}; uploads today 4/6
-::warning::[gaming] comments not fetched: TransportError: HTTPSConnectionPool(host='oauth2.googleapis.com', port=443): Max retries exceeded with url: /token (Caused by NameResolutionError("HTTPSConnection(host='oauth2.googleapis.com', port=443): Failed to re
-::warning::[cyber] comments not fetched: TransportError: HTTPSConnectionPool(host='oauth2.googleapis.com', port=443): Max retries exceeded with url: /token (Caused by NameResolutionError("HTTPSConnection(host='oauth2.googleapis.com', port=443): Failed to re
-run at 2026-11-29T10:00:18Z (batch)
+Uploading to channel: Plain Text Threats
+[cyber] uploaded **What a VPN hides from others, and what it doesn't** -> https://youtube.com/shorts/B3wgEO9GIPk (scheduled 2026-11-30T08:07:00Z)
+[cyber] rendered 011-mitm (47.9s)
+Uploading to channel: Plain Text Threats
+[cyber] uploaded **Man-in-the-middle attacks in under a minute** -> https://youtube.com/shorts/SlTtgcm3S0c (scheduled 2026-11-30T17:07:00Z)
+daily upload budget (6) used; next run carries on
+scheduled up to: {"long-cyber": "2026-11-27T15:07:00+00:00", "short-cyber": "2026-11-30T17:07:00+00:00", "short-gaming": "2026-11-30T19:07:00+00:00"}; uploads today 6/6
+run at 2026-11-29T11:10:51Z (batch)
