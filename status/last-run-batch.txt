@@ -14,6 +14,4 @@
 [cyber] long-form queue empty, nothing to publish
 ::warning::[cyber] queue empty, nothing to publish
 scheduled up to: {"long-cyber": "2026-11-27T15:07:00+00:00", "short-cyber": "2026-11-30T17:07:00+00:00", "short-gaming": "2026-12-02T10:07:00+00:00"}; uploads today 3/6
-[cyber] trends: 100 items (skipped: reddit: HTTP Error 403: Blocked)
-[gaming] trends: 93 items (skipped: reddit: HTTP Error 403: Blocked)
-run at 2026-11-29T13:07:07Z (batch)
+run at 2026-11-29T14:07:04Z (batch)
