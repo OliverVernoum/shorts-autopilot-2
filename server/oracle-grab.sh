@@ -62,8 +62,9 @@ for AD in $(oq iam availability-domain list --compartment-id "$T" --query 'data[
           --image-id "$IMG" --subnet-id "$SUB" --assign-public-ip true --display-name "$NAME" \
           --ssh-authorized-keys-file shorts-server.key.pub \
           --wait-for-state RUNNING --max-wait-seconds 900 --query 'data.id' --raw-output 2>&1)
-  if [[ "$out" == ocid1.instance* ]]; then
-    IP=$(oq compute instance list-vnics --instance-id "$out" --query 'data[0]."public-ip"')
+  iid=$(echo "$out" | grep -o 'ocid1\.instance\.[^ "]*' | tail -1)
+  if [ -n "$iid" ]; then
+    IP=$(oq compute instance list-vnics --instance-id "$iid" --query 'data[0]."public-ip"')
     finish "$IP"
   fi
   log "$AD: $(echo "$out" | grep -o '"message": "[^"]*"' | head -1 || echo "$out" | tail -1)"
