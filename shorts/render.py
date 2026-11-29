@@ -181,49 +181,76 @@ class Renderer:
     MEDIA_KINDS = ("photo", "clip", "game")
 
     def _load_backdrops(self):
-        """A darkened, softly blurred real photo behind each drawn scene (no synthetic look)."""
+        """Real photos behind each drawn scene (no synthetic look). Each drawn scene gets its own
+        "backdrop" query if set, else the media queries of the script in rotation, so a video
+        doesn't sit on one subject. Shots change every ~3s inside long scenes."""
         scenes = self.s.get("scenes", [])
-        cache, out = {}, {}
+        pool = [sc.get("query") for sc in scenes if sc.get("kind") in self.MEDIA_KINDS and sc.get("query")]
+        pool = list(dict.fromkeys(pool))
+        cache, out, n_drawn = {}, {}, 0
+
+        def shots(q):
+            if q not in cache:
+                ims = []
+                for path, credit in media.fetch_many(q, 3):
+                    try:
+                        im = Image.open(path).convert("RGB")
+                    except Exception:
+                        continue
+                    f = max(W * 1.12 / im.width, H * 1.12 / im.height)
+                    im = im.resize((int(im.width * f) + 1, int(im.height * f) + 1), Image.LANCZOS)
+                    im = im.filter(ImageFilter.GaussianBlur(2))
+                    im = Image.blend(im, Image.new("RGB", im.size, (0, 0, 0)), 0.6)
+                    ims.append(im.convert("RGBA"))
+                    line = f"{q}: {credit}"
+                    if line not in self.credits:
+                        self.credits.append(line)
+                cache[q] = ims
+            return cache[q]
+
         for i, sc in enumerate(scenes):
             if sc.get("kind") in self.MEDIA_KINDS:
                 continue
-            q = sc.get("backdrop")
-            if not q:  # nearest media scene, looking back first then forward
-                order = list(range(i - 1, -1, -1)) + list(range(i + 1, len(scenes)))
-                q = next((scenes[j].get("query") for j in order
-                          if scenes[j].get("kind") in self.MEDIA_KINDS and scenes[j].get("query")), None)
-            if not q:
-                continue
-            if q not in cache:
-                hits = media.fetch_many(q, 3)
-                cache[q] = [h for h in hits]
-            hits = cache[q]
-            if not hits:
-                continue
-            path, credit = hits[i % len(hits)]  # different shot per scene where possible
-            try:
-                im = Image.open(path).convert("RGB")
-            except Exception:
-                continue
-            f = max(W * 1.12 / im.width, H * 1.12 / im.height)
-            im = im.resize((int(im.width * f) + 1, int(im.height * f) + 1), Image.LANCZOS)
-            im = im.filter(ImageFilter.GaussianBlur(5))
-            im = Image.blend(im, Image.new("RGB", im.size, (0, 0, 0)), 0.55)
-            out[i] = (im.convert("RGBA"), self.rng.random() * 6.28)
-            line = f"{q}: {credit}"
-            if line not in self.credits:
-                self.credits.append(line)
+            qs = [sc["backdrop"]] if sc.get("backdrop") else pool[n_drawn % len(pool):] + pool[:n_drawn % len(pool)] if pool else []
+            n_drawn += 1
+            for q in qs:
+                ims = shots(q)
+                if ims:
+                    k = i % len(ims)
+                    out[i] = (ims[k:] + ims[:k], self.rng.random() * 6.28)
+                    break
+        if out:
+            self.vignette = self._vignette()
         return out
+
+    def _vignette(self):
+        small = Image.new("L", (108, 192), 0)
+        d = ImageDraw.Draw(small)
+        d.ellipse([-30, -10, 138, 202], fill=255)
+        mask = small.filter(ImageFilter.GaussianBlur(22)).resize((W, H), Image.BILINEAR)
+        v = Image.new("RGBA", (W, H), (0, 0, 0, 170))
+        v.putalpha(mask.point(lambda a: int(170 * (1 - a / 255))))
+        return v
 
     def backdrop(self, idx, t):
         bd = self.backdrops.get(idx)
         if not bd:
             return None
-        im, ang = bd
-        dx, dy = im.width - W, im.height - H
-        k = (math.sin(t * 0.18 + ang) + 1) / 2  # slow drift across the spare 12%
-        x, y = int(dx * k), int(dy * (1 - k))
-        return im.crop((x, y, x + W, y + H))
+        ims, ang = bd
+
+        def at(im, tt):
+            dx, dy = im.width - W, im.height - H
+            k = (math.sin(tt * 0.18 + ang) + 1) / 2  # slow drift across the spare 12%
+            x, y = int(dx * k), int(dy * (1 - k))
+            return im.crop((x, y, x + W, y + H))
+
+        n = int(t // 3.2)
+        frame = at(ims[n % len(ims)], t)
+        q = t - n * 3.2
+        if len(ims) > 1 and n > 0 and q < 0.35:  # dissolve to the next shot
+            frame = Image.blend(at(ims[(n - 1) % len(ims)], t), frame, q / 0.35)
+        frame.alpha_composite(self.vignette)
+        return frame
 
     # ---------- background ----------
     def _gradient(self):
@@ -273,8 +300,8 @@ class Renderer:
     def panel(self, frame, x0, y0, x1, y1, alpha=1.0):
         layer = Image.new("RGBA", frame.size, (0, 0, 0, 0))
         d = ImageDraw.Draw(layer)
-        d.rounded_rectangle([x0, y0, x1, y1], 28, fill=(0, 0, 0, int(150 * alpha)),
-                            outline=(*self.pal[2], int(160 * alpha)), width=3)
+        d.rounded_rectangle([x0, y0, x1, y1], 28, fill=(0, 0, 0, int(105 * alpha)),
+                            outline=(*self.pal[2], int(110 * alpha)), width=2)
         frame.alpha_composite(layer)
 
     CLIP_FPS, CLIP_MAX = 15, 8
