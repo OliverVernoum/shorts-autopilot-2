@@ -31,6 +31,6 @@ Your data was in a breach: the 5 things to do next
 How passwords actually get stolen — and the 4 habits that stop it
 One line of text that can break a login page
 The 5 stages of a ransomware attack, and how to stop each
-What a VPN hides from others, and what it doesn't
 Man-in-the-middle attacks in under a minute
 Passkeys vs passwords: what actually changes?
+What a VPN hides from others, and what it doesn't
