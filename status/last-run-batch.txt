@@ -15,4 +15,4 @@
 ::warning::[gaming] queue empty, nothing to publish
 ::warning::[cyber] queue empty, nothing to publish
 scheduled up to: {"long-cyber": "2026-11-27T15:07:00+00:00", "short-cyber": "2026-11-30T17:07:00+00:00", "short-gaming": "2026-12-02T10:07:00+00:00"}; uploads today 0/6
-run at 2026-12-01T21:07:04Z (batch)
+run at 2026-12-01T22:07:04Z (batch)
