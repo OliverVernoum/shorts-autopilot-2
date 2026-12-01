@@ -11,8 +11,8 @@
 ::warning::[gaming] REPEAT on YouTube: https://youtube.com/shorts/XJisQewanhU 'How Ocarina of Time's lock-on button works' repeats https://youtube.com/shorts/TWBOnw_0P-I - delete it in YouTube Studio
 [gaming] 22 videos on the channel, titles saved to youtube_titles.txt
 [gaming] long-form queue empty, nothing to publish
-[cyber] long-form queue empty, nothing to publish
 ::warning::[cyber] queue empty, nothing to publish
+[cyber] long-form queue empty, nothing to publish
 ::warning::[gaming] queue empty, nothing to publish
 scheduled up to: {"long-cyber": "2026-11-27T15:07:00+00:00", "short-cyber": "2026-11-30T17:07:00+00:00", "short-gaming": "2026-12-02T10:07:00+00:00"}; uploads today 0/6
-run at 2026-12-01T13:07:04Z (batch)
+run at 2026-12-01T14:07:04Z (batch)
