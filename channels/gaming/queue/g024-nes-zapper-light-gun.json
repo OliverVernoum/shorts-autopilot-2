@@ -1,0 +1,54 @@
+{
+  "id": "g024-nes-zapper-light-gun",
+  "title": "How the NES Zapper works: the one-frame flash trick",
+  "description": "How the NES Zapper works: Duck Hunt's light gun detects a flash of light on a CRT TV, and why it fails on modern screens.",
+  "tags": [
+    "NES Zapper",
+    "Duck Hunt",
+    "light gun",
+    "CRT",
+    "how it works"
+  ],
+  "series_tag": "#G024",
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "The Zapper never shoots anything",
+      "sub": "it just watches for light",
+      "backdrop": "Zapper light gun",
+      "say": "Duck Hunt's Zapper doesn't fire anything. It just detects light, and the game tricks it for one frame."
+    },
+    {
+      "kind": "photo",
+      "query": "NES Zapper",
+      "caption": "The Zapper light gun",
+      "say": "When you pull the trigger, the game blacks out the screen for a moment. Then it draws bright boxes where each target is."
+    },
+    {
+      "kind": "steps",
+      "steps": [
+        "Pull trigger",
+        "Screen flashes",
+        "Sensor sees light"
+      ],
+      "backdrop": "Zapper light gun",
+      "say": "The gun's sensor sees light only if it's aimed at a lit box, so the console knows whether you hit."
+    },
+    {
+      "kind": "game",
+      "query": "Duck Hunt",
+      "caption": "Official trailer footage",
+      "say": "Each target is lit in turn, so the console can tell exactly which one you aimed at. It happens so fast that players barely notice the flash, even though the screen goes dark. It's over in a blink."
+    },
+    {
+      "kind": "photo",
+      "query": "Cathode-ray tube television",
+      "caption": "A CRT television",
+      "say": "The trick relies on how old TV tubes draw the picture. Modern screens add delay, which breaks the timing, so the Zapper usually fails on them."
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/NES_Zapper",
+    "https://en.wikipedia.org/wiki/Duck_Hunt"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "027-pension-scams",
+  "title": "Pension scams: the UK rule that makes cold calls a red flag",
+  "description": "Pension scams target savers with cold calls, free reviews and pressure. Learn the UK rule, the red flags and how to check a firm.",
+  "tags": [
+    "pension scams",
+    "UK scams",
+    "FCA ScamSmart",
+    "cold calling",
+    "fraud prevention"
+  ],
+  "series_tag": "#027",
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "Pension cold call?",
+      "sub": "hang up. It's banned.",
+      "backdrop": "Piggy bank",
+      "say": "Unsolicited pension calls have been banned in the UK since January 2019. So a cold call is already a red flag."
+    },
+    {
+      "kind": "photo",
+      "query": "Piggy bank",
+      "caption": "Scammers target savings pots",
+      "say": "Pension scammers push free reviews, guaranteed returns, or early access to your money. Losing a pension can mean losing decades of savings."
+    },
+    {
+      "kind": "versus",
+      "left": {
+        "label": "Red flags",
+        "items": [
+          "Unexpected call or text",
+          "Guaranteed high returns",
+          "Pressure to move fast"
+        ]
+      },
+      "right": {
+        "label": "Green flags",
+        "items": [
+          "You contacted them",
+          "Firm on the FCA register",
+          "Time to think it over"
+        ]
+      },
+      "backdrop": "Calculator",
+      "say": "Red flags are unexpected contact, guaranteed returns, and pressure. Green flags are you contacting them, and a firm on the FCA register."
+    },
+    {
+      "kind": "photo",
+      "query": "Telephone",
+      "caption": "Check before any transfer",
+      "say": "Search the Financial Conduct Authority register using contact details you find yourself, and use the free MoneyHelper service for guidance before moving any money, or sharing any details at all."
+    },
+    {
+      "kind": "big",
+      "big": "Hang up",
+      "sub": "you can always call back",
+      "backdrop": "Telephone",
+      "say": "If anything feels rushed, hang up. You can always call back."
+    },
+    {
+      "kind": "photo",
+      "query": "Calculator",
+      "caption": "Take your time with pensions",
+      "say": "Real advisers will never mind waiting, and nobody legitimate needs your decision today. Follow for more."
+    }
+  ],
+  "sources": [
+    "https://www.fca.org.uk/scamsmart",
+    "https://www.moneyhelper.org.uk/en/pensions-and-retirement/pension-scams"
+  ]
+}

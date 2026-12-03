@@ -1,0 +1,63 @@
+{
+  "id": "g015-kirby-copy-ability-history",
+  "title": "Kirby's copy ability: the 1993 idea that defined him",
+  "description": "Kirby's copy ability history: how Kirby's Dream Land and Kirby's Adventure shaped the pink hero's most famous power.",
+  "tags": [
+    "Kirby",
+    "copy ability",
+    "Nintendo",
+    "Kirby and the World Beyond",
+    "game history"
+  ],
+  "series_tag": "#G015",
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "Kirby's famous power",
+      "sub": "the copy ability, explained",
+      "backdrop": "Game Boy",
+      "say": "Kirby didn't start with copy abilities. The power he's famous for arrived in his second game."
+    },
+    {
+      "kind": "photo",
+      "query": "Game Boy",
+      "caption": "Kirby's Dream Land ran on this",
+      "say": "Kirby's Dream Land came out on the Game Boy in 1992. Kirby could inhale enemies and spit them out, and the game was made friendly for beginners. Simple, but charming."
+    },
+    {
+      "kind": "versus",
+      "left": {
+        "label": "1992",
+        "items": [
+          "Inhale enemies",
+          "Spit them out"
+        ]
+      },
+      "right": {
+        "label": "1993",
+        "items": [
+          "Inhale enemies",
+          "Copy their power"
+        ]
+      },
+      "backdrop": "Nintendo Entertainment System",
+      "say": "The 1993 NES game Kirby's Adventure added the big twist. Swallow an enemy and Kirby copies its power."
+    },
+    {
+      "kind": "game",
+      "query": "Kirby and the World Beyond",
+      "caption": "Official trailer footage",
+      "say": "Three decades later, the idea is still the heart of Kirby, and a new Nintendo Switch 2 adventure is due in spring 2027. Each ability changes how Kirby fights and moves, from swords to fire."
+    },
+    {
+      "kind": "photo",
+      "query": "Nintendo Switch",
+      "caption": "Nintendo's Switch consoles",
+      "say": "A single mechanic turned a basic platformer into a series with endless variety. Which ability is your favorite?"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Kirby_(series)",
+    "https://en.wikipedia.org/wiki/Kirby%27s_Adventure"
+  ]
+}

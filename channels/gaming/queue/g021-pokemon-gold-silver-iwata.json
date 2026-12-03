@@ -1,0 +1,63 @@
+{
+  "id": "g021-pokemon-gold-silver-iwata",
+  "title": "Pokémon Gold and Silver: the programmer who fit two regions",
+  "description": "Pokémon Gold and Silver development: how Satoru Iwata's compression work helped fit the Johto and Kanto regions on one Game Boy cartridge.",
+  "tags": [
+    "Pokémon",
+    "Satoru Iwata",
+    "Gold and Silver",
+    "Game Boy",
+    "game development"
+  ],
+  "series_tag": "#G021",
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "Two regions on one cartridge",
+      "sub": "how Pokémon Gold and Silver fit",
+      "backdrop": "Game Boy Color",
+      "say": "Pokémon Gold and Silver hold two whole regions on a tiny Game Boy cartridge. One programmer made that possible. Here's how."
+    },
+    {
+      "kind": "photo",
+      "query": "Game Boy Color",
+      "caption": "The hardware it ran on",
+      "say": "Johto was the new region, but the team also wanted the original Kanto region. Game Boy cartridges held only a few megabytes at most, so there wasn't enough space. Fitting it all in took clever tricks."
+    },
+    {
+      "kind": "timeline",
+      "events": [
+        {
+          "year": "1996",
+          "text": "Red and Green in Japan"
+        },
+        {
+          "year": "1999",
+          "text": "Gold and Silver in Japan"
+        },
+        {
+          "year": "2002",
+          "text": "Iwata leads Nintendo"
+        }
+      ],
+      "backdrop": "Game Boy",
+      "say": "Iwata was an acclaimed programmer, and he helped by creating compression tools that shrank the graphics data."
+    },
+    {
+      "kind": "photo",
+      "query": "Satoru Iwata",
+      "caption": "Satoru Iwata, 2011",
+      "say": "That made room for both regions. Iwata later became Nintendo's president and led it until 2015. Not bad for one programmer."
+    },
+    {
+      "kind": "game",
+      "query": "Pokemon HeartGold and SoulSilver",
+      "caption": "Remake trailer footage",
+      "say": "It's one of gaming's best pieces of clever problem solving. Follow for more game development stories."
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Satoru_Iwata",
+    "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Gold_and_Silver"
+  ]
+}

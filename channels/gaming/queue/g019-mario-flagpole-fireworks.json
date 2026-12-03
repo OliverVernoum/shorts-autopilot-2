@@ -1,0 +1,63 @@
+{
+  "id": "g019-mario-flagpole-fireworks",
+  "title": "Super Mario Bros. fireworks: the timer digit that decides",
+  "description": "Super Mario Bros. fireworks trick: how the last digit of your timer at the flagpole decides how many fireworks you get.",
+  "tags": [
+    "Super Mario Bros",
+    "fireworks",
+    "hidden mechanics",
+    "NES",
+    "Nintendo"
+  ],
+  "series_tag": "#G019",
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "Mario's fireworks aren't random",
+      "sub": "the timer digit that decides",
+      "backdrop": "Nintendo Entertainment System",
+      "say": "At the end of a Super Mario Bros. level, fireworks sometimes go off. It isn't luck. It's your timer."
+    },
+    {
+      "kind": "photo",
+      "query": "Nintendo Entertainment System",
+      "caption": "The 1985 console",
+      "say": "On Nintendo's 1985 game, look at the last digit of the countdown when you grab the flagpole. Nobody tells you in the game."
+    },
+    {
+      "kind": "big",
+      "big": "1, 3, 6",
+      "sub": "the magic last digits",
+      "backdrop": "Nintendo Entertainment System",
+      "say": "If it ends in one, three or six, you get that many fireworks. Any other digit gets none."
+    },
+    {
+      "kind": "photo",
+      "query": "Fireworks",
+      "caption": "Fireworks over a city",
+      "say": "The game simply checks that digit when you touch the pole, so grabbing it a moment sooner or later changes the result."
+    },
+    {
+      "kind": "game",
+      "query": "Super Mario Bros.",
+      "caption": "Super Mario Bros. footage",
+      "say": "It's a tiny reward for good timing that players have found for decades."
+    },
+    {
+      "kind": "quiz",
+      "question": "Timer ends in 3 at the flagpole. Fireworks?",
+      "options": [
+        "None",
+        "Three",
+        "Six"
+      ],
+      "answer": 1,
+      "backdrop": "Nintendo Entertainment System",
+      "say": "Quick test. The timer ends in three. How many fireworks? Three. Try it yourself on your next run."
+    }
+  ],
+  "sources": [
+    "https://www.mariowiki.com/Firework",
+    "https://en.wikipedia.org/wiki/Super_Mario_Bros."
+  ]
+}

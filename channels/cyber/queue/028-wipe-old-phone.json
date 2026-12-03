@@ -1,0 +1,62 @@
+{
+  "id": "028-wipe-old-phone",
+  "title": "Selling an old phone? How to wipe it properly first",
+  "description": "Selling or recycling an old phone? Learn how to wipe it safely, sign out of your accounts and keep your photos and passwords private.",
+  "tags": [
+    "factory reset",
+    "selling a phone",
+    "phone privacy",
+    "iPhone",
+    "Android"
+  ],
+  "series_tag": "#028",
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "Selling your old phone?",
+      "sub": "wipe it properly first",
+      "backdrop": "Smartphone",
+      "say": "Upgrading this Christmas? Before you sell or give away your old phone, do this first."
+    },
+    {
+      "kind": "photo",
+      "query": "iPhone",
+      "caption": "Back up before anything else",
+      "say": "Save your photos and chats to a backup you can restore. Then sign out of your Apple or Google account, which also turns off the finding feature that locks a phone to you."
+    },
+    {
+      "kind": "steps",
+      "steps": [
+        "Back up photos and chats",
+        "Sign out of Apple or Google",
+        "Remove SIM and memory card",
+        "Factory reset the phone"
+      ],
+      "backdrop": "Smartphone",
+      "say": "Back up, sign out, remove the SIM and memory card, then run a factory reset."
+    },
+    {
+      "kind": "photo",
+      "query": "SIM card",
+      "caption": "Take the SIM and card out",
+      "say": "Your SIM holds your number, and a memory card can hold photos and files. Remove both before you hand anything over, and keep them somewhere safe."
+    },
+    {
+      "kind": "big",
+      "big": "Sign out first",
+      "sub": "then reset",
+      "backdrop": "Mobile phone",
+      "say": "Sign out before resetting, or the buyer may be locked out of a phone still tied to you."
+    },
+    {
+      "kind": "photo",
+      "query": "Smartphone",
+      "caption": "Modern phones encrypt storage",
+      "say": "Modern phones encrypt their storage, so a proper reset makes the old data unreadable to the next owner. Follow for more tips like this."
+    }
+  ],
+  "sources": [
+    "https://support.apple.com/en-gb/118426",
+    "https://support.google.com/android/answer/6088915"
+  ]
+}

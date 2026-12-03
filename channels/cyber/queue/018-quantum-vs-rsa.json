@@ -1,0 +1,70 @@
+{
+  "id": "018-quantum-vs-rsa",
+  "title": "Can quantum computers break RSA? What's real and what's hype",
+  "description": "Can quantum computers break RSA encryption? Here is what is real today, why harvest now decrypt later matters, and what protects you.",
+  "tags": [
+    "quantum computing",
+    "RSA encryption",
+    "post-quantum cryptography",
+    "encryption",
+    "NIST"
+  ],
+  "series_tag": "#018",
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "Is RSA about to break?",
+      "sub": "quantum computing, explained",
+      "backdrop": "Quantum computer",
+      "say": "Headlines keep asking if quantum computers are about to break encryption. Short answer, not today."
+    },
+    {
+      "kind": "photo",
+      "query": "Padlock",
+      "caption": "Today's encryption still holds",
+      "say": "RSA helps protect things like secure websites. Breaking a standard two-thousand-and-forty-eight bit key would need a huge, error-corrected quantum computer. Nothing close to that exists today."
+    },
+    {
+      "kind": "timeline",
+      "events": [
+        {
+          "year": "1994",
+          "text": "Shor's algorithm flags risk"
+        },
+        {
+          "year": "2016",
+          "text": "NIST starts a global search"
+        },
+        {
+          "year": "2024",
+          "text": "First new standards published"
+        }
+      ],
+      "backdrop": "Quantum computer",
+      "say": "The risk was described in 1994. NIST began a global search in 2016, and published its first post-quantum standards in 2024."
+    },
+    {
+      "kind": "photo",
+      "query": "Server rack",
+      "caption": "Copied now, read later",
+      "say": "The real worry is harvest now, decrypt later. Someone copies encrypted data today, hoping to open it years from now. That is why long-lived secrets are moving to new methods first."
+    },
+    {
+      "kind": "big",
+      "big": "Keep updating",
+      "sub": "new encryption arrives by update",
+      "backdrop": "Laptop computer",
+      "say": "For you, the defence is simple. Keep browsers and apps updated, so stronger encryption arrives automatically."
+    },
+    {
+      "kind": "photo",
+      "query": "Web browser",
+      "caption": "Updates bring new encryption",
+      "say": "Follow for more security, minus the hype."
+    }
+  ],
+  "sources": [
+    "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards",
+    "https://www.ncsc.gov.uk/whitepaper/preparing-for-quantum-safe-cryptography"
+  ]
+}

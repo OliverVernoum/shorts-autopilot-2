@@ -1,0 +1,71 @@
+{
+  "id": "026-key-copying",
+  "title": "Can a photo of your keys be copied? What's real and what to do",
+  "description": "Can someone copy a key from a photo? Researchers have shown it is possible. Learn how to protect your home and what locks help.",
+  "tags": [
+    "key copying",
+    "home security",
+    "physical security",
+    "lock safety",
+    "social media privacy"
+  ],
+  "series_tag": "#026",
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "Your keys in a photo?",
+      "sub": "what is real, what to do",
+      "backdrop": "Key",
+      "say": "That selfie holding your house keys could be a problem. Researchers have shown key cuts can be worked out from a clear photo."
+    },
+    {
+      "kind": "photo",
+      "query": "Key",
+      "caption": "The cuts are a pattern",
+      "say": "A normal key is a set of cut depths. A sharp, close-up image can reveal them, and a shop can duplicate a key in minutes. Treat key pictures like a password."
+    },
+    {
+      "kind": "clip",
+      "query": "Key duplicating machine",
+      "caption": "Duplicating takes minutes",
+      "say": "A machine traces the original key and cuts a copy. It doesn't ask who you are, and that is why a spare left with strangers matters."
+    },
+    {
+      "kind": "versus",
+      "left": {
+        "label": "Risky",
+        "items": [
+          "Close-up key photos",
+          "Spare left under a mat",
+          "Keys handed to strangers"
+        ]
+      },
+      "right": {
+        "label": "Better",
+        "items": [
+          "Blur or skip key photos",
+          "Smart lock with a code",
+          "Restricted key system"
+        ]
+      },
+      "backdrop": "Front door",
+      "say": "Avoid posting sharp key photos. A smart lock or a restricted key system makes copies much harder."
+    },
+    {
+      "kind": "clip",
+      "query": "Selfie",
+      "caption": "Blur or skip key photos",
+      "say": "Blur them, or simply don't post them. Your front door is worth protecting."
+    },
+    {
+      "kind": "photo",
+      "query": "Door lock",
+      "caption": "Ask a locksmith about upgrades",
+      "say": "A locksmith can fit a restricted-key cylinder, which only copies with authorisation. If keys go missing, change the lock. Follow for more."
+    }
+  ],
+  "sources": [
+    "https://cseweb.ucsd.edu/~savage/papers/CCS08Sneakey.pdf",
+    "https://www.securedbydesign.com/"
+  ]
+}

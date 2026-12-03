@@ -1,0 +1,63 @@
+{
+  "id": "g020-doom-fake-3d",
+  "title": "How Doom faked 3D: why you can't stack rooms",
+  "description": "How Doom faked 3D: id Software's engine used flat maps with floor and ceiling heights, which is why rooms never stack.",
+  "tags": [
+    "Doom",
+    "id Software",
+    "John Carmack",
+    "game engine",
+    "game development"
+  ],
+  "series_tag": "#G020",
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "Doom isn't really 3D",
+      "sub": "the clever trick behind it",
+      "backdrop": "Computer monitor",
+      "say": "Doom looks 3D, but it's secretly a flat map. That one trick explains its design."
+    },
+    {
+      "kind": "game",
+      "query": "Doom",
+      "caption": "Official trailer footage",
+      "say": "Released in 1993 by id Software, Doom's levels are drawn as flat floor plans, and each area has a floor height and a ceiling height. Many PCs of the time could run it."
+    },
+    {
+      "kind": "versus",
+      "left": {
+        "label": "It looks like",
+        "items": [
+          "Real 3D rooms",
+          "Floors stacked up"
+        ]
+      },
+      "right": {
+        "label": "It really is",
+        "items": [
+          "A flat map",
+          "Heights per area"
+        ]
+      },
+      "backdrop": "Computer monitor",
+      "say": "That's why you never see a room directly above another room in the original game."
+    },
+    {
+      "kind": "photo",
+      "query": "John Carmack",
+      "caption": "Programmer John Carmack",
+      "say": "Programmer John Carmack's engine could draw those maps quickly on 1993 PCs, which made fast, smooth action possible. The engine sorted what you could see quickly, using a technique called binary space partitioning."
+    },
+    {
+      "kind": "game",
+      "query": "Quake",
+      "caption": "Quake trailer footage",
+      "say": "The limit is also why it ran so well on slow PCs. Follow for more development tricks."
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Doom_(1993_video_game)",
+    "https://en.wikipedia.org/wiki/Doom_engine"
+  ]
+}

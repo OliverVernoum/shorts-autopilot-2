@@ -1,0 +1,76 @@
+{
+  "id": "023-usb-risks",
+  "title": "Unknown USB sticks and public chargers: what's the real risk?",
+  "description": "Are public USB chargers and found USB sticks dangerous? Learn the real risk, what is exaggerated, and a simple safe charging routine.",
+  "tags": [
+    "USB security",
+    "juice jacking",
+    "public charging",
+    "USB drive",
+    "device safety"
+  ],
+  "series_tag": "#023",
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "Found a USB stick?",
+      "sub": "and the charger myth",
+      "backdrop": "USB flash drive",
+      "say": "Never plug in a USB stick you found. Public chargers worry people too, so here is what is real."
+    },
+    {
+      "kind": "photo",
+      "query": "USB flash drive",
+      "caption": "Why strangers' drives are risky",
+      "say": "A USB device can pretend to be a keyboard and send commands the moment it connects. That is why a found stick is a real risk, however innocent it looks."
+    },
+    {
+      "kind": "versus",
+      "left": {
+        "label": "Higher risk",
+        "items": [
+          "Found USB sticks",
+          "Unknown cables as gifts"
+        ]
+      },
+      "right": {
+        "label": "Lower risk",
+        "items": [
+          "Your own charger and plug",
+          "A power bank",
+          "Data-blocking adapter"
+        ]
+      },
+      "backdrop": "USB cable",
+      "say": "Public charging ports are warned about often, but confirmed real-world cases are rare. Your own plug and cable removes the worry anyway."
+    },
+    {
+      "kind": "photo",
+      "query": "USB cable",
+      "caption": "Charge-only is the safest habit",
+      "say": "If you must use a shared port, choose a power-only cable or data blocker. If your phone asks to trust the connected device, say no."
+    },
+    {
+      "kind": "quiz",
+      "question": "A USB stick is found in a car park. Best move?",
+      "options": [
+        "Plug it in to find the owner",
+        "Hand it to lost property",
+        "Try it on an old laptop"
+      ],
+      "answer": 1,
+      "backdrop": "USB flash drive",
+      "say": "So, you find a stick in a car park. Plug it in, hand it in, or test it on an old laptop?"
+    },
+    {
+      "kind": "photo",
+      "query": "Power bank",
+      "caption": "A power bank dodges the issue",
+      "say": "Hand it in. Carry a power bank and you will rarely need a strange port. Follow for more."
+    }
+  ],
+  "sources": [
+    "https://www.ncsc.gov.uk/guidance/securing-your-devices",
+    "https://www.fcc.gov/juice-jacking-tips-to-avoid-it"
+  ]
+}

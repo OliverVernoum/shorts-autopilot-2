@@ -1,0 +1,72 @@
+{
+  "id": "020-fake-authenticator-apps",
+  "title": "Fake authenticator apps: how to spot fakes in an app store",
+  "description": "Fake authenticator and AI apps have been found in official app stores. Learn how to check an app is genuine before you trust it.",
+  "tags": [
+    "fake apps",
+    "authenticator app",
+    "app store security",
+    "two-factor authentication",
+    "malware"
+  ],
+  "series_tag": "#020",
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "Fake 2FA apps exist",
+      "sub": "even in official stores",
+      "backdrop": "Laptop computer",
+      "say": "Researchers have repeatedly found fake authenticator apps in official stores, some carrying malware. An app store listing is not a guarantee."
+    },
+    {
+      "kind": "photo",
+      "query": "Laptop computer",
+      "caption": "Official store is not proof",
+      "say": "Store checks catch a lot, but some bad apps slip through. A cloned name, logo and screenshots cost a criminal very little, so you need to check the details yourself."
+    },
+    {
+      "kind": "versus",
+      "left": {
+        "label": "Suspicious",
+        "items": [
+          "Odd or new publisher name",
+          "Few reviews, copied text",
+          "Asks for sign-in with email"
+        ]
+      },
+      "right": {
+        "label": "Trustworthy",
+        "items": [
+          "Publisher matches the brand",
+          "Linked from the official site",
+          "Long record of updates"
+        ]
+      },
+      "backdrop": "Smartphone",
+      "say": "Check who published it, how long it has existed, and whether the real company's own website links to it."
+    },
+    {
+      "kind": "photo",
+      "query": "Security token",
+      "caption": "Use the app your service names",
+      "say": "When you set up two-step login, use the app the service itself recommends, reached from its own settings page, not from a search result."
+    },
+    {
+      "kind": "big",
+      "big": "Verify first",
+      "sub": "publisher, age, official link",
+      "backdrop": "Mobile phone",
+      "say": "Verify before you install. Follow for the next check."
+    },
+    {
+      "kind": "photo",
+      "query": "Mobile phone",
+      "caption": "Check the publisher name",
+      "say": "Slow down for one minute and you skip a lot of trouble."
+    }
+  ],
+  "sources": [
+    "https://www.ncsc.gov.uk/guidance/using-two-factor-authentication",
+    "https://www.bleepingcomputer.com/"
+  ]
+}

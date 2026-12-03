@@ -1,0 +1,68 @@
+{
+  "id": "029-hacked-account-recovery",
+  "title": "Social account hacked? The first 5 things to do, in order",
+  "description": "Social media account hacked? Follow these five recovery steps in order, from official recovery to warning your friends safely.",
+  "tags": [
+    "hacked account",
+    "account recovery",
+    "social media security",
+    "two-factor authentication",
+    "identity theft"
+  ],
+  "series_tag": "#029",
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "Account hacked?",
+      "sub": "do these in order",
+      "backdrop": "Smartphone",
+      "say": "Your social account just got hijacked. Stay calm, and do these things in this order."
+    },
+    {
+      "kind": "photo",
+      "query": "Social media",
+      "caption": "Use the official recovery page",
+      "say": "Start from the service's own help page, never a link from a message. Recovery tools often use your email or phone to prove it's you."
+    },
+    {
+      "kind": "steps",
+      "steps": [
+        "Use the official recovery page",
+        "Change password, sign out everywhere",
+        "Turn on app-based two-step login",
+        "Check email forwarding rules",
+        "Warn friends another way"
+      ],
+      "backdrop": "Laptop computer",
+      "say": "Recover, change the password, turn on app-based two-step login, check email forwarding rules, then warn friends."
+    },
+    {
+      "kind": "photo",
+      "query": "Laptop computer",
+      "caption": "Secure the email account too",
+      "say": "Attackers often hide a forwarding rule in email to keep watching. Checking it, and removing unknown ones, stops them regaining access later."
+    },
+    {
+      "kind": "quiz",
+      "question": "A hacked friend asks you for money. First move?",
+      "options": [
+        "Send it, they're a friend",
+        "Call them on a known number",
+        "Reply asking for details"
+      ],
+      "answer": 1,
+      "backdrop": "Mobile phone",
+      "say": "One more thing. A friend's account asks you for money. What's your first move?"
+    },
+    {
+      "kind": "photo",
+      "query": "Mobile phone",
+      "caption": "Call, don't type",
+      "say": "Call them on a number you already have, then report the account to the platform. Follow for more."
+    }
+  ],
+  "sources": [
+    "https://www.ncsc.gov.uk/guidance/recovering-a-hacked-account",
+    "https://www.actionfraud.police.uk/"
+  ]
+}

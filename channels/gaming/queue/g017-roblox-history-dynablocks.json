@@ -1,0 +1,63 @@
+{
+  "id": "g017-roblox-history-dynablocks",
+  "title": "Roblox history: how a physics lab became a game platform",
+  "description": "Roblox history: how David Baszucki's physics education software led to DynaBlocks and then the Roblox platform players build on.",
+  "tags": [
+    "Roblox",
+    "David Baszucki",
+    "DynaBlocks",
+    "game history",
+    "user-generated content"
+  ],
+  "series_tag": "#G017",
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "Roblox began in a physics lab",
+      "sub": "from classroom software to games",
+      "backdrop": "Building blocks",
+      "say": "Roblox began as a physics education idea. The path from classroom software to a giant game platform is stranger than you'd think."
+    },
+    {
+      "kind": "photo",
+      "query": "Building blocks",
+      "caption": "Block building, the core idea",
+      "say": "David Baszucki co-founded Knowledge Revolution in 1989, which made Interactive Physics, a teaching tool for building and testing experiments. Teachers could use it to show students how physics works."
+    },
+    {
+      "kind": "timeline",
+      "events": [
+        {
+          "year": "1989",
+          "text": "Knowledge Revolution founded"
+        },
+        {
+          "year": "2004",
+          "text": "DynaBlocks work begins"
+        },
+        {
+          "year": "2006",
+          "text": "Roblox launches"
+        }
+      ],
+      "backdrop": "Computer lab",
+      "say": "Later he and Erik Cassel started a new project called DynaBlocks, which became Roblox in 2006."
+    },
+    {
+      "kind": "game",
+      "query": "Roblox",
+      "caption": "Official trailer footage",
+      "say": "The big idea stayed the same. Players build their own games with Roblox Studio, and other players try them. Creators can also earn Robux from their games."
+    },
+    {
+      "kind": "photo",
+      "query": "Tablet computer",
+      "caption": "Played on phones, tablets and PCs",
+      "say": "That's why Roblox feels endless. Most of what you play is made by other people. What's the best one you've tried?"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Roblox",
+    "https://corporate.roblox.com/"
+  ]
+}

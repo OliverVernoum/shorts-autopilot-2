@@ -1,0 +1,67 @@
+{
+  "id": "g011-steam-machine-2015-flop",
+  "title": "Steam Machine history: why Valve's first try flopped",
+  "description": "Steam Machine history explained: how Valve's first living-room PCs launched in 2015, why they stumbled, and what changed before the new one.",
+  "tags": [
+    "Steam Machine",
+    "Valve",
+    "SteamOS",
+    "Steam Deck",
+    "PC gaming"
+  ],
+  "series_tag": "#G011",
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "Steam Machines, round one",
+      "sub": "Valve has tried this before",
+      "backdrop": "Steam Deck",
+      "say": "Valve's new Steam Machine isn't its first. The first try, back in 2015, mostly flopped. Here's the history."
+    },
+    {
+      "kind": "photo",
+      "query": "Steam Controller",
+      "caption": "The Steam Controller, 2015",
+      "say": "In 2015, other companies built Steam Machines, small living-room PCs running Valve's Linux-based SteamOS. Valve made the Steam Controller to go with them. It used trackpads, a very different design from standard gamepads."
+    },
+    {
+      "kind": "timeline",
+      "events": [
+        {
+          "year": "2013",
+          "text": "Valve announces Steam Machines"
+        },
+        {
+          "year": "2015",
+          "text": "First machines go on sale"
+        },
+        {
+          "year": "2022",
+          "text": "Steam Deck launches"
+        },
+        {
+          "year": "2025",
+          "text": "New Steam Machine announced"
+        }
+      ],
+      "backdrop": "Valve Corporation",
+      "say": "Valve announced the idea in 2013, and the first machines reached stores in 2015."
+    },
+    {
+      "kind": "photo",
+      "query": "Steam Deck",
+      "caption": "Steam Deck, Valve's 2022 handheld",
+      "say": "They stumbled because few games ran natively on Linux, and a Windows PC cost about the same. Valve kept improving Linux compatibility, and that work paid off in the Steam Deck."
+    },
+    {
+      "kind": "game",
+      "query": "Portal 2",
+      "caption": "Official trailer footage",
+      "say": "Now Valve is trying the living room again, with much better compatibility behind it. Would you buy one? Tell us below."
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Steam_Machine_(computer)",
+    "https://www.theregister.com/2025/11/14/valve_steam_kit/"
+  ]
+}

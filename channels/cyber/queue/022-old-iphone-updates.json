@@ -1,0 +1,62 @@
+{
+  "id": "022-old-iphone-updates",
+  "title": "Old iPhone software: why apps stop working and updates matter",
+  "description": "Apps are starting to block older iPhone software. Learn why updates matter for security and how to switch on automatic updates.",
+  "tags": [
+    "iPhone updates",
+    "iOS security",
+    "software updates",
+    "WhatsApp",
+    "patching"
+  ],
+  "series_tag": "#022",
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "Your old iPhone, locked out",
+      "sub": "why updates matter",
+      "backdrop": "iPhone",
+      "say": "Apps are starting to block some older iPhone software. It looks annoying, but there is a security reason."
+    },
+    {
+      "kind": "photo",
+      "query": "iPhone",
+      "caption": "Messaging apps are dropping old iOS",
+      "say": "WhatsApp has reportedly started blocking logins on phones running outdated software, iPhones included. Developers can only protect you well on software that still receives fixes."
+    },
+    {
+      "kind": "big",
+      "big": "Updates fix holes",
+      "sub": "many are security patches",
+      "backdrop": "Smartphone screen",
+      "say": "Many updates quietly close security holes that attackers already know about. Delay them and you keep the hole."
+    },
+    {
+      "kind": "photo",
+      "query": "Smartphone",
+      "caption": "Fixes only help once installed",
+      "say": "Criminals reuse known flaws because many people delay updating. Installing promptly removes that easy route in, and it only takes a few minutes of your time."
+    },
+    {
+      "kind": "steps",
+      "steps": [
+        "Open Settings",
+        "Tap General",
+        "Tap Software Update",
+        "Switch on automatic updates"
+      ],
+      "backdrop": "iPhone",
+      "say": "Open Settings, tap General, then Software Update, and switch on automatic updates so it happens by itself."
+    },
+    {
+      "kind": "photo",
+      "query": "Smartphone charging",
+      "caption": "Update overnight while it charges",
+      "say": "If your phone is too old to update, plan a replacement soon, and avoid banking on it meanwhile. Follow for more."
+    }
+  ],
+  "sources": [
+    "https://support.apple.com/en-gb/109034",
+    "https://www.ncsc.gov.uk/collection/device-security-guidance/managing-deployed-devices/keeping-devices-up-to-date"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "024-ai-attacks-basics",
+  "title": "AI-assisted attacks: why the basics still stop them",
+  "description": "AI tools are helping attackers move faster, but the basics still work. Learn the four defences that matter most, in plain English.",
+  "tags": [
+    "AI cyberattacks",
+    "patching",
+    "multi-factor authentication",
+    "password hygiene",
+    "cyber defence"
+  ],
+  "series_tag": "#024",
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "AI hacking is faster",
+      "sub": "but your basics still work",
+      "backdrop": "Server rack",
+      "say": "AI tools are helping attackers move faster. In one reported case, researchers said AI helped breach a company in under ten hours, a job that usually takes about two weeks."
+    },
+    {
+      "kind": "photo",
+      "query": "Data center",
+      "caption": "Speed is the change, not the method",
+      "say": "Much of this is familiar. AI helps with old steps, like finding exposed systems and trying weak logins faster. That means the old defences still bite, and they still matter."
+    },
+    {
+      "kind": "big",
+      "big": "Hours, not weeks",
+      "sub": "attack speed is rising",
+      "backdrop": "Data center",
+      "say": "Faster attacks leave less time to react, so prevention matters more than ever before."
+    },
+    {
+      "kind": "photo",
+      "query": "Computer keyboard",
+      "caption": "Make the easy routes disappear",
+      "say": "Attackers need an open door. Unpatched software, reused passwords and missing multi-factor login are the doors that automation finds fastest."
+    },
+    {
+      "kind": "steps",
+      "steps": [
+        "Install updates quickly",
+        "Unique password everywhere",
+        "Multi-factor login switched on",
+        "Close unused admin access"
+      ],
+      "backdrop": "Server rack",
+      "say": "Update quickly, use unique passwords, switch on multi-factor login, and close admin access you don't use."
+    },
+    {
+      "kind": "photo",
+      "query": "Padlock",
+      "caption": "Boring defences still win",
+      "say": "Do those four and automation loses its easiest wins, whether a human or a machine is behind the attack. Follow for more."
+    }
+  ],
+  "sources": [
+    "https://www.ncsc.gov.uk/collection/cyber-security-toolkit",
+    "https://www.bleepingcomputer.com/"
+  ]
+}

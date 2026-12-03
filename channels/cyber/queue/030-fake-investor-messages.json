@@ -1,0 +1,62 @@
+{
+  "id": "030-fake-investor-messages",
+  "title": "Fake investor or recruiter messages: 4 checks before you reply",
+  "description": "Scammers pose as investors or recruiters to get your sign-in or install malware. Learn four checks to run before you reply.",
+  "tags": [
+    "investment scams",
+    "recruiter scams",
+    "impersonation",
+    "business email",
+    "verification"
+  ],
+  "series_tag": "#030",
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "Investor wants a call?",
+      "sub": "check before you reply",
+      "backdrop": "Business meeting",
+      "say": "Scammers posing as venture capital investors have targeted founders for years. Flattering offers are an old trick."
+    },
+    {
+      "kind": "photo",
+      "query": "Laptop computer",
+      "caption": "Flattery is the bait",
+      "say": "They praise your work, then push you to a meeting link or shared document. The goal is your sign-in, or getting you to install something harmful before you notice."
+    },
+    {
+      "kind": "big",
+      "big": "Unasked offers",
+      "sub": "check before replying",
+      "backdrop": "Handshake",
+      "say": "An unexpected offer is not proof of anything. Treat it as unverified until you check."
+    },
+    {
+      "kind": "photo",
+      "query": "Business card",
+      "caption": "Verify the person independently",
+      "say": "Find the firm yourself, through its official website, and contact the person there. Real investors expect that."
+    },
+    {
+      "kind": "steps",
+      "steps": [
+        "Contact them via the official website",
+        "Never install software they send",
+        "Don't sign in through shared links",
+        "Slow down, urgency is a tactic"
+      ],
+      "backdrop": "Business meeting",
+      "say": "Use the official site, never install their software, don't sign in from shared links, and slow down."
+    },
+    {
+      "kind": "photo",
+      "query": "Handshake",
+      "caption": "Real deals can wait",
+      "say": "A genuine deal survives a day of checking, and a real investor will not mind. Follow for more."
+    }
+  ],
+  "sources": [
+    "https://www.ic3.gov/",
+    "https://www.ncsc.gov.uk/collection/phishing-scams"
+  ]
+}

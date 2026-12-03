@@ -1,0 +1,54 @@
+{
+  "id": "g013-rdr2-arthur-hair-growth",
+  "title": "Red Dead Redemption 2 details: Arthur's hair really grows",
+  "description": "Red Dead Redemption 2 hidden details: how Arthur Morgan's hair and beard grow over time, and how horse bonding works.",
+  "tags": [
+    "Red Dead Redemption 2",
+    "Rockstar Games",
+    "hidden details",
+    "Arthur Morgan",
+    "game design"
+  ],
+  "series_tag": "#G013",
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "Arthur's hair keeps growing",
+      "sub": "tiny details in Red Dead 2",
+      "backdrop": "Wild West town",
+      "say": "Red Dead Redemption 2 tracks your hair. Leave Arthur Morgan alone long enough and his hair and beard grow out."
+    },
+    {
+      "kind": "game",
+      "query": "Red Dead Redemption 2",
+      "caption": "Official trailer footage",
+      "say": "Rockstar built a body that reacts to your choices. Hair grows as in-game days pass, and you can visit a barber to trim it. It also tracks Arthur's weight, which changes depending on how much he eats."
+    },
+    {
+      "kind": "steps",
+      "steps": [
+        "Time passes",
+        "Hair and beard grow",
+        "Visit the barber"
+      ],
+      "backdrop": "Barber pole",
+      "say": "It's a small system, but it makes the character feel lived in."
+    },
+    {
+      "kind": "photo",
+      "query": "Quarter Horse",
+      "caption": "A horse like Arthur's",
+      "say": "Horses have their own relationship system. Feed and brush yours and the bond grows, so it trusts you more in tense moments."
+    },
+    {
+      "kind": "game",
+      "query": "Red Dead Redemption",
+      "caption": "Series trailer footage",
+      "say": "Little details like these are part of why the 2018 game is still studied by developers and fans. Share your favorite below."
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Red_Dead_Redemption_2",
+    "https://www.rockstargames.com/reddeadredemption2"
+  ]
+}

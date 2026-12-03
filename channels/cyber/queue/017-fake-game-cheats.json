@@ -1,0 +1,72 @@
+{
+  "id": "017-fake-game-cheats",
+  "title": "Free game cheats: how fake cheat downloads steal accounts",
+  "description": "Fake game cheats and mods are a growing way to steal gaming and email logins. Learn the red flags before you download anything.",
+  "tags": [
+    "game cheats malware",
+    "gaming security",
+    "infostealer",
+    "account theft",
+    "download safety"
+  ],
+  "series_tag": "#017",
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "Free cheats cost more",
+      "sub": "fake cheat downloads",
+      "backdrop": "Video game controller",
+      "say": "That free game cheat might not cheat the game at all. It might quietly steal your accounts instead."
+    },
+    {
+      "kind": "photo",
+      "query": "Gaming computer",
+      "caption": "Cheat downloads target gamers",
+      "say": "Security researchers have reported fake cheats, cracks and mods spread through game portals and file-sharing sites. They are built to trick players into running software that steals saved passwords and logins."
+    },
+    {
+      "kind": "versus",
+      "left": {
+        "label": "Red flags",
+        "items": [
+          "Says switch off antivirus",
+          "Brand new uploader",
+          "Zip file with a password"
+        ]
+      },
+      "right": {
+        "label": "Safer",
+        "items": [
+          "Official mod stores",
+          "Antivirus left switched on",
+          "Playing without cheats"
+        ]
+      },
+      "backdrop": "Computer monitor",
+      "say": "The warning signs are a download that tells you to switch off your antivirus, or a brand new uploader. Official mod stores are far safer."
+    },
+    {
+      "kind": "photo",
+      "query": "Computer keyboard",
+      "caption": "Stolen logins get reused",
+      "say": "Stolen game logins are sold or reused on other sites, and cheating can get you banned anyway. If you already ran one, change your passwords from a clean device and turn on two-step login."
+    },
+    {
+      "kind": "big",
+      "big": "Skip the cheat",
+      "sub": "your accounts are worth more",
+      "backdrop": "Video game controller",
+      "say": "So skip the cheat and keep your accounts."
+    },
+    {
+      "kind": "photo",
+      "query": "Headphones",
+      "caption": "Your account outlasts any win",
+      "say": "Remember, no ranking is worth losing your email, your bank details or years of progress. Follow for the next safety check."
+    }
+  ],
+  "sources": [
+    "https://www.ncsc.gov.uk/collection/phishing-scams",
+    "https://www.bleepingcomputer.com/"
+  ]
+}

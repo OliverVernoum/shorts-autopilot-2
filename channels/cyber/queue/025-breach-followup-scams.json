@@ -1,0 +1,62 @@
+{
+  "id": "025-breach-followup-scams",
+  "title": "Breach follow-up scams: why the second call is the real risk",
+  "description": "After a data breach, scammers use leaked details to sound convincing. Learn how follow-up calls work and the call-back habit that stops them.",
+  "tags": [
+    "data breach scams",
+    "phone scams",
+    "vishing",
+    "bank fraud",
+    "call back rule"
+  ],
+  "series_tag": "#025",
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "After the breach, the call",
+      "sub": "leaked details sound convincing",
+      "backdrop": "Telephone",
+      "say": "Big breaches in the news bring a second danger. A caller who knows your details sounds trustworthy."
+    },
+    {
+      "kind": "photo",
+      "query": "Telephone",
+      "caption": "They know a little about you",
+      "say": "Criminals can combine leaked details like your name, adviser or account type to sound official. Knowing facts about you is not proof they are who they claim."
+    },
+    {
+      "kind": "big",
+      "big": "Not proof",
+      "sub": "knowing your details",
+      "backdrop": "Mobile phone",
+      "say": "A caller knowing your details proves nothing. Genuine firms don't mind you hanging up."
+    },
+    {
+      "kind": "photo",
+      "query": "Call center",
+      "caption": "Pressure is the giveaway",
+      "say": "Urgent talk about frozen accounts or safe accounts is a classic pressure move. Genuine providers will never ask for your full PIN or password."
+    },
+    {
+      "kind": "steps",
+      "steps": [
+        "Don't confirm any details",
+        "Hang up politely",
+        "Call the number on your card",
+        "Report it to your provider"
+      ],
+      "backdrop": "Telephone",
+      "say": "Don't confirm anything, hang up, then ring the number on your card. Ideally use a different phone, then report it."
+    },
+    {
+      "kind": "photo",
+      "query": "Credit card",
+      "caption": "Use the number you already trust",
+      "say": "That call-back habit beats even a very convincing script. Follow for more."
+    }
+  ],
+  "sources": [
+    "https://www.ncsc.gov.uk/collection/phishing-scams",
+    "https://www.actionfraud.police.uk/"
+  ]
+}

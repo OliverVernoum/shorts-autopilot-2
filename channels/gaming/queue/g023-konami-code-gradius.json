@@ -1,0 +1,54 @@
+{
+  "id": "g023-konami-code-gradius",
+  "title": "The Konami code: why a testing shortcut escaped into games",
+  "description": "Konami code origin: how Kazuhisa Hashimoto added a cheat to Gradius to make testing easier, and why it spread across games.",
+  "tags": [
+    "Konami code",
+    "Gradius",
+    "Contra",
+    "Konami",
+    "game history"
+  ],
+  "series_tag": "#G023",
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "The Konami code was a shortcut",
+      "sub": "built to test a hard game",
+      "backdrop": "NES controller",
+      "say": "The most famous cheat code ever was built so a programmer could test his own game."
+    },
+    {
+      "kind": "photo",
+      "query": "NES controller",
+      "caption": "The classic NES pad",
+      "say": "Kazuhisa Hashimoto was working on the 1986 NES version of Gradius. It was hard to test, so he added a button sequence that gave full power-ups. He said he forgot to remove it before release."
+    },
+    {
+      "kind": "steps",
+      "steps": [
+        "Up Up Down Down",
+        "Left Right Left Right",
+        "B A Start"
+      ],
+      "backdrop": "NES controller",
+      "say": "He left it in. Players found it, and Konami reused the sequence in other games. The sequence became a legend."
+    },
+    {
+      "kind": "game",
+      "query": "Contra Operation Galuga",
+      "caption": "Official trailer footage",
+      "say": "In Contra on the original NES, the same sequence gives thirty lives, which became its most famous use. Many players still know it by heart."
+    },
+    {
+      "kind": "photo",
+      "query": "Arcade cabinet",
+      "caption": "Gradius began in arcades",
+      "say": "What began as a shortcut ended up everywhere. Do you still remember it? Say it in the comments."
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Konami_Code",
+    "https://en.wikipedia.org/wiki/Contra_(video_game)"
+  ]
+}

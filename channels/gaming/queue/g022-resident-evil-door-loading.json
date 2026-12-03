@@ -1,0 +1,61 @@
+{
+  "id": "g022-resident-evil-door-loading",
+  "title": "Resident Evil's doors: the animation that hid the loading",
+  "description": "Resident Evil door animations explained: how Capcom's 1996 PlayStation game hid load times behind slow door-opening scenes.",
+  "tags": [
+    "Resident Evil",
+    "Capcom",
+    "PlayStation",
+    "loading screens",
+    "game development"
+  ],
+  "series_tag": "#G022",
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "Those slow doors were loading",
+      "sub": "Resident Evil's hidden trick",
+      "backdrop": "PlayStation (console)",
+      "say": "Resident Evil's slow door animations weren't only for scares. They were hiding loading."
+    },
+    {
+      "kind": "game",
+      "query": "Resident Evil",
+      "caption": "Official trailer footage",
+      "say": "The 1996 game used pre-drawn backgrounds, and the console needed time to load the next room from the disc. Capcom made the most of it."
+    },
+    {
+      "kind": "photo",
+      "query": "Compact disc",
+      "caption": "Games loaded from discs",
+      "say": "Reading from a disc was slow compared with memory, so the console needed a way to cover the wait."
+    },
+    {
+      "kind": "steps",
+      "steps": [
+        "Open the door",
+        "Animation plays",
+        "Next room loads"
+      ],
+      "backdrop": "PlayStation (console)",
+      "say": "The door animation does exactly that."
+    },
+    {
+      "kind": "photo",
+      "query": "PlayStation (console)",
+      "caption": "The original PlayStation",
+      "say": "So when you open a door, the game plays a short animation while it loads what's behind it. Later games kept the idea with elevators and crawl spaces."
+    },
+    {
+      "kind": "big",
+      "big": "Hidden loading",
+      "sub": "a door as a loading screen",
+      "backdrop": "PlayStation (console)",
+      "say": "It adds tension and spares players a blank wait. Spot it in any game with a squeeze through a gap."
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Resident_Evil_(1996_video_game)",
+    "https://en.wikipedia.org/wiki/Loading_screen"
+  ]
+}

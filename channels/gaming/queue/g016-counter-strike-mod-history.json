@@ -1,0 +1,67 @@
+{
+  "id": "g016-counter-strike-mod-history",
+  "title": "Counter-Strike history: how a Half-Life mod became an esport",
+  "description": "Counter-Strike history: how two fans turned a Half-Life mod into a Valve game that grew into a worldwide esport.",
+  "tags": [
+    "Counter-Strike",
+    "Half-Life",
+    "Valve",
+    "esports",
+    "game history"
+  ],
+  "series_tag": "#G016",
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "Counter-Strike began as a mod",
+      "sub": "two fans, one Half-Life hack",
+      "backdrop": "LAN party",
+      "say": "Counter-Strike wasn't made by Valve. It started as a free fan mod for Half-Life."
+    },
+    {
+      "kind": "photo",
+      "query": "LAN party",
+      "caption": "Players at a LAN event",
+      "say": "Minh Le and Jess Cliffe built it, and the first beta appeared in 1999. It spread quickly through the community, especially at LAN parties. Matches are short rounds where one team tries to plant a bomb and the other defends."
+    },
+    {
+      "kind": "timeline",
+      "events": [
+        {
+          "year": "1999",
+          "text": "Mod beta released"
+        },
+        {
+          "year": "2000",
+          "text": "Valve hires its creators"
+        },
+        {
+          "year": "2012",
+          "text": "Global Offensive launches"
+        },
+        {
+          "year": "2023",
+          "text": "Counter-Strike 2 arrives"
+        }
+      ],
+      "backdrop": "Valve Corporation",
+      "say": "Valve noticed, brought the creators on board in 2000, and turned the mod into an official game."
+    },
+    {
+      "kind": "game",
+      "query": "Counter-Strike 2",
+      "caption": "Official trailer footage",
+      "say": "Today it's one of the biggest esports on Earth, with major tournaments like the PGL Major filling arenas. It has been played competitively for more than two decades."
+    },
+    {
+      "kind": "photo",
+      "query": "Esports",
+      "caption": "Esports arenas today",
+      "say": "Not bad for a fan project that began as a free download. Follow for more game history."
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Counter-Strike",
+    "https://www.counter-strike.net/"
+  ]
+}

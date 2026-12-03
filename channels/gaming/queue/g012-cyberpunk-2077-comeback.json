@@ -1,0 +1,67 @@
+{
+  "id": "g012-cyberpunk-2077-comeback",
+  "title": "Cyberpunk 2077 history: from store ban to comeback",
+  "description": "Cyberpunk 2077 history: how CD Projekt Red's 2020 launch went wrong, why Sony pulled it, and how updates and Phantom Liberty rebuilt it.",
+  "tags": [
+    "Cyberpunk 2077",
+    "CD Projekt Red",
+    "Phantom Liberty",
+    "game history",
+    "PlayStation"
+  ],
+  "series_tag": "#G012",
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "Cyberpunk 2077's comeback",
+      "sub": "from store ban to bestseller",
+      "backdrop": "Night City",
+      "say": "Cyberpunk 2077 was once pulled from the PlayStation Store. Today it's back among the top sellers. Here's how that happened."
+    },
+    {
+      "kind": "game",
+      "query": "Cyberpunk 2077",
+      "caption": "Official trailer footage",
+      "say": "It launched on December tenth, 2020, and the console versions ran badly, with crashes and glitches. Within a week, Sony removed it from the PlayStation Store and offered refunds. It was a big moment for the studio behind The Witcher 3."
+    },
+    {
+      "kind": "timeline",
+      "events": [
+        {
+          "year": "Dec 2020",
+          "text": "Launches on December 10"
+        },
+        {
+          "year": "Dec 2020",
+          "text": "Pulled from PlayStation Store"
+        },
+        {
+          "year": "Jun 2023",
+          "text": "Returns to PlayStation Store"
+        },
+        {
+          "year": "Sep 2023",
+          "text": "Phantom Liberty expansion"
+        }
+      ],
+      "backdrop": "PlayStation 4",
+      "say": "CD Projekt Red kept patching, and the game returned to the PlayStation Store in June 2023."
+    },
+    {
+      "kind": "photo",
+      "query": "PlayStation 4",
+      "caption": "The console it struggled on",
+      "say": "The older consoles were the hardest hit, because the game had been built for much stronger hardware than a base PlayStation 4."
+    },
+    {
+      "kind": "game",
+      "query": "Cyberpunk 2077 Phantom Liberty",
+      "caption": "Phantom Liberty trailer footage",
+      "say": "Years of fixes and a 2023 expansion turned a disaster into a comeback story. Follow for more game history."
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Cyberpunk_2077",
+    "https://www.cyberpunk.net/"
+  ]
+}

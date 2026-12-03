@@ -1,0 +1,54 @@
+{
+  "id": "g014-rayman-legends-music-levels",
+  "title": "Rayman Legends music levels: how gameplay follows the beat",
+  "description": "Rayman Legends music levels explained: how Ubisoft built platforming around song rhythm so jumps, punches and hazards land on the beat.",
+  "tags": [
+    "Rayman Legends",
+    "Ubisoft",
+    "music levels",
+    "rhythm",
+    "platformer"
+  ],
+  "series_tag": "#G014",
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "A platformer built on rhythm",
+      "sub": "Rayman Legends' music levels",
+      "backdrop": "Concert stage",
+      "say": "Rayman Legends has levels where every jump lands on the beat. It's platforming built like a song."
+    },
+    {
+      "kind": "game",
+      "query": "Rayman Legends",
+      "caption": "Official trailer footage",
+      "say": "In the 2013 game, each music level is set to a song, such as Black Betty. Enemies, hazards and sound effects are timed to the music. The music drives everything."
+    },
+    {
+      "kind": "steps",
+      "steps": [
+        "Song starts",
+        "Hazards hit the beat",
+        "You jump in rhythm"
+      ],
+      "backdrop": "Metronome",
+      "say": "So the level teaches you the rhythm. Miss a beat and you miss a jump."
+    },
+    {
+      "kind": "photo",
+      "query": "Metronome",
+      "caption": "A metronome keeps the beat",
+      "say": "Because a song has a fixed tempo, designers can place obstacles precisely, and every player hears the same cues. Playing it feels more like performing a song than clearing a stage. Ubisoft Montpellier made the game, and fans still talk about these levels."
+    },
+    {
+      "kind": "game",
+      "query": "Rayman Origins",
+      "caption": "Rayman Origins trailer footage",
+      "say": "Many players point to them as the game's highlight. Which music level is your favorite?"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Rayman_Legends",
+    "https://www.ubisoft.com/"
+  ]
+}

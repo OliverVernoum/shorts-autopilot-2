@@ -1,0 +1,61 @@
+{
+  "id": "g018-minecraft-creeper-mistake",
+  "title": "Minecraft's creeper: the modeling mistake that became a mob",
+  "description": "Minecraft creeper origin: how a pig model gone wrong, according to creator Markus Persson, became the game's most famous monster.",
+  "tags": [
+    "Minecraft",
+    "creeper",
+    "Markus Persson",
+    "game development",
+    "happy accident"
+  ],
+  "series_tag": "#G018",
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "The creeper was a mistake",
+      "sub": "a pig model gone wrong",
+      "backdrop": "Pig",
+      "say": "Minecraft's most famous monster started as a modeling mistake."
+    },
+    {
+      "kind": "game",
+      "query": "Minecraft",
+      "caption": "Official trailer footage",
+      "say": "Creator Markus Persson said in 2009 that he was making a pig and mixed up the length and height. The result was tall and strange, and it became the creeper."
+    },
+    {
+      "kind": "photo",
+      "query": "Markus Persson",
+      "caption": "Creator Markus Persson",
+      "say": "The creeper appeared early in Minecraft's development, around 2009, and millions of players have met it since, usually with a loud hiss right before the blast."
+    },
+    {
+      "kind": "steps",
+      "steps": [
+        "Start with a pig",
+        "Mix up the size",
+        "Keep the result"
+      ],
+      "backdrop": "Pig",
+      "say": "Nobody planned the monster. The mistake simply looked better than the plan, so he kept it."
+    },
+    {
+      "kind": "photo",
+      "query": "Domestic pig",
+      "caption": "A real pig, the planned shape",
+      "say": "That's the planned shape. The mistake made something tall and upright, standing on four short legs, with no arms."
+    },
+    {
+      "kind": "big",
+      "big": "Silent and sudden",
+      "sub": "a happy accident",
+      "backdrop": "Pig",
+      "say": "It fits the game well, because the creeper sneaks up and explodes. Follow for more happy accidents."
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Creeper_(Minecraft)",
+    "https://minecraft.wiki/w/Creeper"
+  ]
+}
