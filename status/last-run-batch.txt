@@ -12,4 +12,4 @@
 [gaming] 25 videos on the channel, titles saved to youtube_titles.txt
 daily upload budget (6) used; next run carries on
 scheduled up to: {"long-cyber": "2026-12-04T15:07:00+00:00", "long-gaming": "2026-12-04T16:07:00+00:00", "short-cyber": "2026-12-03T17:07:00+00:00", "short-gaming": "2026-12-03T19:07:00+00:00"}; uploads today 6/6
-run at 2026-12-03T21:07:04Z (batch)
+run at 2026-12-03T22:07:04Z (batch)
