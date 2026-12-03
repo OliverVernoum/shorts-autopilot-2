@@ -269,5 +269,36 @@
         }
       ]
     }
-  ]
+  ],
+  "credits": [
+    "Frank Herbert: Unknown photographer / Public domain / Wikimedia Commons",
+    "Frank Herbert: Bain / Public domain / Wikimedia Commons",
+    "Dune II: Islander61 / CC BY-SA 4.0 / Wikimedia Commons",
+    "Computer mouse: Original:  Alexander Klepnev\nDerivative work:  IamMM / CC BY-SA 4.0 / Wikimedia Commons",
+    "Computer mouse: FASTILY / CC BY-SA 4.0 / Wikimedia Commons",
+    "Computer mouse: Pittigrilli / CC BY-SA 4.0 / Wikimedia Commons",
+    "StarCraft: Guywelch2000 / CC BY-SA 4.0 / Wikimedia Commons",
+    "StarCraft: BrokenSphere / CC BY-SA 3.0 / Wikimedia Commons",
+    "StarCraft: Christo / CC BY-SA 4.0 / Wikimedia Commons",
+    "Seoul: Syced / CC0 / Wikimedia Commons",
+    "Age of Empires II: Age of Empires / CC BY 3.0 / Wikimedia Commons",
+    "Traffic jam: Base / CC BY-SA 4.0 / Wikimedia Commons",
+    "Traffic jam: Kristinabudiati / CC BY-SA 4.0 / Wikimedia Commons",
+    "Traffic jam: NOMAD / CC BY 2.0 / Wikimedia Commons",
+    "Total War: Warhammer: Total War / CC BY 3.0 / Wikimedia Commons"
+  ],
+  "video_id": "X1OxwgoMMnA",
+  "url": "https://youtu.be/X1OxwgoMMnA",
+  "published_at": "2026-12-03T11:31:28+00:00",
+  "privacy": "scheduled 2026-12-04T16:07:00Z",
+  "duration_s": 318.7,
+  "chapter_starts": [
+    0.0,
+    60.6,
+    110.2,
+    160.2,
+    227.4,
+    275.2
+  ],
+  "scheduled_for": "2026-12-04T16:07:00+00:00"
 }
