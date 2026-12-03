@@ -1,0 +1,273 @@
+{
+  "id": "L003-security-updates-why-they-matter",
+  "title": "Why Software Updates Matter: WannaCry and Your Old Devices",
+  "description": "Security updates are the cheapest protection you will ever get, and ignoring them has real consequences. This video explains what a software update actually fixes, how the 2017 WannaCry outbreak hit NHS hospitals despite a fix being available, why old phones, computers and routers become a risk once support ends, and how to spot fake update pop-ups. It ends with a simple routine that takes five minutes a month.",
+  "tags": [
+    "software updates",
+    "why updates matter",
+    "WannaCry",
+    "NHS cyber attack",
+    "end of support",
+    "Windows 10 end of support",
+    "automatic updates",
+    "fake update scam",
+    "phone security updates",
+    "cyber security for beginners"
+  ],
+  "thumb_text": "The update you keep ignoring",
+  "thumb_highlight": "ignoring",
+  "chapters": [
+    {
+      "title": "The update you keep ignoring",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "The update you postpone",
+          "sub": "and the race you didn't know about",
+          "backdrop": "Laptop computer",
+          "say": "That update notification you keep tapping remind me tomorrow on. It isn't about new emojis. It's usually a race you didn't know you were in. In this video, you'll see what an update really fixes, how one missed update brought hospitals to a halt, and a five-minute routine that makes sure you're never the easy target."
+        },
+        {
+          "kind": "photo",
+          "query": "Smartphone",
+          "caption": "The notification you keep delaying",
+          "say": "WhatsApp was reported to be logging out some iPhones that were running older versions of iOS, and asking owners to update, after attacks that reportedly used malicious websites against out-of-date phones. Whatever the final details turn out to be, the message is clear: the companies running the apps are starting to treat old software as a danger."
+        },
+        {
+          "kind": "big",
+          "big": "A fix, then a race",
+          "sub": "who moves first wins",
+          "backdrop": "Computer monitor",
+          "say": "Here's the core idea. When a flaw is found in software, the maker releases a fix. From that moment, the flaw is no longer a secret. Criminals can study what was fixed, and they start looking for people who haven't installed it yet. Your update is the finish line of that race."
+        },
+        {
+          "kind": "photo",
+          "query": "Computer keyboard",
+          "caption": "Fixes are public, so speed matters",
+          "say": "Most successful attacks don't use clever, brand-new tricks. They use weaknesses that were fixed months ago, against people and organisations who simply hadn't applied the fix. That's good news, because it means installing updates is one of the few security steps that really does work, and costs nothing."
+        }
+      ]
+    },
+    {
+      "title": "What an update really fixes",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Updates close holes",
+          "sub": "not just add features",
+          "backdrop": "Computer monitor",
+          "say": "Let's be clear about what you're installing. Software is written by people, and big programs contain millions of lines of code. Mistakes happen, and some mistakes become security holes. Researchers and the companies themselves keep finding them. A security update is the patch over the hole."
+        },
+        {
+          "kind": "clip",
+          "query": "Computer monitor",
+          "caption": "Software with millions of lines of code",
+          "say": "Some of those holes are serious. Security researchers have reported serious flaws in the media decoders that play audio and video on Android, some of which could in theory be abused without the owner tapping anything. Google's regular security updates have included fixes for flaws like that. If your phone stays up to date, the fix reaches you. If it doesn't, the hole stays open."
+        },
+        {
+          "kind": "versus",
+          "left": {
+            "label": "Updated device",
+            "items": [
+              "Known holes patched",
+              "Maker still checking",
+              "Attackers need new tricks"
+            ]
+          },
+          "right": {
+            "label": "Out-of-date device",
+            "items": [
+              "Known holes still open",
+              "Public details of the flaw",
+              "Easy target for criminals"
+            ]
+          },
+          "backdrop": "Padlock",
+          "say": "That's the whole difference. An updated device makes attackers work harder. A neglected one lets them use recipes that are already public. And crucially, you don't need to be a target. Criminals run automated scans looking for anyone with the old weakness, the way a burglar tries every door on a street."
+        },
+        {
+          "kind": "photo",
+          "query": "Wi-Fi router",
+          "caption": "Routers need updates too",
+          "say": "It isn't just phones and laptops. Routers, smart TVs, cameras and doorbells all run software too. Many update themselves. Some don't, and need checking. If a device connects to your network, it's worth knowing whether it's still getting updates."
+        }
+      ]
+    },
+    {
+      "title": "A real case: WannaCry",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "WannaCry, May 2017",
+          "sub": "a fix existed two months earlier",
+          "backdrop": "Hospital building",
+          "say": "In May 2017, a ransomware worm called WannaCry spread around the world in hours. It locked files on computers and demanded payment. It exploited a flaw in Windows, and here's the painful part: Microsoft had already released a fix for that flaw about two months before."
+        },
+        {
+          "kind": "photo",
+          "query": "Hospital building",
+          "caption": "The NHS was badly affected",
+          "say": "The UK's National Audit Office investigated afterwards. It found that at least eighty-one of the two hundred and thirty-six NHS trusts in England were disrupted, and that an estimated nineteen thousand or more appointments were cancelled. It also said the NHS wasn't specifically targeted. WannaCry spread to whoever hadn't patched."
+        },
+        {
+          "kind": "timeline",
+          "events": [
+            {
+              "year": "Mar 2017",
+              "text": "Microsoft releases the fix"
+            },
+            {
+              "year": "12 May",
+              "text": "WannaCry spreads worldwide"
+            },
+            {
+              "year": "May 2017",
+              "text": "NHS appointments cancelled"
+            },
+            {
+              "year": "Later",
+              "text": "Lessons on patching"
+            }
+          ],
+          "backdrop": "Server room",
+          "say": "Look at the timeline. The fix was available in March. The outbreak came in May. Organisations that had installed the March update, or had switched off the old file-sharing feature that was abused, were largely protected. Those still running old, unpatched or unsupported systems weren't."
+        },
+        {
+          "kind": "photo",
+          "query": "Ambulance",
+          "caption": "Real harm from a missing update",
+          "say": "That's why this matters beyond one person's laptop. The weak point was not a genius criminal. It was the gap between a fix being available and a fix being installed. That gap is where almost all the damage happens, and it's the one thing you can control at home."
+        }
+      ]
+    },
+    {
+      "title": "When support ends",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "When updates stop",
+          "sub": "old devices become a risk",
+          "backdrop": "Smartphone",
+          "say": "Now the harder problem. Every device has a support lifetime. When it ends, the maker stops releasing security fixes, and every new flaw found stays open forever. The device still works. It just isn't safe in the same way."
+        },
+        {
+          "kind": "photo",
+          "query": "Laptop computer",
+          "caption": "Free Windows 10 support ended in 2025",
+          "say": "A big example: Microsoft ended regular support for Windows 10 in October 2025. Computers that can't run Windows 11 don't have to be thrown away, but you should check your options, such as the paid extended updates that were offered, upgrading hardware, or switching to a different supported system."
+        },
+        {
+          "kind": "versus",
+          "left": {
+            "label": "Still supported",
+            "items": [
+              "Gets security fixes",
+              "Maker publishes end date",
+              "Safe for banking and email"
+            ]
+          },
+          "right": {
+            "label": "Out of support",
+            "items": [
+              "No new fixes, ever",
+              "Holes stay open",
+              "Fine only for offline use"
+            ]
+          },
+          "backdrop": "Mobile phone",
+          "say": "The same applies to phones, tablets and routers. Manufacturers publish how long they'll update each model, so check yours. If it's past that date, plan to replace it. Meanwhile, avoid using an unsupported device for banking, shopping or email, because those are exactly what attackers want."
+        },
+        {
+          "kind": "photo",
+          "query": "Mobile phone",
+          "caption": "Check how long your phone is supported",
+          "say": "A tip when buying: the support period is a feature, just like battery life. Some makers promise many years of security updates, others only a few. A cheaper phone that's abandoned after two years can cost you more in the end."
+        }
+      ]
+    },
+    {
+      "title": "Fake update pop-ups",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Real updates vs fake ones",
+          "sub": "criminals copy the prompt",
+          "backdrop": "Computer monitor",
+          "say": "There's a twist. Because everyone knows they should update, criminals imitate update prompts. A web page suddenly says your browser is out of date, or your video player needs a fix. Click, and you've downloaded malware yourself."
+        },
+        {
+          "kind": "photo",
+          "query": "Computer keyboard",
+          "caption": "Updates come from settings, not pop-ups",
+          "say": "The rule is simple. Real updates come from your device's own settings, or from the official app store, or from the software's own menu. A pop-up inside a web page telling you to download something is never the way. Close the tab, then check for updates yourself."
+        },
+        {
+          "kind": "quiz",
+          "question": "A web page says your browser is out of date. What now?",
+          "options": [
+            "Click the big button",
+            "Close it, check settings",
+            "Download from the page"
+          ],
+          "answer": 1,
+          "backdrop": "Padlock",
+          "say": "Quick check. A web page says your browser is out of date, with a large friendly button. What do you do? The answer is to close the page, and check for updates in the browser's own settings. If it genuinely needs an update, you'll see it there."
+        },
+        {
+          "kind": "photo",
+          "query": "Smartphone",
+          "caption": "Check for updates in settings",
+          "say": "Another warning sign is a text or email claiming your phone needs an urgent update, with a link. Those are phishing. Your phone will never ask you to log in to a website to get a security update. When in doubt, go to settings."
+        }
+      ]
+    },
+    {
+      "title": "Your five-minute routine",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Five minutes a month",
+          "sub": "and you're ahead of most people",
+          "backdrop": "Laptop computer",
+          "say": "Here's the good news. You don't have to become an expert. A small routine keeps nearly everything covered, and most of it can be switched on once and left alone."
+        },
+        {
+          "kind": "timeline",
+          "events": [
+            {
+              "year": "Today",
+              "text": "Switch on automatic updates"
+            },
+            {
+              "year": "This week",
+              "text": "Update your router and TV"
+            },
+            {
+              "year": "Monthly",
+              "text": "Restart your devices"
+            },
+            {
+              "year": "Yearly",
+              "text": "Check end of support dates"
+            }
+          ],
+          "backdrop": "Keyboard",
+          "say": "Today, switch on automatic updates for your phone, computer and main apps. This week, check your router, TV and other connected devices. Each month, restart your devices, because some updates only finish installing after a restart. And once a year, check whether anything you own has reached the end of its support."
+        },
+        {
+          "kind": "photo",
+          "query": "Padlock",
+          "caption": "Updates are the cheapest protection",
+          "say": "Updates won't stop every attack. But they close the doors criminals use most often, and they cost nothing but a few minutes. If this helped, subscribe to Plain Text Threats, and come back for our video on the bank phone call scam that pretends to protect your money."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online/install-the-latest-software-and-app-updates",
+    "https://www.nao.org.uk/reports/investigation-wannacry-cyber-attack-and-the-nhs/",
+    "https://support.microsoft.com/en-gb/windows/windows-10-support-ends-on-october-14-2025-2ca8b313-1946-43d3-b55c-2b95b107f281",
+    "https://source.android.com/docs/security/bulletin/",
+    "https://www.securityweek.com/telegram-whatsapp-urge-users-to-immediately-update-older-iphones/"
+  ]
+}

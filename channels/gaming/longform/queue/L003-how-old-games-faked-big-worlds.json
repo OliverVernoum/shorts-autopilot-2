@@ -1,0 +1,252 @@
+{
+  "id": "L003-how-old-games-faked-big-worlds",
+  "title": "How old games faked big worlds: 4 tricks that hid hardware limits",
+  "description": "How did old games look so big on such tiny hardware? This video explains four real tricks developers used: sprite flicker and palette swaps on the NES, hidden loading screens like the Mass Effect elevators, the corridor design behind Crash Bandicoot, and the fog in Silent Hill. You will see why each limit became a style, and how modern games still use the same ideas.",
+  "tags": [
+    "game development tricks",
+    "how old games worked",
+    "NES sprite flicker",
+    "Crash Bandicoot",
+    "Silent Hill fog",
+    "Mass Effect elevator",
+    "hidden loading screens",
+    "retro gaming",
+    "gaming history",
+    "hardware limits"
+  ],
+  "thumb_text": "Games lied to you",
+  "thumb_highlight": "lied",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+    "https://en.wikipedia.org/wiki/Crash_Bandicoot_(video_game)",
+    "https://en.wikipedia.org/wiki/Silent_Hill_(video_game)",
+    "https://en.wikipedia.org/wiki/Mass_Effect",
+    "https://en.wikipedia.org/wiki/Palette_swap"
+  ],
+  "chapters": [
+    {
+      "title": "Every classic game lied to you",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Every classic game lied to you",
+          "sub": "the tricks that hid hardware limits",
+          "backdrop": "Retro game cartridges",
+          "say": "Old games looked bigger and smoother than their hardware should have allowed. That was not luck. Developers were lying to your eyes, and doing it brilliantly. In this video you'll see four real tricks, from flickering sprites to hidden loading screens, and the one that made a famous mascot's levels possible."
+        },
+        {
+          "kind": "photo",
+          "query": "Nintendo Entertainment System",
+          "caption": "Nintendo Entertainment System",
+          "say": "Take the Nintendo Entertainment System. Its chips could draw only a limited number of moving objects at once, and its memory was measured in kilobytes. Whole worlds, enemies and music had to squeeze into that."
+        },
+        {
+          "kind": "game",
+          "query": "Super Mario Bros.",
+          "caption": "Super Mario Bros., 1985",
+          "say": "And yet Super Mario Bros. in 1985 felt huge. The trick was not more power. It was knowing exactly what the player would notice, and spending effort only there."
+        }
+      ]
+    },
+    {
+      "title": "Trick one: flicker and swaps",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Trick one: flicker and swaps",
+          "sub": "cheap copies and shared limits",
+          "backdrop": "Pixel art",
+          "say": "The first trick is the cheapest one, and you have probably seen it without knowing what it was."
+        },
+        {
+          "kind": "game",
+          "query": "Gradius",
+          "caption": "Gradius",
+          "say": "The Nintendo console could draw sixty-four moving sprites on screen, but only eight on any single horizontal line. When a game went past that, sprites on the crowded line vanished. Games like Gradius became famous for flicker when the screen filled with action."
+        },
+        {
+          "kind": "steps",
+          "steps": [
+            "Too many sprites on one line",
+            "Hardware drops the extras",
+            "Developers rotate which ones",
+            "Result: flicker, not missing"
+          ],
+          "backdrop": "Television set",
+          "say": "Programmers worked around it by rotating which sprites got dropped each frame. Instead of one enemy vanishing forever, every enemy blinked a little. Flicker was a deliberate compromise that kept the game playable and readable."
+        },
+        {
+          "kind": "game",
+          "query": "Super Mario Bros.",
+          "caption": "Mario and Luigi",
+          "say": "The second cheap trick is the palette swap. Luigi in the original Super Mario Bros. is Mario with different colors. Reusing the art saved precious memory, and the same approach gave games whole families of enemies from one drawing."
+        },
+        {
+          "kind": "photo",
+          "query": "Television set",
+          "caption": "A CRT television",
+          "say": "That is also why so many old games feel colorful but limited. The hardware could only show a small palette at a time, so developers picked a few colors that read clearly on the fuzzy television screens of the day."
+        }
+      ]
+    },
+    {
+      "title": "Trick two: hide the loading",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Trick two: hide the loading",
+          "sub": "make waiting part of the story",
+          "backdrop": "Elevator",
+          "say": "Next is a trick modern games still use every day. The best loading screen is the one you never see as a loading screen."
+        },
+        {
+          "kind": "game",
+          "query": "Mass Effect",
+          "caption": "Mass Effect, 2007",
+          "say": "In Mass Effect in 2007, you often rode an elevator between areas. Players widely noted that those rides covered the time the game needed to load the next location. The scene gave you a moment with your squad while the game worked."
+        },
+        {
+          "kind": "versus",
+          "left": {
+            "label": "Honest loading screen",
+            "items": [
+              "Frozen image",
+              "Progress bar",
+              "Breaks the mood"
+            ]
+          },
+          "right": {
+            "label": "Hidden loading",
+            "items": [
+              "Elevator ride",
+              "Crawling through a gap",
+              "Keeps the story going"
+            ]
+          },
+          "backdrop": "Elevator",
+          "say": "Other games hide loads behind squeezing through narrow gaps, slow doors, or long walks. The idea is the same. Your attention stays inside the fiction, so the waiting does not feel like waiting."
+        },
+        {
+          "kind": "photo",
+          "query": "Elevator",
+          "caption": "An elevator",
+          "say": "It works because players are very forgiving about delays that make sense. A door that takes two seconds to open feels like a door. A frozen screen for two seconds feels like a problem. Same delay, different feeling."
+        }
+      ]
+    },
+    {
+      "title": "Trick three: a path, not a world",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Trick three: a path, not a world",
+          "sub": "Crash Bandicoot on PlayStation",
+          "backdrop": "PlayStation console",
+          "say": "The most extreme trick is one you can see only when you stop and look at the level layout. It is how a game with almost no memory made rich 3D worlds."
+        },
+        {
+          "kind": "photo",
+          "query": "Sony PlayStation",
+          "caption": "The original PlayStation",
+          "say": "The original PlayStation had two megabytes of main memory. Crash Bandicoot, made by Naughty Dog and released in 1996, still delivered detailed 3D levels with a character that ran into the screen."
+        },
+        {
+          "kind": "game",
+          "query": "Crash Bandicoot",
+          "caption": "Crash Bandicoot, 1996",
+          "say": "The secret was that the levels were corridors. You moved along a fixed path, so the game only needed to hold the stretch right around you, and it streamed new pieces in as you ran forward. The world was never really there all at once."
+        },
+        {
+          "kind": "steps",
+          "steps": [
+            "Level is one long path",
+            "Only the nearby part loads",
+            "Behind you is dropped",
+            "Ahead is streamed in"
+          ],
+          "backdrop": "PlayStation console",
+          "say": "That is also why the camera sits where it does. Showing the path from a fixed angle let the artists spend detail only on what was visible. Anything off the path simply did not exist, and you never noticed."
+        },
+        {
+          "kind": "game",
+          "query": "Crash Bandicoot",
+          "caption": "Crash Bandicoot level",
+          "say": "It was a perfect match of design and hardware limits. A tight, linear obstacle course became the game's identity, and the limit that forced it is now remembered as the style that made it fun."
+        }
+      ]
+    },
+    {
+      "title": "Trick four: fog as a feature",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Trick four: fog as a feature",
+          "sub": "hiding the edge of the world",
+          "backdrop": "Foggy street",
+          "say": "The fourth trick is a favorite for horror, because it turns a technical weakness into a scare."
+        },
+        {
+          "kind": "game",
+          "query": "Silent Hill",
+          "caption": "Silent Hill, 1999",
+          "say": "Silent Hill on the first PlayStation is famous for its thick fog. The console could not draw a whole town at once, and the fog hid the point where distant things stopped appearing. Players took it as atmosphere, and it became a signature."
+        },
+        {
+          "kind": "photo",
+          "query": "Fog",
+          "caption": "Fog in a street",
+          "say": "Fog works because it is a believable reason not to see far. You cannot tell the difference between a far-off building that is fogged and one that was never loaded. That uncertainty also makes the player tense, which suits horror."
+        },
+        {
+          "kind": "big",
+          "big": "Limits are style",
+          "sub": "four honest tricks, one big idea",
+          "backdrop": "Retro game cartridges",
+          "say": "Flicker, hidden loads, corridors and fog all follow one rule. Spend the machine's effort on what the player looks at, and hide the rest in a way that feels deliberate. The best version of the trick is when you never knew there was one."
+        },
+        {
+          "kind": "photo",
+          "query": "Super Nintendo Entertainment System",
+          "caption": "Super Nintendo console",
+          "say": "Those same habits carried into the next generation. Developers on the Super Nintendo, the PlayStation and beyond kept finding new ways to squeeze extra life from fixed hardware, and fans still enjoy picking those tricks apart years later, which is half the fun of studying old games."
+        }
+      ]
+    },
+    {
+      "title": "Why it still matters",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Why it still matters",
+          "sub": "today's games still do this",
+          "backdrop": "Gaming computer",
+          "say": "You might think modern hardware ended this. It did not, and the same ideas are everywhere."
+        },
+        {
+          "kind": "photo",
+          "query": "Gaming computer",
+          "caption": "A gaming PC",
+          "say": "Modern games still stream the world in chunks, still hide loads in elevators and tight gaps, and still use fog and distance blur. The hardware is bigger, but the worlds are bigger too, so the trade-offs never went away."
+        },
+        {
+          "kind": "quiz",
+          "question": "Why did many games use fog?",
+          "options": [
+            "To hide the draw distance",
+            "To save the player's score",
+            "To make levels shorter"
+          ],
+          "answer": 0,
+          "backdrop": "Foggy street",
+          "say": "Quick check. Why did many games use fog? To hide the draw distance. It did not save scores or shorten levels. It covered the point where the hardware stopped drawing the world."
+        },
+        {
+          "kind": "game",
+          "query": "Super Mario Bros.",
+          "caption": "Super Mario Bros.",
+          "say": "If you liked this, subscribe to Boss Room Archive. Next up, we look at how speedrunners find the cracks in these tricks, starting with the legendary backwards long jump in Super Mario 64. See you there."
+        }
+      ]
+    }
+  ]
+}

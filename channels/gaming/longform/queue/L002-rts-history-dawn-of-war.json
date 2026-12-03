@@ -1,0 +1,273 @@
+{
+  "id": "L002-rts-history-dawn-of-war",
+  "title": "RTS history: Dune II to Dawn of War, how strategy games work",
+  "description": "How do real-time strategy games work, and where did they come from? This video follows the genre from Dune II in 1992 through Warcraft, Command and Conquer and StarCraft to Warhammer 40,000 Dawn of War, which is back with a new game. You will see the gather, build and command loop, the hidden systems like fog of war and pathfinding, and the one twist Dawn of War brought to the economy.",
+  "tags": [
+    "RTS history",
+    "real-time strategy",
+    "Dawn of War",
+    "Dawn of War 4",
+    "Dune II",
+    "StarCraft",
+    "Warhammer 40000",
+    "Command and Conquer",
+    "strategy games",
+    "gaming history"
+  ],
+  "thumb_text": "The three-job loop",
+  "thumb_highlight": "loop",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Real-time_strategy",
+    "https://en.wikipedia.org/wiki/Dune_II",
+    "https://en.wikipedia.org/wiki/Warhammer_40,000:_Dawn_of_War",
+    "https://en.wikipedia.org/wiki/StarCraft_(video_game)",
+    "https://en.wikipedia.org/wiki/Fog_of_war"
+  ],
+  "chapters": [
+    {
+      "title": "Why strategy games feel the same",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Why strategy games feel the same",
+          "sub": "and the one that broke the pattern",
+          "backdrop": "Warhammer miniatures",
+          "say": "Warhammer 40,000 Dawn of War IV is due out this week. But almost every real-time strategy game you have played runs on rules invented in the early nineties. In this video you'll learn the three ideas behind the genre, the hidden systems that decide who wins, and the twist Dawn of War brought that changed how armies are fed."
+        },
+        {
+          "kind": "game",
+          "query": "Warhammer 40,000: Dawn of War IV",
+          "caption": "Dawn of War IV",
+          "say": "This is Dawn of War IV, the newest entry in a series that began in 2004. It is a real-time strategy game, which means no turns. You and the enemy act at the same time, and speed and attention matter as much as strategy."
+        },
+        {
+          "kind": "photo",
+          "query": "Frank Herbert",
+          "caption": "Frank Herbert, author of Dune",
+          "say": "To find where it came from, go back to a science fiction novel, Dune by Frank Herbert. Its setting, with rival noble houses fighting over a valuable resource called spice, inspired a game from Westwood Studios in 1992."
+        },
+        {
+          "kind": "game",
+          "query": "Dune II",
+          "caption": "Dune II, 1992",
+          "say": "Dune II is widely credited as the template of the genre. Earlier games had pieces of the idea, but this one put them together. Harvesters collected spice, spice paid for buildings, buildings made troops, and you commanded it all with a mouse. That loop is the core of the genre."
+        }
+      ]
+    },
+    {
+      "title": "The three ideas",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "The three ideas",
+          "sub": "gather, build, command",
+          "backdrop": "Computer mouse",
+          "say": "Why did that loop work so well? Because it gives you three jobs at once, and you are never allowed to finish any of them."
+        },
+        {
+          "kind": "photo",
+          "query": "Computer mouse",
+          "caption": "A computer mouse",
+          "say": "The mouse mattered as much as the rules. You could drag a box around units, point to where they should go, and watch them move. That control scheme felt natural on a computer, which is why strategy games became a computer genre rather than a console one for years."
+        },
+        {
+          "kind": "steps",
+          "steps": [
+            "Gather resources",
+            "Build a base",
+            "Make an army",
+            "Fight, then repeat"
+          ],
+          "backdrop": "Combine harvester",
+          "say": "First, the economy: you collect something. Second, the base: you spend it on buildings that unlock better units. Third, the army: you send units to fight. Every minute spent on one job is a minute not spent on the others, and that tension is the whole game."
+        },
+        {
+          "kind": "game",
+          "query": "Warcraft: Orcs & Humans",
+          "caption": "Warcraft, 1994",
+          "say": "Blizzard's Warcraft in 1994 and Westwood's Command and Conquer in 1995 took the Dune II formula and added multiplayer, story and style. Suddenly you could play a friend over a network, and the genre spread fast."
+        }
+      ]
+    },
+    {
+      "title": "The golden age",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "The golden age",
+          "sub": "1994 to 1998",
+          "backdrop": "Seoul skyline",
+          "say": "By the late nineties, strategy was one of the biggest genres on the computer. The next game raised the bar, and it did it with a design choice that sounds simple."
+        },
+        {
+          "kind": "game",
+          "query": "StarCraft",
+          "caption": "StarCraft, 1998",
+          "say": "StarCraft's big idea was three factions that played completely differently, rather than the same army with new colors. Balancing that was famously hard, but when it worked it gave players real choices about how to win."
+        },
+        {
+          "kind": "timeline",
+          "events": [
+            {
+              "year": "1992",
+              "text": "Dune II"
+            },
+            {
+              "year": "1994",
+              "text": "Warcraft"
+            },
+            {
+              "year": "1995",
+              "text": "Command and Conquer"
+            },
+            {
+              "year": "1998",
+              "text": "StarCraft"
+            },
+            {
+              "year": "2004",
+              "text": "Dawn of War"
+            }
+          ],
+          "backdrop": "Computer mouse",
+          "say": "Here is the run. Dune II in 1992, Warcraft in 1994, Command and Conquer in 1995, Total Annihilation in 1997 and StarCraft in 1998. In under a decade, a brand new genre had its biggest names."
+        },
+        {
+          "kind": "photo",
+          "query": "Seoul",
+          "caption": "Seoul, South Korea",
+          "say": "StarCraft became hugely popular in South Korea, where professional players competed in televised leagues and became national celebrities. It showed that strategy games could be a spectator sport long before streaming made that normal."
+        }
+      ]
+    },
+    {
+      "title": "The hidden systems",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "The hidden systems",
+          "sub": "what the game never explains",
+          "backdrop": "Chess board",
+          "say": "Now for the rules under the surface. These are the systems that quietly decide matches, and most players only notice them when they go wrong."
+        },
+        {
+          "kind": "game",
+          "query": "Age of Empires II",
+          "caption": "Age of Empires II",
+          "say": "Fog of war is the first. The map starts hidden, and anything out of your units' sight stays unknown. That is why scouting matters. You are not only fighting an enemy, you are fighting not knowing what they are doing."
+        },
+        {
+          "kind": "quiz",
+          "question": "What does fog of war hide?",
+          "options": [
+            "Enemy units out of sight",
+            "Your own base",
+            "The game's menus"
+          ],
+          "answer": 0,
+          "backdrop": "Fog landscape",
+          "say": "Quick check. What does fog of war hide? It hides enemy units that are out of your sight. Your own base stays visible, and so do the menus. The fog is all about what you cannot see across the map."
+        },
+        {
+          "kind": "photo",
+          "query": "Traffic jam",
+          "caption": "A traffic jam",
+          "say": "The second is pathfinding. Ordering fifty units across a map means the game must work out routes for all of them at once, around hills, buildings and each other. Anyone who has watched a column of soldiers jam in a doorway has seen it struggle."
+        },
+        {
+          "kind": "steps",
+          "steps": [
+            "Scout early",
+            "Pick an opening",
+            "Adapt to what you see",
+            "Keep your economy growing"
+          ],
+          "backdrop": "Chess board",
+          "say": "The third is the build order, a rehearsed sequence of what to make and when. Strong players memorize openings, then change them based on what scouting shows. Together, these are why a match feels like chess played at a sprint."
+        },
+        {
+          "kind": "game",
+          "query": "Total War: Warhammer",
+          "caption": "Another strategy approach",
+          "say": "Not every strategy game works this way. Total War mixes a slow turn-based map with real-time battles, and shows how many ways the genre can be bent without losing the main idea of commanding a large force."
+        }
+      ]
+    },
+    {
+      "title": "Dawn of War's twist",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Dawn of War's twist",
+          "sub": "armies without harvesting",
+          "backdrop": "Warhammer miniatures",
+          "say": "So what did Dawn of War change? It looked like the genre's usual battles, but it quietly removed one of the oldest chores."
+        },
+        {
+          "kind": "game",
+          "query": "Warhammer 40,000: Dawn of War",
+          "caption": "Dawn of War, 2004",
+          "say": "Dawn of War came out in 2004 from Relic Entertainment, based on the tabletop game by Games Workshop. Instead of sending workers to collect resources, you captured points on the map, and holding them paid you requisition."
+        },
+        {
+          "kind": "versus",
+          "left": {
+            "label": "Classic formula",
+            "items": [
+              "Workers harvest",
+              "Long base building",
+              "Slow early game"
+            ]
+          },
+          "right": {
+            "label": "Dawn of War",
+            "items": [
+              "Capture map points",
+              "Squads with upgrades",
+              "Fighting starts quickly"
+            ]
+          },
+          "backdrop": "Warhammer miniatures",
+          "say": "That one change pushed the action forward. Control of territory became the economy, so you could not hide in your base. You also commanded squads with leaders and upgrades instead of single units, which made each fight feel more personal."
+        },
+        {
+          "kind": "photo",
+          "query": "Warhammer miniatures",
+          "caption": "Warhammer miniatures",
+          "say": "The sequels took different routes. Dawn of War II in 2009 shrank the scale and focused on a few heroic squads, and Dawn of War III in 2017 mixed ideas from both. Fans still argue about which approach is best, which says a lot about the series."
+        }
+      ]
+    },
+    {
+      "title": "What it means today",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "What it means today",
+          "sub": "why the old rules still win",
+          "backdrop": "Warhammer miniatures",
+          "say": "So why is a new Dawn of War arriving in 2026? Because the formula still works, and because the genre never really went away."
+        },
+        {
+          "kind": "game",
+          "query": "Warhammer 40,000: Dawn of War IV",
+          "caption": "Dawn of War IV",
+          "say": "We can only talk about what is publicly known about the new game, and the full details are best left to its own release material. What matters here is the connection to a design chain that runs back thirty years."
+        },
+        {
+          "kind": "big",
+          "big": "Three jobs at once",
+          "sub": "gather, build, command",
+          "backdrop": "Computer mouse",
+          "say": "Every strategy game since Dune II keeps you juggling three jobs and never lets you finish them. Dawn of War changed what the economy was, not that tension. That is how a genre stays alive: it keeps its core and swaps the parts around it."
+        },
+        {
+          "kind": "game",
+          "query": "StarCraft",
+          "caption": "StarCraft",
+          "say": "If you enjoyed this, subscribe to Boss Room Archive. Next up we look at how old games faked big worlds and hid their hardware limits, from flickering sprites to elevator loading screens. See you there."
+        }
+      ]
+    }
+  ]
+}

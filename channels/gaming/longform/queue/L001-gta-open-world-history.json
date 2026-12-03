@@ -1,0 +1,304 @@
+{
+  "id": "L001-gta-open-world-history",
+  "title": "GTA open world history: how Grand Theft Auto built its cities",
+  "description": "How did Grand Theft Auto turn a top-down car game into the blueprint for the modern open world? This video traces the series from 1997 to Grand Theft Auto V, explains the streaming trick that made 3D Liberty City possible on the PlayStation 2, and separates what is confirmed about Grand Theft Auto VI from rumor. You will also see the wanted level system, the Euphoria physics of Grand Theft Auto IV, and why GTA did not actually invent the open world.",
+  "tags": [
+    "GTA history",
+    "Grand Theft Auto",
+    "open world games",
+    "GTA 6",
+    "Rockstar Games",
+    "GTA 3",
+    "game development",
+    "PlayStation 2",
+    "Liberty City",
+    "gaming history"
+  ],
+  "thumb_text": "Not what you think",
+  "thumb_highlight": "think",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Grand_Theft_Auto",
+    "https://en.wikipedia.org/wiki/Grand_Theft_Auto_III",
+    "https://en.wikipedia.org/wiki/Grand_Theft_Auto_IV",
+    "https://en.wikipedia.org/wiki/Open_world",
+    "https://en.wikipedia.org/wiki/Elite_(video_game)"
+  ],
+  "chapters": [
+    {
+      "title": "Where open worlds began",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Where open worlds began",
+          "sub": "Grand Theft Auto, 1997 to now",
+          "backdrop": "Los Angeles skyline",
+          "say": "Grand Theft Auto VI has everyone talking about this series again. But the real story is how this one series taught games to build whole cities. In this video you'll see where it started, the technical trick that made Liberty City possible, and the design idea every open world still copies. And stay to the end, because the popular origin story is only half true."
+        },
+        {
+          "kind": "game",
+          "query": "Grand Theft Auto V",
+          "caption": "Grand Theft Auto V",
+          "say": "Grand Theft Auto V launched in 2013, and its publisher Take-Two says it has sold more than two hundred million copies. That makes it one of the best-selling games ever made. Yet the series began far smaller, in a top-down game from a studio in Scotland."
+        },
+        {
+          "kind": "photo",
+          "query": "Dundee",
+          "caption": "Dundee, Scotland",
+          "say": "The studio was DMA Design, founded in Dundee, and it had already made Lemmings. The first Grand Theft Auto arrived in 1997. You looked down on a flat city and stole cars while dodging police. It grew from an early cops-and-robbers prototype called Race'n'Chase, and the idea of playing the criminal stuck."
+        },
+        {
+          "kind": "game",
+          "query": "Grand Theft Auto",
+          "caption": "Grand Theft Auto, 1997",
+          "say": "The 1997 game had three cities, a score to chase, and police who reacted to your crimes. It was crude and a little chaotic. But it planted the seed of what mattered: a city that kept running whether you followed the missions or not."
+        }
+      ]
+    },
+    {
+      "title": "The jump to 3D",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "The jump to 3D",
+          "sub": "Liberty City, 2001",
+          "backdrop": "Manhattan skyline",
+          "say": "So how did a top-down game become a living 3D city? That leap happened in 2001, on a console with very little memory. Here is the trick that made it work."
+        },
+        {
+          "kind": "photo",
+          "query": "PlayStation 2",
+          "caption": "PlayStation 2 console",
+          "say": "Grand Theft Auto III arrived in October 2001 on the PlayStation 2. That console had only 32 megabytes of main memory. A full 3D city would never fit in that space at once, so the developers did not try to fit it."
+        },
+        {
+          "kind": "steps",
+          "steps": [
+            "You drive down a street",
+            "Nearby blocks load from the disc",
+            "Distant blocks fade into haze",
+            "Old blocks are dropped from memory"
+          ],
+          "backdrop": "PlayStation 2",
+          "say": "The answer was streaming. The game only kept the part of the city around you in memory, loading new streets from the disc as you moved and throwing away the ones behind. That is why you could drive across Liberty City without a loading screen."
+        },
+        {
+          "kind": "game",
+          "query": "Grand Theft Auto III",
+          "caption": "Grand Theft Auto III",
+          "say": "There was a cost. The draw distance was short, and a haze hid much of the edge of the world, so buildings popping into view were less noticeable. Players read it as atmosphere. It was really a clever disguise for hardware limits."
+        },
+        {
+          "kind": "timeline",
+          "events": [
+            {
+              "year": "1997",
+              "text": "Top-down Grand Theft Auto"
+            },
+            {
+              "year": "2001",
+              "text": "Grand Theft Auto III"
+            },
+            {
+              "year": "2004",
+              "text": "San Andreas"
+            },
+            {
+              "year": "2008",
+              "text": "Grand Theft Auto IV"
+            },
+            {
+              "year": "2013",
+              "text": "Grand Theft Auto V"
+            }
+          ],
+          "backdrop": "Edinburgh Castle",
+          "say": "Once the streaming idea worked, the series escalated fast. Vice City came in 2002, San Andreas in 2004, then a more realistic fourth game in 2008 and the fifth in 2013. Each one took the same recipe and stretched it further."
+        },
+        {
+          "kind": "photo",
+          "query": "DualShock",
+          "caption": "A PlayStation controller",
+          "say": "That recipe is why the third game still matters. It did not have the best graphics of its year. It had a city that felt alive, and that feeling was worth more than polish. Players spent hours with no mission at all, just driving and seeing what happened."
+        }
+      ]
+    },
+    {
+      "title": "Bigger and stranger",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Bigger and stranger",
+          "sub": "how the maps kept growing",
+          "backdrop": "Florida beach",
+          "say": "Each sequel had to be bigger, and bigger worlds break things. Here is what the series changed to keep up, and one of those changes is hiding in how characters fall over."
+        },
+        {
+          "kind": "game",
+          "query": "Grand Theft Auto San Andreas",
+          "caption": "San Andreas, 2004",
+          "say": "San Andreas gave you three cities plus countryside, forests and desert between them, still running on the PlayStation 2. It also let you customize your character and recruit gang members. The map stopped being a backdrop and became a place you lived in."
+        },
+        {
+          "kind": "photo",
+          "query": "Xbox 360",
+          "caption": "Xbox 360 console",
+          "say": "Grand Theft Auto IV, on consoles like the Xbox 360, brought a new in-house engine in 2008, and with it a physics tool called Euphoria, made by the company NaturalMotion. Instead of playing a fixed falling animation, characters balanced, stumbled and grabbed at things in real time."
+        },
+        {
+          "kind": "versus",
+          "left": {
+            "label": "Old approach",
+            "items": [
+              "Pre-made animations",
+              "Same fall every time",
+              "Looks stiff"
+            ]
+          },
+          "right": {
+            "label": "Euphoria approach",
+            "items": [
+              "Simulated on the fly",
+              "Different every time",
+              "Looks messy and real"
+            ]
+          },
+          "backdrop": "Car crash test",
+          "say": "That is the difference. A pre-made animation plays the same way each time. A simulation reacts to where you hit, how fast, and what is nearby. It is why a pedestrian clipping a lamp post looks different every single time."
+        },
+        {
+          "kind": "photo",
+          "query": "Crash test dummy",
+          "caption": "A crash test dummy",
+          "say": "If you want a mental picture, think of a crash test dummy that decides for itself how to flail. The result is never perfect, but it is believable, and it makes every collision in the world a small surprise. Later games from the studio kept building on this idea."
+        }
+      ]
+    },
+    {
+      "title": "The hidden rule: heat",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "The hidden rule: heat",
+          "sub": "why chaos feels fair",
+          "backdrop": "Police car",
+          "say": "Now for the design idea at the heart of the whole series. It is a small system most players barely notice, and it is the reason a simple crime can turn into a ten-minute story."
+        },
+        {
+          "kind": "photo",
+          "query": "Police car",
+          "caption": "A police car",
+          "say": "It is the wanted level. Break the law and the game raises your star rating, and the police respond harder as the stars climb. Lose them and the rating drops. It tells the game how much trouble to throw at you, and it tells you how much trouble you are in."
+        },
+        {
+          "kind": "steps",
+          "steps": [
+            "You cause trouble",
+            "Stars go up",
+            "Police response grows",
+            "Escape and stars fade"
+          ],
+          "backdrop": "Police car",
+          "say": "Notice the loop. Chaos creates pressure, pressure creates a chase, and the chase ends in either an escape or a failure. Nobody wrote that exact scene. The rules produced it, which is why every player's story is different."
+        },
+        {
+          "kind": "photo",
+          "query": "Liberty Island",
+          "caption": "Liberty Island, New York",
+          "say": "Liberty City is not a copy of New York, but it borrows from it heavily, with its own bridges, boroughs and landmarks. The designers mixed real places into a version of the city that worked better as a playground than as a map."
+        },
+        {
+          "kind": "quiz",
+          "question": "Which city is GTA III set in?",
+          "options": [
+            "Liberty City",
+            "Vice City",
+            "Los Santos"
+          ],
+          "answer": 0,
+          "backdrop": "Manhattan skyline",
+          "say": "Quick check. Which city is Grand Theft Auto III set in? It is Liberty City, a fictional version of New York. Vice City came the next year, and Los Santos is the setting of San Andreas and Grand Theft Auto V."
+        },
+        {
+          "kind": "game",
+          "query": "Grand Theft Auto Vice City",
+          "caption": "Vice City, 2002",
+          "say": "Vice City showed the same engine with a new coat of paint: an eighties Miami, a licensed soundtrack and a talking hero. The systems were familiar. The mood was completely new. That mix of stable rules and fresh settings is the series formula."
+        }
+      ]
+    },
+    {
+      "title": "The origin story myth",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "The origin story myth",
+          "sub": "did GTA invent open worlds?",
+          "backdrop": "Open field",
+          "say": "Here is the part most people get wrong. Grand Theft Auto did not invent the open world, and the series itself never needed that claim."
+        },
+        {
+          "kind": "photo",
+          "query": "BBC Micro",
+          "caption": "A BBC Micro computer",
+          "say": "Elite, released in 1984 on computers like the BBC Micro, already let you fly between star systems wherever you liked, trading and fighting as you went. That is an open world, built forty years ago in a few dozen kilobytes."
+        },
+        {
+          "kind": "game",
+          "query": "The Legend of Zelda",
+          "caption": "The Legend of Zelda, 1986",
+          "say": "The Legend of Zelda in 1986 dropped you on a map with almost no instructions and let you wander. Plenty of other games explored the idea before 2001. So what did Grand Theft Auto actually add?"
+        },
+        {
+          "kind": "big",
+          "big": "A city that lived",
+          "sub": "3D, driving, on foot, and a world that reacts",
+          "backdrop": "Skyscrapers",
+          "say": "The answer is the combination. A believable 3D city, vehicles and walking, side missions, and people and police who responded to you, all running at once on a home console. That package, delivered in 2001, is what the later open-world games copied."
+        },
+        {
+          "kind": "photo",
+          "query": "Skyscrapers",
+          "caption": "A city skyline",
+          "say": "Think of it as a city that keeps going when you stop. Traffic flows, pedestrians wander, and police radio calls fill the air even when you are standing still. That illusion of life is what later open-world games chase, and it is harder to build than a big map."
+        }
+      ]
+    },
+    {
+      "title": "What it means for GTA VI",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "What it means for GTA VI",
+          "sub": "what is confirmed, and what is not",
+          "backdrop": "Palm trees",
+          "say": "So where does that leave the newest game? Let's separate what is confirmed from what is noise."
+        },
+        {
+          "kind": "game",
+          "query": "Grand Theft Auto VI",
+          "caption": "Grand Theft Auto VI trailer",
+          "say": "Rockstar has officially said the game returns to Vice City, in a fictional state called Leonida that is clearly inspired by Florida. Everything beyond what Rockstar has shown is rumor, and this channel does not treat rumors as fact."
+        },
+        {
+          "kind": "photo",
+          "query": "Edinburgh",
+          "caption": "Edinburgh, Scotland",
+          "say": "What we can say is that the studio behind it, Rockstar North, is based in Edinburgh and grew out of that same small Scottish team. Nearly thirty years separate a top-down car game from a global release, and the core idea is still a city that keeps going without you."
+        },
+        {
+          "kind": "big",
+          "big": "The lesson",
+          "sub": "limits create the clever tricks",
+          "backdrop": "Edinburgh Castle",
+          "say": "The pattern is simple. Tight hardware forced streaming, haze and simulation shortcuts, and those tricks became the series' identity. Constraints did not hold the games back. They shaped them."
+        },
+        {
+          "kind": "game",
+          "query": "Grand Theft Auto V",
+          "caption": "Grand Theft Auto V",
+          "say": "If you enjoyed this, subscribe to Boss Room Archive. Next up we look at how real-time strategy games, from Dune II to Warhammer 40,000 Dawn of War, were built, and the hidden rules behind them. See you there."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "id": "L004-safe-account-bank-call-scam",
+  "title": "The Safe Account Scam: How Fake Bank Calls Work and How to Stop One",
+  "description": "The safe account scam is a bank impersonation fraud where a caller pretends to protect your money while persuading you to send it away. This video explains why a call can look genuine, the script these callers follow, how to end the call safely using 159 or the number on your card, and what UK reimbursement rules may offer if you have already paid. Built from guidance by the Payment Systems Regulator, Stop Scams UK and Take Five.",
+  "tags": [
+    "safe account scam",
+    "bank impersonation scam",
+    "fake bank call",
+    "159 number",
+    "APP fraud",
+    "authorised push payment fraud",
+    "caller ID spoofing",
+    "how to spot a bank scam",
+    "UK scams",
+    "cyber security for beginners"
+  ],
+  "thumb_text": "Your bank never says this",
+  "thumb_highlight": "never",
+  "chapters": [
+    {
+      "title": "The call that sounds perfect",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Your bank is calling",
+          "sub": "except it isn't",
+          "backdrop": "Telephone",
+          "say": "Imagine this call. A calm, professional voice says it's your bank's fraud team. Someone is trying to take money from your account right now, and to protect you, you need to move your savings to a safe account. Everything about it sounds helpful. And it's one of the most costly scams in the UK. Here's how to stop it."
+        },
+        {
+          "kind": "photo",
+          "query": "Telephone",
+          "caption": "The call that starts it",
+          "say": "This is a composite example, not a real person. But the pattern is real, and it's the reason banks and the police keep warning about it. The scammer's goal isn't to steal your password. It's to get you to send the money yourself, which is why it's called authorised push payment fraud."
+        },
+        {
+          "kind": "big",
+          "big": "No safe account",
+          "sub": "no such thing exists",
+          "backdrop": "Pound coin",
+          "say": "Let's say the key fact first. No genuine bank will ever ask you to move your money to a safe account. Not the fraud team, not the police, not anyone. If a caller asks you to do that, you're talking to a criminal, and you can end the call with total confidence."
+        },
+        {
+          "kind": "photo",
+          "query": "Call centre",
+          "caption": "Callers work from scripts",
+          "say": "In this video you'll learn why the call looks real, the four steps of the script, the exact way to end it safely, and what happens if you've already paid. Stay for that last part, because there's a rule that may help you get money back."
+        }
+      ]
+    },
+    {
+      "title": "Why it looks so real",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Why the call looks real",
+          "sub": "three tricks that build trust",
+          "backdrop": "Smartphone",
+          "say": "Why do smart people fall for it? Because the callers use three tricks that make the call feel genuine. None needs technical genius. They just need you to believe the first few sentences."
+        },
+        {
+          "kind": "photo",
+          "query": "Smartphone",
+          "caption": "Caller ID can be faked",
+          "say": "Trick one is number spoofing. The caller can make the screen show a number that looks like your bank's. That's possible, so a matching number proves nothing. Trick two is a text message first, which sometimes lands in the same conversation as genuine texts from your bank, so it looks legitimate."
+        },
+        {
+          "kind": "steps",
+          "steps": [
+            "Spoofed number on screen",
+            "Text in your real message thread",
+            "Some of your real details quoted",
+            "Calm, helpful, urgent tone"
+          ],
+          "backdrop": "Computer keyboard",
+          "say": "Trick three is knowing a few of your details, such as your name or part of an address, perhaps from old data breaches. That makes the caller sound like they're looking at your file. Add a calm, helpful tone and a sense of urgency, and your guard drops. Remember: what they know isn't proof of who they are."
+        },
+        {
+          "kind": "photo",
+          "query": "Mobile phone",
+          "caption": "What they know proves nothing",
+          "say": "Banks do sometimes ring customers about suspicious payments, so a call isn't always a scam. What matters is what the caller asks you to do. A genuine call never needs you to move money, and it never rushes you."
+        }
+      ]
+    },
+    {
+      "title": "The script, step by step",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "The script they follow",
+          "sub": "four steps, almost every time",
+          "backdrop": "Call centre",
+          "say": "These calls follow a pattern. Once you see it, it's much easier to spot. Warnings from UK Finance and Take Five describe the same steps again and again."
+        },
+        {
+          "kind": "photo",
+          "query": "Telephone",
+          "caption": "Step one: panic",
+          "say": "Step one is the alarm. Your account has been compromised, or a payment is being made, right now. Step two is to make themselves the hero: they're here to help. That lowers your guard and creates pressure at the same time."
+        },
+        {
+          "kind": "timeline",
+          "events": [
+            {
+              "year": "Step 1",
+              "text": "Alarm: your account is at risk"
+            },
+            {
+              "year": "Step 2",
+              "text": "Trust: we are here to help"
+            },
+            {
+              "year": "Step 3",
+              "text": "Move money to a safe account"
+            },
+            {
+              "year": "Step 4",
+              "text": "Don't tell anyone, even staff"
+            }
+          ],
+          "backdrop": "Pound coin",
+          "say": "Step three is the ask: transfer your money to a safe account, which is really the scammer's. Step four is secrecy. You may be told not to tell bank staff, or to give a different reason for the payment, because the bank might spot the scam. A request to lie to your own bank is a giant red flag."
+        },
+        {
+          "kind": "photo",
+          "query": "Debit card",
+          "caption": "They may ask for more than money",
+          "say": "Some callers also ask you to read out one-time codes, share your card details, or install software that lets them see your screen. A bank will never ask for your full PIN or password, never ask you to install anything, and never ask you to keep the call secret."
+        }
+      ]
+    },
+    {
+      "title": "How to end the call safely",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "End the call safely",
+          "sub": "a simple rule that always works",
+          "backdrop": "Telephone",
+          "say": "Now the practical bit. You don't have to out-argue them or work out how they got your details. You just have to end the call, and check for yourself. That one habit beats almost every version of this scam."
+        },
+        {
+          "kind": "photo",
+          "query": "Telephone",
+          "caption": "Hang up. You aren't being rude.",
+          "say": "Hang up. Don't worry about being rude, because a real bank will never mind. Then wait a few minutes, or use a different phone, because in some cases criminals have kept a landline connection open so that you think you're ringing out. Then call the number on the back of your card, or dial one five nine."
+        },
+        {
+          "kind": "versus",
+          "left": {
+            "label": "Scam call",
+            "items": [
+              "Rushes you to act",
+              "Asks you to move money",
+              "Asks you to keep it secret"
+            ]
+          },
+          "right": {
+            "label": "Genuine bank",
+            "items": [
+              "Lets you hang up and call",
+              "Never needs a safe account",
+              "Welcomes your questions"
+            ]
+          },
+          "backdrop": "Smartphone",
+          "say": "One five nine is a number set up by Stop Scams UK. It's meant to connect you to many of the UK's major banks, so you reach the real fraud team. Whichever route you use, you start the call. That's the part that makes you safe, because the caller no longer controls the conversation."
+        },
+        {
+          "kind": "quiz",
+          "question": "A caller says your account is unsafe. What do you do?",
+          "options": [
+            "Move the money as asked",
+            "Hang up, ring your bank",
+            "Give them a one-time code"
+          ],
+          "answer": 1,
+          "backdrop": "Debit card",
+          "say": "Quick check. A caller says your account is unsafe and wants you to act now. What do you do? The answer is to hang up, then ring your bank yourself, using the number on your card or one five nine. Never act on a call you didn't start."
+        },
+        {
+          "kind": "photo",
+          "query": "Mobile phone",
+          "caption": "Ring them, never the other way round",
+          "say": "Make this a household rule. If anyone asks for money, codes or personal details in a call you didn't start, you end it and check. Tell your family too, especially those who feel they have to be polite to a caller."
+        }
+      ]
+    },
+    {
+      "title": "If you've already paid",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "If you've already paid",
+          "sub": "act fast, and don't feel ashamed",
+          "backdrop": "Pound coin",
+          "say": "Maybe you're watching this because it already happened. First, you're not stupid. These scams are run by professionals, and they work on careful people. What matters now is speed."
+        },
+        {
+          "kind": "photo",
+          "query": "Telephone",
+          "caption": "Call your bank straight away",
+          "say": "Contact your bank immediately, using the number on your card, and say you've been a victim of fraud. The sooner it's reported, the greater the chance that some of the money can be traced or held. Then report it to the UK's national fraud reporting service, and to the police if you feel threatened."
+        },
+        {
+          "kind": "big",
+          "big": "Up to £85,000",
+          "sub": "UK reimbursement cap per claim",
+          "backdrop": "Pound coin",
+          "say": "There's also a rule worth knowing. Since October 2024, the Payment Systems Regulator's scheme requires UK banks and payment firms to reimburse many victims of these payments, up to eighty-five thousand pounds per claim, in most cases. There are limited exceptions, and the rules can change, so ask your bank and check the regulator's page."
+        },
+        {
+          "kind": "photo",
+          "query": "Debit card",
+          "caption": "Claims have a deadline",
+          "say": "You generally need to make a claim within thirteen months of the last payment, so don't delay. Keep any texts, call details or emails, because they help your case. And don't believe anyone who contacts you offering to recover your money for a fee. That's a second scam aimed at the same victims."
+        }
+      ]
+    },
+    {
+      "title": "Protect the people you love",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "One rule for the family",
+          "sub": "hang up, then ring back",
+          "backdrop": "Smartphone",
+          "say": "The last step is to share this. These scams work best on people who have never heard the pattern, and a ten-second conversation can break it. Here's how to do that without making anyone feel foolish."
+        },
+        {
+          "kind": "photo",
+          "query": "Telephone",
+          "caption": "Make a rule before the call comes",
+          "say": "Agree a simple family rule: if anyone rings asking for money or codes, we hang up and call back on a number we already trust. Practise it once. People who've rehearsed the response find it far easier to use under pressure than people hearing the idea for the first time."
+        },
+        {
+          "kind": "steps",
+          "steps": [
+            "No bank asks for a safe account",
+            "Hang up and call back",
+            "Use the number on your card",
+            "Never share codes or PINs"
+          ],
+          "backdrop": "Debit card",
+          "say": "Here's the whole video on one screen. No bank asks you to move money to a safe account. If you're unsure, hang up and call back using the number on your card, or one five nine. Never share one-time codes or your PIN. And if it already happened, ring your bank at once."
+        },
+        {
+          "kind": "photo",
+          "query": "Call centre",
+          "caption": "Scammers rely on you being alone",
+          "say": "Scammers rely on isolation and speed, so slow down and talk to someone. If this helped, subscribe to Plain Text Threats, and share it with a relative who answers every call. Then watch our video on why software updates matter, and how one missed update once brought hospitals to a halt."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "https://www.psr.org.uk/information-for-consumers/app-fraud-reimbursement-protections/",
+    "https://www.stopscamsuk.org.uk/159",
+    "https://www.takefive-stopfraud.org.uk/",
+    "https://www.ncsc.gov.uk/collection/phishing-scams"
+  ]
+}

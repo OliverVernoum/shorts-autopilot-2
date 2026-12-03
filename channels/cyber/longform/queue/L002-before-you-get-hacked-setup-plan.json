@@ -1,0 +1,269 @@
+{
+  "id": "L002-before-you-get-hacked-setup-plan",
+  "title": "Before You Get Hacked: 5 Things to Set Up Now",
+  "description": "Before you get hacked, five small setup steps decide whether it is a ten-minute annoyance or a month of misery. This video covers how to protect your email, save recovery options, back up what you cannot replace, secure your phone, and know your first moves if an account is taken over. It draws on UK National Cyber Security Centre guidance and finishes with a calm, ordered plan for the first ten minutes.",
+  "tags": [
+    "before you get hacked",
+    "account recovery",
+    "email security",
+    "how to back up your data",
+    "two step verification",
+    "recovery codes",
+    "hacked account what to do",
+    "phone security",
+    "cyber security for beginners",
+    "NCSC advice"
+  ],
+  "thumb_text": "Do these 5 things today",
+  "thumb_highlight": "today",
+  "chapters": [
+    {
+      "title": "The day it happens",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Before you get hacked",
+          "sub": "five things to set up now",
+          "backdrop": "Laptop computer",
+          "say": "Most advice about hacking is about stopping it. This video is about the day it happens anyway. The people who recover fast aren't luckier. They set up five small things in advance, and those decide whether it's a ten-minute annoyance or a month of misery. Stay to the end, because number one is the step almost everybody skips."
+        },
+        {
+          "kind": "photo",
+          "query": "Smartphone",
+          "caption": "The device holding your accounts",
+          "say": "Think about what's on your phone right now: your email, your banking app, your photos, your messages, your two-step codes. If someone got into just one of those, how fast could you get back in? Not how well you'd prevent it, but how fast you'd recover. That's the question this video answers."
+        },
+        {
+          "kind": "big",
+          "big": "Prepare to recover",
+          "sub": "recovery beats panic",
+          "backdrop": "Computer keyboard",
+          "say": "Security people call this resilience. Prevention is still the goal, and we've covered it elsewhere. But no defence is perfect. A service you use can be breached, and a message can fool anyone on a tired day. Preparation is what turns a bad moment into a manageable one."
+        },
+        {
+          "kind": "photo",
+          "query": "Computer keyboard",
+          "caption": "Five steps, about an hour in total",
+          "say": "Here's the plan. Protect your email. Save your recovery options. Back up what you can't replace. Make your phone hard to take over. And know your first moves. None of it needs technical skill, and most of it you can do in one sitting with a cup of tea."
+        }
+      ]
+    },
+    {
+      "title": "1: Lock down your email",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Email is the master key",
+          "sub": "every reset link goes there",
+          "backdrop": "Computer monitor",
+          "say": "Step one is the one almost everybody skips. Your email account is the master key to everything else. When you tap forgot password on any site, the reset link goes to your inbox. So whoever controls your email can reset your bank, your shopping and your social media, one by one. Protect this one account harder than any other."
+        },
+        {
+          "kind": "photo",
+          "query": "YubiKey",
+          "caption": "A physical security key",
+          "say": "Give your email its own long, unique password, ideally three random words or one from a password manager, and turn on two-step verification, as the UK's National Cyber Security Centre recommends. If your provider offers passkeys or physical security keys, even better. And never reuse that password anywhere else."
+        },
+        {
+          "kind": "versus",
+          "left": {
+            "label": "Weak email",
+            "items": [
+              "Resets for every account",
+              "Attacker reads your mail",
+              "Contacts get fake messages"
+            ]
+          },
+          "right": {
+            "label": "Strong email",
+            "items": [
+              "Second step needed to sign in",
+              "Unique, long password",
+              "Alerts on new sign-ins"
+            ]
+          },
+          "backdrop": "Envelope",
+          "say": "The gap between those two situations is huge. With a weak email account, one slip lets someone work through all your other accounts. With a strong one, even a leaked password isn't enough. Check your email security settings today, including the recovery phone number and recovery address, which should be yours and up to date."
+        },
+        {
+          "kind": "photo",
+          "query": "Computer monitor",
+          "caption": "The sign-in activity page",
+          "say": "Most email providers have a page showing recent sign-ins and connected devices. Look at it, and sign out anything you don't recognise. Also look for forwarding rules. Attackers who get into an inbox sometimes set up automatic forwarding, so they keep receiving your mail even after you change the password. If you find one you didn't create, delete it."
+        }
+      ]
+    },
+    {
+      "title": "2: Save your recovery options",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Your way back in",
+          "sub": "set it up before you need it",
+          "backdrop": "Smartphone",
+          "say": "Step two is about how you get back in when things go wrong. Passwords get forgotten, phones get lost, and your two-step codes live on the phone you just dropped in a river. If recovery is set up beforehand, you're back in minutes. If not, you could be locked out for weeks, or permanently."
+        },
+        {
+          "kind": "photo",
+          "query": "Filing cabinet",
+          "caption": "Somewhere safe and offline",
+          "say": "Many services let you download backup codes, single-use codes that get you in if your phone is gone. Print them or write them down, and keep them somewhere safe at home, with your important papers. Don't store them as a photo on the same phone. Treat them like a spare house key."
+        },
+        {
+          "kind": "steps",
+          "steps": [
+            "Backup codes saved offline",
+            "Recovery email is current",
+            "Recovery phone number is yours",
+            "Spare passkey or device added"
+          ],
+          "backdrop": "Padlock",
+          "say": "Here's the checklist. Save backup codes offline. Make sure the recovery email address works and is one you control. Check that the recovery phone number is current. And where you can, add a second device or a spare security key, so losing one phone isn't a disaster. In total, this takes about fifteen minutes."
+        },
+        {
+          "kind": "photo",
+          "query": "SIM card",
+          "caption": "A SIM card links your number to you",
+          "say": "One caution. A phone number can be a weak recovery option if a criminal talks your mobile provider into moving it to a new SIM, a trick called SIM swapping. Ask your provider whether you can add an account PIN or extra checks, and where you have the choice, prefer an authenticator app or a passkey over text message codes."
+        }
+      ]
+    },
+    {
+      "title": "3: Back up what you can't replace",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Back up your life",
+          "sub": "photos, documents, memories",
+          "backdrop": "Hard disk drive",
+          "say": "Step three protects you from something worse than a stolen password: losing everything. Ransomware, a dead drive, a stolen laptop, a phone in the sea. Your photos and documents are the one thing no password reset can bring back."
+        },
+        {
+          "kind": "clip",
+          "query": "Hard disk drive",
+          "caption": "A hard drive, which can fail",
+          "say": "Drives and phones fail eventually, and thieves and malware don't care about your family photos. The National Cyber Security Centre's advice is simple: back up your important data regularly, and keep at least one copy separate from your device. Many experts also keep one copy offline, because ransomware can lock anything it can reach."
+        },
+        {
+          "kind": "versus",
+          "left": {
+            "label": "One copy",
+            "items": [
+              "Lives on the same device",
+              "Dies with the device",
+              "Reached by malware"
+            ]
+          },
+          "right": {
+            "label": "Backed up",
+            "items": [
+              "Cloud or separate drive",
+              "One copy kept offline",
+              "Restore tested once"
+            ]
+          },
+          "backdrop": "Server room",
+          "say": "A rule of thumb many experts use is three copies, on two kinds of storage, with one kept somewhere else. For most households that means your device, a cloud backup, and an external drive you plug in now and then. And once, try restoring a single file, so you know it works before you need it."
+        },
+        {
+          "kind": "photo",
+          "query": "USB flash drive",
+          "caption": "A small drive for offline copies",
+          "say": "Do it this week. Turn on your phone's own cloud backup, check that your computer backs up too, and put the irreplaceable things, the family photos, the tax papers, the wedding videos, onto a drive that lives in a drawer. It's boring. It's also what makes ransomware a nuisance instead of a catastrophe."
+        }
+      ]
+    },
+    {
+      "title": "4: Make your phone hard to take over",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Your phone is your wallet",
+          "sub": "so protect it like one",
+          "backdrop": "Smartphone",
+          "say": "Step four is the phone itself. It holds your banking, your authenticator codes and your email, so whoever gets into it, whether a thief or a stranger with malware, gets a lot. Three settings go a long way."
+        },
+        {
+          "kind": "photo",
+          "query": "Fingerprint",
+          "caption": "A screen lock is your first barrier",
+          "say": "First, a proper screen lock: a six-digit PIN or longer, with fingerprint or face unlock on top. Reports have described thieves who watch someone type their PIN in public and then grab the phone, so shield your screen when you enter it, and don't use a birthday or 1234."
+        },
+        {
+          "kind": "steps",
+          "steps": [
+            "Long PIN, biometric unlock",
+            "Find my device switched on",
+            "Automatic updates switched on",
+            "Apps from official stores only"
+          ],
+          "backdrop": "Mobile phone",
+          "say": "Second, switch on your phone's find and lock feature, which can show where a lost phone is, lock it, or wipe it remotely. Third, keep automatic updates on, and only install apps from the official store. Those four settings together cover most of what goes wrong with a lost or targeted phone."
+        },
+        {
+          "kind": "photo",
+          "query": "Mobile phone",
+          "caption": "Updates close known security holes",
+          "say": "Updates matter more than people think. They close holes that malicious websites and apps try to use, which is why even big messaging services have reportedly started refusing to run on some badly out-of-date phones. We look at that properly in another video. For now, just leave automatic updates on."
+        }
+      ]
+    },
+    {
+      "title": "5: Know your first moves",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Your first ten minutes",
+          "sub": "what to do if it happens",
+          "backdrop": "Computer keyboard",
+          "say": "Step five is knowing what to do on the day. When you realise an account has been taken over, the first ten minutes matter, and panic makes people do things in the wrong order. Here's the calm order, and it's worth screenshotting."
+        },
+        {
+          "kind": "photo",
+          "query": "Laptop computer",
+          "caption": "Use a device you trust",
+          "say": "Start on a clean device, ideally a different one from the one you suspect, such as a family member's phone or a freshly updated laptop. If malware is on your device, changing passwords there simply hands the new password to the attacker."
+        },
+        {
+          "kind": "timeline",
+          "events": [
+            {
+              "year": "Minute 1",
+              "text": "Use a clean device"
+            },
+            {
+              "year": "Minute 3",
+              "text": "Check email forwarding rules"
+            },
+            {
+              "year": "Minute 5",
+              "text": "Change your email password"
+            },
+            {
+              "year": "Minute 8",
+              "text": "Sign out all devices"
+            },
+            {
+              "year": "Minute 10",
+              "text": "Tell your bank if money moved"
+            }
+          ],
+          "backdrop": "Keyboard",
+          "say": "The order is: check your email for forwarding rules you didn't create, because the NCSC advises removing those. Then change your email password, since email is the master key. Then use the sign out of all devices option, which ends any session the attacker is using. Check your recovery details. Then work through your other important accounts. If money or cards are involved, ring your bank straight away."
+        },
+        {
+          "kind": "photo",
+          "query": "Debit card",
+          "caption": "Ring the number on the back",
+          "say": "Use the number on the back of your card, not one from a message. Then tell the people who matter: friends and family, because attackers sometimes message your contacts from your account, and report it to the UK's national fraud reporting service. Then relax a little. You prepared. If this helped, subscribe to Plain Text Threats, and watch our video on how passwords actually get stolen next."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online/use-a-strong-and-separate-password-for-email",
+    "https://www.ncsc.gov.uk/guidance/setting-up-2-step-verification-2sv",
+    "https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online/always-back-up-your-most-important-data",
+    "https://www.ncsc.gov.uk/guidance/recovering-a-hacked-account"
+  ]
+}
