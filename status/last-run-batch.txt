@@ -4,66 +4,12 @@
 ::warning::[cyber] REPEAT on YouTube: https://youtube.com/shorts/SlTtgcm3S0c 'Man-in-the-middle attacks in under a minute' repeats https://youtube.com/shorts/APjC1iCOI3U - delete it in YouTube Studio
 ::warning::[cyber] REPEAT on YouTube: https://youtube.com/shorts/jJTfSJHslH4 'The 5 stages of a ransomware attack, and how to stop each' repeats https://youtube.com/shorts/fKP19_xSQZ0 - delete it in YouTube Studio
 ::warning::[cyber] REPEAT on YouTube: https://youtube.com/shorts/nUuom7QoH_8 'How passwords actually get stolen — and the 4 habits that stop it' repeats https://youtube.com/shorts/9bNtOeEj6zc - delete it in YouTube Studio
-[cyber] 36 videos on the channel, titles saved to youtube_titles.txt
+[cyber] 39 videos on the channel, titles saved to youtube_titles.txt
 ::warning::[gaming] REPEAT on YouTube: https://youtube.com/shorts/4ZVtQMQma5E 'GTA VI: the 13-year wait, in one timeline' repeats https://youtube.com/shorts/QyV4CiN4e7E - delete it in YouTube Studio
 ::warning::[gaming] REPEAT on YouTube: https://youtube.com/shorts/ZaKreSxk6Sk 'Pac-Man's ghosts aren't random. Each has a rule' repeats https://youtube.com/shorts/v7ctFYwg11o - delete it in YouTube Studio
 ::warning::[gaming] REPEAT on YouTube: https://youtube.com/shorts/2C7EUqX4XM4 'Game Awards 2026: the six Game of the Year nominees' repeats https://youtube.com/shorts/cSJMONfvrpg - delete it in YouTube Studio
 ::warning::[gaming] REPEAT on YouTube: https://youtube.com/shorts/XJisQewanhU 'How Ocarina of Time's lock-on button works' repeats https://youtube.com/shorts/TWBOnw_0P-I - delete it in YouTube Studio
-[gaming] 22 videos on the channel, titles saved to youtube_titles.txt
-[media] steam: no trailer found for 'Grand Theft Auto III' (1 search hits)
-[media] steam: no trailer found for 'Grand Theft Auto San Andreas' (1 search hits)
-[media] steam: no trailer found for 'Grand Theft Auto Vice City' (1 search hits)
-[media] steam: no trailer found for 'The Legend of Zelda' (0 search hits)
-[media] steam: no trailer found for 'Grand Theft Auto VI' (1 search hits)
-[gaming] rendered long-form L001-gta-open-world-history (6.7 min)
-Uploading to channel: Boss Room Archive
-  15%
-  31%
-  47%
-  63%
-  79%
-  95%
-  thumbnail set
-[gaming] uploaded long-form **GTA open world history: how Grand Theft Auto built its cities** -> https://youtu.be/lv8vJPIoDLs (scheduled 2026-12-03T16:07:00Z)
-[cyber] rendered long-form L002-before-you-get-hacked-setup-plan (7.6 min)
-Uploading to channel: Plain Text Threats
-  16%
-  32%
-  48%
-  64%
-  81%
-  97%
-  thumbnail set
-[cyber] uploaded long-form **Before You Get Hacked: 5 Things to Set Up Now** -> https://youtu.be/J3snlLB8RA8 (scheduled 2026-12-03T15:07:00Z)
-[gaming] rendered g011-steam-machine-2015-flop (42.9s)
-Uploading to channel: Boss Room Archive
-  74%
-[gaming] uploaded **Steam Machine history: why Valve's first try flopped** -> https://youtube.com/shorts/KGLyhTew6Us (scheduled 2026-12-03T19:07:00Z)
-[cyber] rendered 017-fake-game-cheats (50.8s)
-Uploading to channel: Plain Text Threats
-  74%
-[cyber] uploaded **Free game cheats: how fake cheat downloads steal accounts** -> https://youtube.com/shorts/hheXt3xPPds (scheduled 2026-12-03T17:07:00Z)
-[media] steam: no trailer found for 'Dune II' (1 search hits)
-[media] steam: no trailer found for 'Warcraft: Orcs & Humans' (0 search hits)
-[media] steam: no trailer found for 'StarCraft' (1 search hits)
-[media] steam: no trailer found for 'StarCraft' (1 search hits)
-[gaming] rendered long-form L002-rts-history-dawn-of-war (5.3 min)
-Uploading to channel: Boss Room Archive
-  23%
-  47%
-  70%
-  94%
-  thumbnail set
-[gaming] uploaded long-form **RTS history: Dune II to Dawn of War, how strategy games work** -> https://youtu.be/X1OxwgoMMnA (scheduled 2026-12-04T16:07:00Z)
-[cyber] rendered long-form L003-security-updates-why-they-matter (6.9 min)
-Uploading to channel: Plain Text Threats
-  18%
-  37%
-  55%
-  74%
-  93%
-  thumbnail set
-[cyber] uploaded long-form **Why Software Updates Matter: WannaCry and Your Old Devices** -> https://youtu.be/4UX-ugSHoxs (scheduled 2026-12-04T15:07:00Z)
+[gaming] 25 videos on the channel, titles saved to youtube_titles.txt
 daily upload budget (6) used; next run carries on
 scheduled up to: {"long-cyber": "2026-12-04T15:07:00+00:00", "long-gaming": "2026-12-04T16:07:00+00:00", "short-cyber": "2026-12-03T17:07:00+00:00", "short-gaming": "2026-12-03T19:07:00+00:00"}; uploads today 6/6
-run at 2026-12-03T11:56:14Z (batch)
+run at 2026-12-03T12:07:04Z (batch)
