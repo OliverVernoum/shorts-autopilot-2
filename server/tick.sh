@@ -17,7 +17,8 @@ SHORT_SLOTS_cyber="8 17"
 SHORT_SLOTS_gaming="10 19"
 SHORT_SLOTS_tech="12 21"
 
-lock="/tmp/shorts-$mode.lock"
+lockmode=$mode; [ "$mode" = now ] && lockmode=batch   # a test run never overlaps the hourly batch
+lock="/tmp/shorts-$lockmode.lock"
 if ! mkdir "$lock" 2>/dev/null; then
   if [ -n "$(find "$lock" -maxdepth 0 -mmin +360 2>/dev/null)" ]; then rm -rf "$lock"; mkdir "$lock"
   else echo "previous $mode run still going"; exit 0; fi
@@ -84,10 +85,15 @@ case "$mode" in
     if [ "$(sed -n 1p .state/comments 2>/dev/null)" != "$today" ]; then
       python -m shorts.comments 2>&1 | tee -a "$log" && echo "$today" > .state/comments
     fi ;;
+  now)  # test run: publish 1 Short + 1 long-form for channel $2 straight away (public)
+    c=${2:-gaming}; log=status/last-run-now.txt; : > "$log"
+    python -m shorts.dedupe 2>&1 | tee -a "$log"
+    python -m shorts.run --channel "$c" --count 1 2>&1 | tee -a "$log"
+    python -m shorts.run --channel "$c" --longform --count 1 2>&1 | tee -a "$log" ;;
   dedupe)
     log=status/last-run-dedupe.txt; : > "$log"
     python -m shorts.dedupe 2>&1 | tee -a "$log" ;;
-  *) echo "usage: tick.sh short|long|batch|render|upload|test|dedupe"; exit 2 ;;
+  *) echo "usage: tick.sh short|long|batch|render|upload|test|dedupe|now [channel]"; exit 2 ;;
 esac
 
 [ -s "$log" ] || exit 0
