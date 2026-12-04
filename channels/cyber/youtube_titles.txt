@@ -34,7 +34,6 @@ The 5 stages of a ransomware attack, and how to stop each
 Passkeys vs passwords: what actually changes?
 What a VPN hides from others, and what it doesn't
 Man-in-the-middle attacks in under a minute
-Why Software Updates Matter: WannaCry and Your Old Devices
 Before You Get Hacked: 5 Things to Set Up Now
 Free game cheats: how fake cheat downloads steal accounts
 Can quantum computers break RSA? What's real and what's hype
@@ -43,3 +42,4 @@ Android malware that watches your screen: the permission to check
 Fake authenticator apps: how to spot fakes in an app store
 SIM Swap Scams: How Criminals Steal Your Phone Number (and How to Stop It)
 Password vault stolen? Why a strong master password still saves you
+Why Software Updates Matter: WannaCry and Your Old Devices
