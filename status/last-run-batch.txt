@@ -4,62 +4,12 @@
 ::warning::[cyber] REPEAT on YouTube: https://youtube.com/shorts/SlTtgcm3S0c 'Man-in-the-middle attacks in under a minute' repeats https://youtube.com/shorts/APjC1iCOI3U - delete it in YouTube Studio
 ::warning::[cyber] REPEAT on YouTube: https://youtube.com/shorts/jJTfSJHslH4 'The 5 stages of a ransomware attack, and how to stop each' repeats https://youtube.com/shorts/fKP19_xSQZ0 - delete it in YouTube Studio
 ::warning::[cyber] REPEAT on YouTube: https://youtube.com/shorts/nUuom7QoH_8 'How passwords actually get stolen — and the 4 habits that stop it' repeats https://youtube.com/shorts/9bNtOeEj6zc - delete it in YouTube Studio
-[cyber] 39 videos on the channel, titles saved to youtube_titles.txt
+[cyber] 45 videos on the channel, titles saved to youtube_titles.txt
 ::warning::[gaming] REPEAT on YouTube: https://youtube.com/shorts/4ZVtQMQma5E 'GTA VI: the 13-year wait, in one timeline' repeats https://youtube.com/shorts/QyV4CiN4e7E - delete it in YouTube Studio
 ::warning::[gaming] REPEAT on YouTube: https://youtube.com/shorts/ZaKreSxk6Sk 'Pac-Man's ghosts aren't random. Each has a rule' repeats https://youtube.com/shorts/v7ctFYwg11o - delete it in YouTube Studio
 ::warning::[gaming] REPEAT on YouTube: https://youtube.com/shorts/2C7EUqX4XM4 'Game Awards 2026: the six Game of the Year nominees' repeats https://youtube.com/shorts/cSJMONfvrpg - delete it in YouTube Studio
 ::warning::[gaming] REPEAT on YouTube: https://youtube.com/shorts/XJisQewanhU 'How Ocarina of Time's lock-on button works' repeats https://youtube.com/shorts/TWBOnw_0P-I - delete it in YouTube Studio
 [gaming] 25 videos on the channel, titles saved to youtube_titles.txt
-/home/ubuntu/shorts-autopilot-2/.venv/lib/python3.12/site-packages/PIL/Image.py:1136: UserWarning: Palette images with Transparency expressed in bytes should be converted to RGBA images
-  warnings.warn(
-/home/ubuntu/shorts-autopilot-2/.venv/lib/python3.12/site-packages/PIL/Image.py:1136: UserWarning: Palette images with Transparency expressed in bytes should be converted to RGBA images
-  warnings.warn(
-/home/ubuntu/shorts-autopilot-2/.venv/lib/python3.12/site-packages/PIL/Image.py:1136: UserWarning: Palette images with Transparency expressed in bytes should be converted to RGBA images
-  warnings.warn(
-::error::[gaming] short for Fri 10:07Z: RuntimeError: edge-tts failed: No audio was received. Please verify that your parameters are correct.
-[cyber] rendered 018-quantum-vs-rsa (52.7s)
-Uploading to channel: Plain Text Threats
-  63%
-[cyber] uploaded **Can quantum computers break RSA? What's real and what's hype** -> https://youtube.com/shorts/XcasSlXDhBY (scheduled 2026-12-04T17:07:00Z)
-[media] steam: no trailer found for 'Super Mario Bros.' (0 search hits)
-[media] steam: no trailer found for 'Gradius' (0 search hits)
-[media] steam: no trailer found for 'Super Mario Bros.' (0 search hits)
-[media] steam: no trailer found for 'Super Mario Bros.' (0 search hits)
-::error::[gaming] long for Sat 16:07Z: RuntimeError: edge-tts failed: No audio was received. Please verify that your parameters are correct.
-[cyber] rendered long-form L004-safe-account-bank-call-scam (6.8 min)
-Uploading to channel: Plain Text Threats
-  16%
-  32%
-  48%
-  64%
-  81%
-  97%
-  thumbnail set
-[cyber] uploaded long-form **The Safe Account Scam: How Fake Bank Calls Work and How to Stop One** -> https://youtu.be/XzzTptvgUus (scheduled 2026-12-05T15:07:00Z)
-[cyber] rendered 019-android-screen-malware (52.3s)
-Uploading to channel: Plain Text Threats
-  62%
-[cyber] uploaded **Android malware that watches your screen: the permission to check** -> https://youtube.com/shorts/oFdqKPClbPY (scheduled 2026-12-05T08:07:00Z)
-[cyber] rendered 020-fake-authenticator-apps (41.9s)
-Uploading to channel: Plain Text Threats
-  73%
-[cyber] uploaded **Fake authenticator apps: how to spot fakes in an app store** -> https://youtube.com/shorts/dVH3dMabm7c (scheduled 2026-12-05T17:07:00Z)
-[cyber] rendered long-form L005-sim-swap-phone-number-takeover (7.6 min)
-Uploading to channel: Plain Text Threats
-  15%
-  30%
-  45%
-  60%
-  75%
-  91%
-  thumbnail set
-[cyber] uploaded long-form **SIM Swap Scams: How Criminals Steal Your Phone Number (and How to Stop It)** -> https://youtu.be/mVo4_or2UME (scheduled 2026-12-06T15:07:00Z)
-[media] 'Bank vault' #2: HTTP Error 503: Service Unavailable
-[media] 'Combination lock' #0: HTTP Error 503: Service Unavailable
-[cyber] rendered 021-stolen-password-vault (53.2s)
-Uploading to channel: Plain Text Threats
-  60%
-[cyber] uploaded **Password vault stolen? Why a strong master password still saves you** -> https://youtube.com/shorts/eNQFIZm-qfQ (scheduled 2026-12-06T08:07:00Z)
 daily upload budget (6) used; next run carries on
 scheduled up to: {"long-cyber": "2026-12-06T15:07:00+00:00", "long-gaming": "2026-12-04T16:07:00+00:00", "short-cyber": "2026-12-06T08:07:00+00:00", "short-gaming": "2026-12-03T19:07:00+00:00"}; uploads today 6/6
-run at 2026-12-04T09:25:26Z (batch)
+run at 2026-12-04T10:07:05Z (batch)

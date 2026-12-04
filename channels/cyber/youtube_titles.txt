@@ -37,3 +37,9 @@ Man-in-the-middle attacks in under a minute
 Why Software Updates Matter: WannaCry and Your Old Devices
 Before You Get Hacked: 5 Things to Set Up Now
 Free game cheats: how fake cheat downloads steal accounts
+Can quantum computers break RSA? What's real and what's hype
+The Safe Account Scam: How Fake Bank Calls Work and How to Stop One
+Android malware that watches your screen: the permission to check
+Fake authenticator apps: how to spot fakes in an app store
+SIM Swap Scams: How Criminals Steal Your Phone Number (and How to Stop It)
+Password vault stolen? Why a strong master password still saves you
