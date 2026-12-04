@@ -12,8 +12,4 @@
 [gaming] 25 videos on the channel, titles saved to youtube_titles.txt
 daily upload budget (6) used; next run carries on
 scheduled up to: {"long-cyber": "2026-12-04T15:07:00+00:00", "long-gaming": "2026-12-04T16:07:00+00:00", "short-cyber": "2026-12-03T17:07:00+00:00", "short-gaming": "2026-12-03T19:07:00+00:00"}; uploads today 6/6
-[cyber] trends: 100 items (skipped: reddit: HTTP Error 403: Blocked)
-[gaming] trends: 92 items (skipped: reddit: HTTP Error 403: Blocked)
-::warning::[gaming] comments not fetched: HttpError: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/commentThreads?part=snippet&allThreadsRelatedToChannelId=UCqL1Y-01xuiKHaqKGaFMbQw&maxResults=100&order=time&textFormat=plainTex
-::warning::[cyber] comments not fetched: HttpError: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/commentThreads?part=snippet&allThreadsRelatedToChannelId=UCNVwgMHbfoPBbx3OwWz8w7g&maxResults=100&order=time&textFormat=plainTex
-run at 2026-12-04T00:07:07Z (batch)
+run at 2026-12-04T01:07:04Z (batch)
