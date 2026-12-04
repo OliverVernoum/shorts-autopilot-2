@@ -1,0 +1,251 @@
+{
+  "id": "L006-marketplace-scams-fake-buyers-sellers",
+  "title": "Marketplace Scams: How Fake Buyers and Sellers Work, and How to Spot Them",
+  "description": "Online marketplace scams target both sides of a sale: fake buyers who send convincing payment screenshots, and fake sellers who vanish after you pay. This video explains the patterns behind fake payment confirmations, overpayment tricks, off-platform requests and too-good-to-be-true listings, and gives a short checklist for buying and selling safely, just in time for the Christmas rush. Advice follows UK police fraud guidance (Action Fraud, now Report Fraud) and the US FTC.",
+  "tags": [
+    "marketplace scams",
+    "Facebook Marketplace scams",
+    "Vinted scam",
+    "fake payment screenshot",
+    "online selling scam",
+    "buying scam",
+    "Report Fraud",
+    "Christmas scams",
+    "overpayment scam",
+    "how to avoid online scams",
+    "cyber security for beginners"
+  ],
+  "thumb_text": "Sold? Check your bank",
+  "thumb_highlight": "bank",
+  "sources": [
+    "https://www.actionfraud.police.uk/a-z-of-fraud/online-shopping-fraud",
+    "https://consumer.ftc.gov/articles/how-avoid-scam-when-you-buy-or-sell-online",
+    "https://www.gov.uk/government/news/report-fraud-new-service-from-city-of-london-police"
+  ],
+  "chapters": [
+    {
+      "title": "The sale that feels too easy",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Sold in five minutes",
+          "sub": "should that worry you?",
+          "backdrop": "Cardboard box",
+          "say": "You list something online and a buyer says yes within minutes, no haggling. It feels great. It should also make you pause. In this video you will see how marketplace scams work from both sides, the one rule that beats most of them, and a checklist for this Christmas rush."
+        },
+        {
+          "kind": "photo",
+          "query": "Parcel",
+          "caption": "Busy marketplaces, busy scammers",
+          "say": "Online marketplaces and second-hand apps are full of honest people clearing a loft or hunting a bargain. Scammers hide among them because the conversation is friendly and informal, and nobody expects to be defrauded by someone who just wants to collect a coat."
+        },
+        {
+          "kind": "big",
+          "big": "Pressure wins",
+          "sub": "speed is the tell",
+          "backdrop": "Smartphone",
+          "say": "Almost every marketplace scam shares one feature: pressure. Pay now before someone else does. Send it today, my courier is waiting. Hurry is not proof of a scam, but it is exactly what scammers need, so treat it as the cue to slow down."
+        },
+        {
+          "kind": "clip",
+          "query": "Parcel",
+          "caption": "Slow down on either side",
+          "say": "Report Fraud, the UK reporting service that replaced Action Fraud, treats online shopping fraud as a major category, and the advice rests on a small number of habits. We will build those habits one scam at a time, starting with sellers."
+        }
+      ]
+    },
+    {
+      "title": "Scam one: the fake payment",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Payment sent, honest",
+          "sub": "here is a screenshot",
+          "backdrop": "Smartphone",
+          "say": "If you are the seller, the classic trap is the fake payment. The buyer says they have paid and sends a screenshot, or an email that looks like a payment notice. They ask you to send the item quickly. The money never arrives, because it never existed."
+        },
+        {
+          "kind": "clip",
+          "query": "Smartphone",
+          "caption": "A screenshot is not money",
+          "say": "A screenshot can be edited, and an email can be forged to look like it came from a payment service. Neither proves a thing. The only proof is the money showing in your own bank or payment app, which you open yourself, never through a link in a message."
+        },
+        {
+          "kind": "steps",
+          "steps": [
+            "Buyer claims payment is made",
+            "Sends screenshot or email notice",
+            "Pushes you to post it today",
+            "Real account shows nothing"
+          ],
+          "backdrop": "Bank card",
+          "say": "So the order is: claim, evidence, pressure, nothing. The rule that beats it is simple. Do not hand over the item until the money has genuinely cleared in your own account, and be patient with anyone who says that is a problem."
+        },
+        {
+          "kind": "photo",
+          "query": "Bank card",
+          "caption": "Check your own account",
+          "say": "Some sellers also worry about cheques and transfers that later get reversed. If a payment looks odd or arrives from someone other than your buyer, ask the platform or your bank before you send anything. A polite buyer will wait. A scammer will push."
+        }
+      ]
+    },
+    {
+      "title": "Scam two: overpay and refund",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "I paid too much",
+          "sub": "please send the difference",
+          "backdrop": "Banknote",
+          "say": "A related trick is the overpayment. The buyer says they accidentally sent too much, or adds extra for a courier, and asks you to refund the difference. You send real money back. Later, the original payment fails or is reversed, and you are down the difference plus the item."
+        },
+        {
+          "kind": "clip",
+          "query": "Banknote",
+          "caption": "Real money out, fake money in",
+          "say": "The red flag is any request to send money back, or to pass cash to a third party, before the first payment is truly settled. A real buyer who overpays can wait for the platform or bank to sort it out. If someone insists you refund them now, that is your answer."
+        },
+        {
+          "kind": "versus",
+          "left": {
+            "label": "Honest buyer",
+            "items": [
+              "Pays the agreed price",
+              "Happy to wait for cleared funds",
+              "Uses the platform's tools"
+            ]
+          },
+          "right": {
+            "label": "Scam buyer",
+            "items": [
+              "Pays too much, oddly",
+              "Wants a refund right now",
+              "Wants to move off-platform"
+            ]
+          },
+          "backdrop": "Pound coin",
+          "say": "Put side by side, the differences are plain. An honest buyer is boring: agreed price, patient, happy to use the platform. A scam buyer creates a small crisis and a reason to act outside the normal process. Boring is a good sign."
+        },
+        {
+          "kind": "photo",
+          "query": "Pound coin",
+          "caption": "Boring transactions are safe ones",
+          "say": "One more variant, reported by the US FTC, asks you to read out a verification code sent to your phone, so they can supposedly confirm you are a real person. That code is for your account. Never share a code that was sent to you with a buyer, or anyone."
+        }
+      ]
+    },
+    {
+      "title": "Scam three: the fake seller",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Now the other side",
+          "sub": "when you are the buyer",
+          "backdrop": "Online shopping",
+          "say": "If you are buying, the scam flips. The fake seller offers a popular item at a very low price, often something scarce at Christmas, and then asks for payment in a way that cannot be undone. Once you have paid, they go quiet, or the item never turns up."
+        },
+        {
+          "kind": "clip",
+          "query": "Online shopping",
+          "caption": "Too good a price is the hook",
+          "say": "Police fraud advice is to be wary of prices that seem too good to be true, and to be sure of who you are dealing with. Check the seller's history, whether the photos look original, and whether the account is brand new. One weak sign matters little. Several together are a warning."
+        },
+        {
+          "kind": "steps",
+          "steps": [
+            "Price far below the going rate",
+            "Seller asks to pay off-platform",
+            "Bank transfer demanded, not card",
+            "Pressure: others are interested"
+          ],
+          "backdrop": "Credit card",
+          "say": "Here are four red flags. A price far below normal. A request to leave the platform's protected checkout. A demand for bank transfer rather than a card or payment service. And pressure about other buyers. Spot any two, and step away."
+        },
+        {
+          "kind": "photo",
+          "query": "Credit card",
+          "caption": "Pay in a way you can dispute",
+          "say": "Police fraud advice is to use secure payment methods, and the platform's own checkout where one exists. Card and payment-service payments usually give you a route to dispute. A bank transfer to a stranger is much harder to recover, so it is where scammers want you."
+        }
+      ]
+    },
+    {
+      "title": "Why the platform is on your side",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Stay inside the app",
+          "sub": "the rules protect you",
+          "backdrop": "Smartphone",
+          "say": "You will notice a pattern. Many of these scams try to move you off the platform: onto a private chat, a different app, or a link in a message. That is not a coincidence. Inside the platform there are records, reporting tools and sometimes payment protection. Outside it, there is nothing."
+        },
+        {
+          "kind": "clip",
+          "query": "Smartphone",
+          "caption": "Off-platform, no safety net",
+          "say": "Scammers may also send a link, claiming it is for delivery or to receive your money. Treat it like any phishing link: do not tap, and go to the real app or site yourself instead. A genuine platform will not ask you to log in through a message from a stranger."
+        },
+        {
+          "kind": "quiz",
+          "question": "A buyer sends a payment screenshot. What now?",
+          "options": [
+            "Post the item",
+            "Check my own bank app",
+            "Ask them to pay again"
+          ],
+          "answer": 1,
+          "backdrop": "Smartphone",
+          "say": "Quick quiz. A buyer sends a payment screenshot and asks you to post the item today. The safe move is to open your own bank or payment app, and check that the money has truly arrived. A screenshot proves nothing, however convincing it looks."
+        },
+        {
+          "kind": "photo",
+          "query": "Padlock",
+          "caption": "Report suspicious users and listings",
+          "say": "If something feels off, report the listing or user to the platform, and report fraud to Report Fraud if you lose money. If you paid by card, contact your bank quickly. You are not being silly, and reporting protects the next person."
+        }
+      ]
+    },
+    {
+      "title": "Your checklist for this Christmas",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Five habits, no fear",
+          "sub": "safe selling, safe buying",
+          "backdrop": "Parcel",
+          "say": "Marketplaces are still worth using. You just need a short checklist, and the habits are the same whichever side of the sale you are on."
+        },
+        {
+          "kind": "photo",
+          "query": "Shopping list",
+          "caption": "A short list beats a long worry",
+          "say": "Keep the list short enough to remember, because you will use it while someone is messaging you and pushing for an answer. A list you can recall under pressure is worth more than a long guide you never open."
+        },
+        {
+          "kind": "steps",
+          "steps": [
+            "Money cleared in my own account first",
+            "Never refund an overpayment quickly",
+            "Stay inside the platform",
+            "Pay by card or payment service",
+            "Never read out a sent code"
+          ],
+          "backdrop": "Bank card",
+          "say": "Money cleared in your own account before you hand anything over. Never send a quick refund for an overpayment. Stay inside the platform. Pay in a way that can be disputed. And never read out a code you were sent. Five habits, and they stop most of what we have covered."
+        },
+        {
+          "kind": "clip",
+          "query": "Parcel",
+          "caption": "Slow is safe, fast is suspicious",
+          "say": "If you do get caught out, do not be ashamed. These scams are designed by people who do it all day. Act fast: tell your bank, report to the platform and to Report Fraud, and change any password you may have shared. Speed of reporting often makes a real difference."
+        },
+        {
+          "kind": "photo",
+          "query": "Smartphone",
+          "caption": "Subscribe for the next one",
+          "say": "If this helped, subscribe to Plain Text Threats. And next, watch our video on spotting a fake website, called Is this website legit, because many marketplace links lead to exactly that kind of page. See you there."
+        }
+      ]
+    }
+  ]
+}

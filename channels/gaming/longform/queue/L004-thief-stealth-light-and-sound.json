@@ -1,0 +1,278 @@
+{
+  "id": "L004-thief-stealth-light-and-sound",
+  "title": "Thief stealth history: how light and sound became a game",
+  "description": "How did Thief: The Dark Project turn darkness into a game mechanic? This video explains the 1998 stealth classic, its light gem, its sound system and why the new remaster matters. You will learn how Looking Glass Studios made guards that see shadows and hear footsteps, and how that design shaped the stealth games that followed.",
+  "tags": [
+    "Thief history",
+    "Thief The Dark Project",
+    "stealth games",
+    "Looking Glass Studios",
+    "Dark Engine",
+    "Garrett",
+    "game design",
+    "immersive sim",
+    "Thief remastered",
+    "gaming history"
+  ],
+  "thumb_text": "Shadows Are Rules",
+  "thumb_highlight": "Shadows",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Thief:_The_Dark_Project",
+    "https://en.wikipedia.org/wiki/Looking_Glass_Studios",
+    "https://en.wikipedia.org/wiki/Stealth_game",
+    "https://en.wikipedia.org/wiki/Metal_Gear_Solid",
+    "https://gematsu.com/2026/11/thief-the-dark-project-remastered-launches-december-3"
+  ],
+  "chapters": [
+    {
+      "title": "Why Thief is back",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Why Thief is back",
+          "sub": "a 1998 stealth classic",
+          "backdrop": "Dark alley at night",
+          "say": "A remaster of Thief: The Dark Project launched on December 3. In this video you will learn how a 1998 game turned shadows and footsteps into real rules, why that was a big deal, and the one trick the guards can never fool. Stay to the end for a quick test."
+        },
+        {
+          "kind": "game",
+          "query": "Thief: The Dark Project Remastered",
+          "caption": "Thief remaster",
+          "say": "Thief puts you in the boots of Garrett, a master thief in a gloomy, medieval-flavored city. Your job is not to win fights. Your job is to steal, stay unseen, and leave. That was a bold pitch in an era when first-person games meant shooting everything."
+        },
+        {
+          "kind": "photo",
+          "query": "Medieval castle",
+          "caption": "A castle at night",
+          "say": "The original came out in 1998 from Looking Glass Studios, a Massachusetts team known for deep, systems-heavy games. Instead of a gun, Garrett carries a blackjack, a sword he should avoid using, and a bow with special arrows. Hiding is the real weapon."
+        },
+        {
+          "kind": "big",
+          "big": "Stealth, rebuilt",
+          "sub": "not just hiding",
+          "backdrop": "Candle flame",
+          "say": "Earlier games had stealth sections. Thief made stealth the whole game, and it needed a system to back that up. That system had two halves: what the guards can see, and what they can hear. Let's start with light."
+        }
+      ]
+    },
+    {
+      "title": "The light gem",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "The light gem",
+          "sub": "darkness as a number",
+          "backdrop": "Torch flame",
+          "say": "Here is the question every stealth game must answer: how does the game decide whether a guard can see you? Thief's answer was clever, and it gave players something no earlier game did: a way to read the dark."
+        },
+        {
+          "kind": "game",
+          "query": "Thief: The Dark Project",
+          "caption": "Thief, 1998",
+          "say": "Thief tracked how brightly lit the player was. That level fed into a visibility gem at the bottom of the screen. Dark gem, you are hidden. Bright gem, you are exposed. The gem made an invisible rule visible, so a shadow was no longer decoration. It was a tool."
+        },
+        {
+          "kind": "photo",
+          "query": "Candle",
+          "caption": "A single candle",
+          "say": "The game also gave you ways to change the lighting. Water arrows put out torches, and the darkness they left behind was a safe lane. Guards might notice a torch had gone dark and come to investigate, so even your own tricks had consequences."
+        },
+        {
+          "kind": "steps",
+          "steps": [
+            "Torch lights the hallway",
+            "You shoot it with a water arrow",
+            "The gem goes dark",
+            "Guard walks past unaware"
+          ],
+          "backdrop": "Torch",
+          "say": "This is the loop the game keeps teaching. You read the light, you change the light, and you move through the dark you created. Notice that nothing here is a cutscene. The rules of lighting produce the whole moment on their own."
+        },
+        {
+          "kind": "game",
+          "query": "Thief",
+          "caption": "Thief gameplay",
+          "say": "The result is tension that comes from math, not scripts. Standing still in a pool of shadow can feel safer than running down a lit corridor, and the gem proves it. That honest feedback is a big reason stealth fans still point to this design."
+        }
+      ]
+    },
+    {
+      "title": "Guards that listen",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Guards that listen",
+          "sub": "sound as a mechanic",
+          "backdrop": "Stone staircase",
+          "say": "Light is only half the story. A guard who ignores noise would be easy to beat, so Thief made sound a system too. Your footsteps carry, and what you walk on changes everything."
+        },
+        {
+          "kind": "photo",
+          "query": "Marble floor",
+          "caption": "A marble floor",
+          "say": "Surfaces matter. Walking on marble or tile rings out loud, while carpet and grass muffle your steps. Moss arrows can even cover a hard floor in a patch of quiet moss. You learn to read the floor the way you read the light."
+        },
+        {
+          "kind": "versus",
+          "left": {
+            "label": "Loud",
+            "items": [
+              "Marble and tile",
+              "Running",
+              "Metal grates"
+            ]
+          },
+          "right": {
+            "label": "Quiet",
+            "items": [
+              "Carpet and grass",
+              "Crouch-walking",
+              "Moss arrow"
+            ]
+          },
+          "backdrop": "Carpet",
+          "say": "Think of it as a trade-off, not a rule. Fast movement gets you through a patrol window, but it carries sound. Slow movement keeps you quiet, but costs time. Every choice has a price, and the guards react to whichever one you pay."
+        },
+        {
+          "kind": "game",
+          "query": "Thief: The Dark Project",
+          "caption": "Thief, 1998",
+          "say": "The game also models sound traveling through the level, so a noise in the next room does not behave like a noise right beside you. Walls and distance matter. Guards that hear something suspicious will usually go and look, which is where the game gets its best moments."
+        },
+        {
+          "kind": "photo",
+          "query": "Wooden door",
+          "caption": "A heavy wooden door",
+          "say": "This is why an open door changes your plan. Doors, rooms and corridors shape how far a sound travels. The level itself is part of the stealth system, and good players start to see a map as a set of paths for noise as well as for feet."
+        }
+      ]
+    },
+    {
+      "title": "Why it was hard to build",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Why it was hard to build",
+          "sub": "the Looking Glass way",
+          "backdrop": "Computer motherboard",
+          "say": "Making all this work in 1998 was not easy. It took a team that liked building simulations more than building scripted scenes, and a custom engine to hold it together."
+        },
+        {
+          "kind": "photo",
+          "query": "Personal computer 1990s",
+          "caption": "A 1990s PC",
+          "say": "Looking Glass built the Dark Engine for Thief, and it was later used for System Shock 2 too. The engine gave designers a shared set of rules for light, sound and AI. Levels could be built around those rules instead of faking each guard by hand."
+        },
+        {
+          "kind": "timeline",
+          "events": [
+            {
+              "year": "1998",
+              "text": "Thief: The Dark Project"
+            },
+            {
+              "year": "1999",
+              "text": "System Shock 2"
+            },
+            {
+              "year": "2000",
+              "text": "Thief II"
+            },
+            {
+              "year": "2000",
+              "text": "Looking Glass closes"
+            }
+          ],
+          "backdrop": "Boston skyline",
+          "say": "Thief was followed by Thief II in 2000. Sadly, that same year Looking Glass Studios closed, long before most players understood how influential it had been. The studio was gone, but the ideas of its games lived on."
+        },
+        {
+          "kind": "game",
+          "query": "System Shock 2",
+          "caption": "System Shock 2",
+          "say": "System Shock 2 is a horror game on the same engine, and you can see the shared DNA: systems that react to what you do rather than scripts that wait for you. This style later became known as the immersive sim, and fans still use that name today."
+        },
+        {
+          "kind": "big",
+          "big": "Rules over scripts",
+          "sub": "the core idea",
+          "backdrop": "Chess board",
+          "say": "That is the lesson of this chapter. When light, sound and AI all follow simple rules, a level can create thousands of tiny stories without anyone writing them. It is more work to build, but players remember it for decades."
+        }
+      ]
+    },
+    {
+      "title": "The stealth family tree",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "The stealth family tree",
+          "sub": "who borrowed what",
+          "backdrop": "Forest at night",
+          "say": "Thief did not invent stealth, and it did not make the genre alone. But it carved out a particular style, and it is worth placing it in the wider family tree."
+        },
+        {
+          "kind": "game",
+          "query": "Metal Gear Solid",
+          "caption": "Metal Gear Solid",
+          "say": "Metal Gear Solid arrived in 1998 as well, with a top-down radar that showed guard vision cones. It was a very different take: more cinematic, more readable at a glance. Thief put you inside the shadow. Metal Gear put you in a puzzle seen from above."
+        },
+        {
+          "kind": "photo",
+          "query": "Silhouette in the dark",
+          "caption": "A figure in shadow",
+          "say": "Later games kept the pieces. Many use a light meter, noise rings or a crouch-and-creep speed. Thief's light gem is the kind of idea you can spot in modern games, even if the design has been polished and reshaped many times."
+        },
+        {
+          "kind": "quiz",
+          "question": "What did the light gem show?",
+          "options": [
+            "Your health",
+            "How visible you were",
+            "Guard count"
+          ],
+          "answer": 1,
+          "backdrop": "Moon",
+          "say": "Quick test. What did Thief's light gem show? It showed how visible you were. A dark gem meant you were hidden in shadow, and a bright gem meant guards could spot you. Hold onto that answer, it is the heart of the design."
+        },
+        {
+          "kind": "game",
+          "query": "Thief: The Dark Project Remastered",
+          "caption": "Thief remaster",
+          "say": "That is why a remaster matters even now. It gives a new audience the chance to feel a design where the shadows follow rules. If you want to see how it holds up, the remaster is a fair place to start, and the original is still well regarded."
+        }
+      ]
+    },
+    {
+      "title": "What to take from it",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "What to take from it",
+          "sub": "dark rules, great stories",
+          "backdrop": "Night city street",
+          "say": "So what did Thief really teach designers? It was not about darkness or thieves. It was about telling the player the rules, then letting them play inside them."
+        },
+        {
+          "kind": "game",
+          "query": "Thief: The Dark Project",
+          "caption": "Thief, 1998",
+          "say": "The remaster reminds us how strong that idea is. Nearly three decades later, we are still talking about the sound of footsteps on marble and the safety of a dark corner. Good rules do not age as fast as graphics do."
+        },
+        {
+          "kind": "big",
+          "big": "Show the rule",
+          "sub": "then trust the player",
+          "backdrop": "Lantern",
+          "say": "The light gem is the best example. By showing the player an invisible rule, the game made stealth feel fair. When a guard spots you, it is your mistake, not the game cheating, and that fairness keeps you coming back."
+        },
+        {
+          "kind": "photo",
+          "query": "Padlock",
+          "caption": "A padlock",
+          "say": "If you enjoyed this, subscribe to Boss Room Archive. Next we look at the hidden difficulty systems that secretly help or challenge you in games like Resident Evil 4. See you there."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,278 @@
+{
+  "id": "L005-sim-swap-phone-number-takeover",
+  "title": "SIM Swap Scams: How Criminals Steal Your Phone Number (and How to Stop It)",
+  "description": "SIM swap fraud is when criminals move your phone number onto a SIM they control, so they receive your calls and text message codes. This video explains how a SIM swap works, why it is a risk to your bank and email accounts, the warning signs that your number has been taken, and the setup changes that make you a hard target. It uses UK figures from Cifas and advice from Which?, and stays on the defensive side: what to recognise and what to do.",
+  "tags": [
+    "SIM swap",
+    "SIM swap scam",
+    "SIM swap fraud",
+    "phone number stolen",
+    "text message codes",
+    "SMS two-factor authentication",
+    "account takeover",
+    "mobile phone security",
+    "Cifas",
+    "how to stop SIM swap",
+    "cyber security for beginners"
+  ],
+  "thumb_text": "Your number was stolen",
+  "thumb_highlight": "stolen",
+  "sources": [
+    "https://www.cifas.org.uk/newsroom/huge-surge-see-sim-swaps-hit-telco-and-mobile",
+    "https://www.which.co.uk/news/article/mobile-networks-must-step-up-to-prevent-sim-swap-fraud-aSsLN6p0CMRq"
+  ],
+  "chapters": [
+    {
+      "title": "Your number is a master key",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Your number is a key",
+          "sub": "not just a way to call you",
+          "backdrop": "Mobile phone",
+          "say": "Your phone number is more than a way to be called. A SIM swap is a fraud done to you, without you touching anything, and it can empty accounts. In this video you will see how it works, the warning signs, and the settings that stop it."
+        },
+        {
+          "kind": "photo",
+          "query": "SIM card",
+          "caption": "The small chip behind your number",
+          "say": "Your SIM card is the link between your phone number and the network. Move that link to a different SIM, and the number, along with the calls and texts that come with it, goes with it. The original phone simply loses its signal. That is the whole trick, and it needs no virus on your device."
+        },
+        {
+          "kind": "big",
+          "big": "Text is no lock",
+          "sub": "codes can be intercepted",
+          "backdrop": "Smartphone",
+          "say": "Many banks, shops and email providers will send a code by text message when you log in or reset a password. That code proves you hold the phone number. So whoever controls the number can receive it. The code was never the weak part. The phone number was."
+        },
+        {
+          "kind": "clip",
+          "query": "Smartphone",
+          "caption": "Codes arrive wherever the number goes",
+          "say": "Cifas, the UK fraud prevention service, reported that unauthorised SIM swap cases rose by 1,055 per cent in 2024, with nearly three thousand cases filed to the National Fraud Database. Still a small number next to other scams, but a steep rise, and the damage per victim can be large."
+        }
+      ]
+    },
+    {
+      "title": "What a SIM swap really is",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Same number, new SIM",
+          "sub": "the swap happens at the network",
+          "backdrop": "Telephone exchange",
+          "say": "Here is the bit most people miss. Nobody breaks into your phone. The swap is a request made to your mobile network, asking it to move your number to a new SIM or eSIM. If the network says yes, your number now lives on the criminal's device."
+        },
+        {
+          "kind": "clip",
+          "query": "Telephone exchange",
+          "caption": "Networks control where a number lives",
+          "say": "Which? reports that most of these requests are made online, though some come by phone call or even a visit to a shop. Your network holds the keys, which is why it is the network's checks, and your own account's protections, that decide whether a swap succeeds."
+        },
+        {
+          "kind": "steps",
+          "steps": [
+            "Criminal asks network for new SIM",
+            "Network accepts weak proof of identity",
+            "Your phone suddenly loses signal",
+            "Criminal receives your calls and texts"
+          ],
+          "backdrop": "SIM card",
+          "say": "Put in order, it looks like this. A request goes in. The checks fail to stop it. Your phone drops to no service, often without any warning message. From that moment, anything sent to your number goes to someone else. An unexplained loss of signal is the first clue."
+        },
+        {
+          "kind": "photo",
+          "query": "Mobile phone",
+          "caption": "No signal can be the first warning",
+          "say": "Because networks have to cope with people who really do lose or break their phone, they must allow genuine swaps. Criminals aim to look like those genuine customers. So the defence is two-sided: networks tightening their checks, and you making your account harder to imitate."
+        }
+      ]
+    },
+    {
+      "title": "How the pressure is applied",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "They pretend to be you",
+          "sub": "with details you have shared",
+          "backdrop": "Call centre",
+          "say": "If the network is going to be fooled, the criminal needs to sound like you. They gather details such as your name, address and date of birth. This part is not clever hacking. It is collecting facts, and we leave plenty lying around."
+        },
+        {
+          "kind": "clip",
+          "query": "Call centre",
+          "caption": "Impersonating a customer to a helpdesk",
+          "say": "Where do the details come from? Old data breaches, phishing messages, and public social media posts such as birthdays and pet names. Which? advises limiting personal details you share online, because they double as the answers to security questions."
+        },
+        {
+          "kind": "steps",
+          "steps": [
+            "Phishing text asks for account log-in",
+            "Breached data supplies old details",
+            "Social posts reveal birthday and pets",
+            "Helpdesk is persuaded to act"
+          ],
+          "backdrop": "Laptop computer",
+          "say": "Another route is email. Which? describes a case where fraudsters first got into the victim's email, used that to reach the network account, and then requested the number-transfer code by email. This is why a protected email account matters so much."
+        },
+        {
+          "kind": "photo",
+          "query": "Email",
+          "caption": "Your email account can unlock the rest",
+          "say": "So the pattern is chained. A weakness in one place, like a reused password on email, becomes a way into the phone number, which becomes a way into everything else. Breaking the chain at any link helps, and that is what the final chapter is about."
+        }
+      ]
+    },
+    {
+      "title": "What they do with your number",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "The number opens doors",
+          "sub": "one reset at a time",
+          "backdrop": "Bank card",
+          "say": "Once the number is theirs, the next step is account takeover. The criminal uses password reset links and text codes to get into accounts, starting with email, then banking and anything else that trusts your phone number. Cifas notes that mobile accounts were involved in nearly half of account takeover cases it recorded."
+        },
+        {
+          "kind": "clip",
+          "query": "Bank card",
+          "caption": "Resets and codes arrive by text",
+          "say": "Each time a service says we have sent you a code, the criminal is the one who receives it. Often the victim does not know until the signal drops, or until a bank, or the network itself, sends a message about a change they did not make. That is the moment that counts."
+        },
+        {
+          "kind": "versus",
+          "left": {
+            "label": "Text message codes",
+            "items": [
+              "Tied to your phone number",
+              "Can move with a swap",
+              "Weaker if number is taken"
+            ]
+          },
+          "right": {
+            "label": "App or passkey",
+            "items": [
+              "Tied to your actual device",
+              "Does not follow your number",
+              "Stronger against a swap"
+            ]
+          },
+          "backdrop": "Padlock",
+          "say": "This is the key comparison. Which? recommends preferring passkeys or app-based codes over text messages where you can. An authenticator app or a passkey lives on your device, not on your phone number, so moving the number does not move them."
+        },
+        {
+          "kind": "photo",
+          "query": "Padlock",
+          "caption": "Move important accounts off text codes",
+          "say": "You do not need to do this everywhere today. Start with the accounts that matter most: your email, your bank and any account used to reset others. If a site only offers text codes, keep them on, because a text code is still far better than nothing."
+        }
+      ]
+    },
+    {
+      "title": "Warning signs and the first hour",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "If your phone goes silent",
+          "sub": "act in minutes, not days",
+          "backdrop": "Smartphone",
+          "say": "Now the practical part. If your phone suddenly shows no service for no reason, and you have not changed anything, treat it as possible swap, not just a bad signal. Speed matters, because every minute is time for a criminal to try your accounts."
+        },
+        {
+          "kind": "photo",
+          "query": "Smartphone",
+          "caption": "Treat silence as a signal",
+          "say": "Phones lose signal for innocent reasons, such as a dead zone or a network fault. So rule those out quickly: try another room, check a neighbour's signal, and look at your network's status page from another device."
+        },
+        {
+          "kind": "timeline",
+          "events": [
+            {
+              "year": "Sign 1",
+              "text": "Sudden loss of signal"
+            },
+            {
+              "year": "Sign 2",
+              "text": "SIM change text, not yours"
+            },
+            {
+              "year": "Sign 3",
+              "text": "Logged out of accounts"
+            },
+            {
+              "year": "Sign 4",
+              "text": "Bank alerts you did not cause"
+            }
+          ],
+          "backdrop": "Smartphone",
+          "say": "These are the signs to know. A sudden loss of signal. A message from your network about a SIM or number change you did not ask for. Being logged out of accounts. Alerts from your bank for things you did not do. One of these on its own may be innocent. Two together deserve action."
+        },
+        {
+          "kind": "clip",
+          "query": "Mobile phone",
+          "caption": "Use another device to call your network",
+          "say": "A sensible order is this. Contact your network by webchat or from another device, and tell them you did not request a swap. Contact your banks so they can freeze or protect accounts. Change your passwords, starting with email, and turn off text-message authentication where you can. Do it from a trusted device."
+        },
+        {
+          "kind": "quiz",
+          "question": "No signal and a SIM-change text. First move?",
+          "options": [
+            "Wait until morning",
+            "Call network, banks, email",
+            "Restart and ignore it"
+          ],
+          "answer": 1,
+          "backdrop": "Mobile phone",
+          "say": "Quick check. Your phone has no signal and you have a message about a SIM change you did not request. What first? Waiting or restarting wastes time. Contact your network from another device, then your banks, then secure your email. If you work through that list calmly, you have done the right things."
+        },
+        {
+          "kind": "photo",
+          "query": "Telephone",
+          "caption": "Calm and quick beats panic",
+          "say": "Do not worry if it feels stressful. Networks and banks handle this and have fraud teams for exactly this situation. Describe it plainly: my number was moved without my consent. The sooner they hear it, the more they can protect."
+        }
+      ]
+    },
+    {
+      "title": "Make yourself a hard target",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Four settings, ten minutes",
+          "sub": "before you need them",
+          "backdrop": "Padlock",
+          "say": "The good news is that most of this is preventable. These are four changes that take about ten minutes in total, and each one breaks a link in the chain we have just seen."
+        },
+        {
+          "kind": "photo",
+          "query": "Smartphone settings",
+          "caption": "Ten minutes of setup",
+          "say": "Do it with your phone in hand and your network and email apps open. Nothing here needs technical skill. It is mostly finding the security section and switching on protections that are already offered."
+        },
+        {
+          "kind": "steps",
+          "steps": [
+            "Ask your network for an extra PIN",
+            "Protect email with app-based codes",
+            "Use passkeys where offered",
+            "Share fewer personal details online"
+          ],
+          "backdrop": "Padlock",
+          "say": "Which? suggests asking your network about extra approval steps, such as an additional PIN or password for sensitive changes. Secure your email first, since resets flow through it. Choose passkeys or authenticator apps over text. And treat your date of birth and pet names as private, because they answer security questions."
+        },
+        {
+          "kind": "photo",
+          "query": "Padlock",
+          "caption": "Small changes break the chain",
+          "say": "Also be wary of unexpected calls, texts and emails, including ones that claim to be from your network about security PINs. Cifas suggests being cautious about those, and checking your mobile account for changes you did not make. If in doubt, contact your network using the number on your bill, or its official app."
+        },
+        {
+          "kind": "clip",
+          "query": "Smartphone",
+          "caption": "Check your accounts now, not later",
+          "say": "So, to recap: your number is a key, a swap moves it, text codes then follow it, and a few settings make that hard. If this helped, subscribe to Plain Text Threats, and next watch our video on the Safe Account scam, which shows how fake bank calls work, and how to stop one."
+        }
+      ]
+    }
+  ]
+}
