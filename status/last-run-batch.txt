@@ -10,6 +10,49 @@
 ::warning::[gaming] REPEAT on YouTube: https://youtube.com/shorts/2C7EUqX4XM4 'Game Awards 2026: the six Game of the Year nominees' repeats https://youtube.com/shorts/cSJMONfvrpg - delete it in YouTube Studio
 ::warning::[gaming] REPEAT on YouTube: https://youtube.com/shorts/XJisQewanhU 'How Ocarina of Time's lock-on button works' repeats https://youtube.com/shorts/TWBOnw_0P-I - delete it in YouTube Studio
 [gaming] 25 videos on the channel, titles saved to youtube_titles.txt
+/home/ubuntu/shorts-autopilot-2/.venv/lib/python3.12/site-packages/PIL/Image.py:1136: UserWarning: Palette images with Transparency expressed in bytes should be converted to RGBA images
+  warnings.warn(
+/home/ubuntu/shorts-autopilot-2/.venv/lib/python3.12/site-packages/PIL/Image.py:1136: UserWarning: Palette images with Transparency expressed in bytes should be converted to RGBA images
+  warnings.warn(
+/home/ubuntu/shorts-autopilot-2/.venv/lib/python3.12/site-packages/PIL/Image.py:1136: UserWarning: Palette images with Transparency expressed in bytes should be converted to RGBA images
+  warnings.warn(
+[media] steam: no trailer found for 'Super Mario Bros.' (0 search hits)
+[media] steam: no trailer found for 'Gradius' (0 search hits)
+[media] steam: no trailer found for 'Super Mario Bros.' (0 search hits)
+[media] steam: no trailer found for 'Super Mario Bros.' (0 search hits)
+[gaming] rendered long-form L003-how-old-games-faked-big-worlds (4.8 min)
+Uploading to channel: Boss Room Archive
+  23%
+  47%
+  71%
+  95%
+  thumbnail set
+[gaming] uploaded long-form **How old games faked big worlds: 4 tricks that hid hardware limits** -> https://youtu.be/x-anQ2dwvmc (scheduled 2026-12-05T16:07:00Z)
+[gaming] rendered g012-cyberpunk-2077-comeback (40.1s)
+Uploading to channel: Boss Room Archive
+  72%
+[gaming] uploaded **Cyberpunk 2077 history: from store ban to comeback** -> https://youtube.com/shorts/tqxRUX0Wt04 (scheduled 2026-12-05T10:07:00Z)
+[gaming] rendered g013-rdr2-arthur-hair-growth (34.0s)
+Uploading to channel: Boss Room Archive
+  56%
+[gaming] uploaded **Red Dead Redemption 2 details: Arthur's hair really grows** -> https://youtube.com/shorts/0DiOT4nbpyc (scheduled 2026-12-05T19:07:00Z)
+[gaming] rendered long-form L004-thief-stealth-light-and-sound (5.8 min)
+Uploading to channel: Boss Room Archive
+  21%
+  42%
+  63%
+  85%
+  thumbnail set
+[gaming] uploaded long-form **Thief stealth history: how light and sound became a game** -> https://youtu.be/K10ng7G2Rzc (scheduled 2026-12-06T16:07:00Z)
+[gaming] rendered g014-rayman-legends-music-levels (38.2s)
+Uploading to channel: Boss Room Archive
+  77%
+[gaming] uploaded **Rayman Legends music levels: how gameplay follows the beat** -> https://youtube.com/shorts/4-pQr-8Orus (scheduled 2026-12-06T10:07:00Z)
+[media] steam: no trailer found for 'Kirby and the World Beyond' (0 search hits)
+[gaming] rendered g015-kirby-copy-ability-history (39.7s)
+Uploading to channel: Boss Room Archive
+  95%
+[gaming] uploaded **Kirby's copy ability: the 1993 idea that defined him** -> https://youtube.com/shorts/idsl2TjitKQ (scheduled 2026-12-06T19:07:00Z)
 daily upload budget (6) used; next run carries on
-scheduled up to: {"long-cyber": "2026-12-06T15:07:00+00:00", "long-gaming": "2026-12-04T16:07:00+00:00", "short-cyber": "2026-12-06T08:07:00+00:00", "short-gaming": "2026-12-03T19:07:00+00:00"}; uploads today 6/6
-run at 2026-12-05T07:07:04Z (batch)
+scheduled up to: {"long-cyber": "2026-12-06T15:07:00+00:00", "long-gaming": "2026-12-06T16:07:00+00:00", "short-cyber": "2026-12-06T08:07:00+00:00", "short-gaming": "2026-12-06T19:07:00+00:00"}; uploads today 6/6
+run at 2026-12-05T09:04:28Z (batch)

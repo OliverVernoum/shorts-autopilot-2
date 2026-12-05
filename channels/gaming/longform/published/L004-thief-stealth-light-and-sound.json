@@ -274,5 +274,36 @@
         }
       ]
     }
-  ]
+  ],
+  "credits": [
+    "Candle: W.carter / CC BY-SA 4.0 / Wikimedia Commons",
+    "Candle: Petar Milošević / CC BY-SA 4.0 / Wikimedia Commons",
+    "Candle: Original:  AjoyDutta1997\nDerivative work:  Aristeas / CC BY-SA 4.0 / Wikimedia Commons",
+    "Thief: Metro-Goldwyn-Mayer / Public domain / Wikimedia Commons",
+    "Marble floor: Txllxt TxllxT / CC BY-SA 4.0 / Wikimedia Commons",
+    "Marble floor: P. Hughes / CC BY-SA 4.0 / Wikimedia Commons",
+    "Marble floor: Doyle of London / CC BY-SA 4.0 / Wikimedia Commons",
+    "Wooden door: Kızıl / CC BY-SA 4.0 / Wikimedia Commons",
+    "Wooden door: Basile Morin / CC BY-SA 4.0 / Wikimedia Commons",
+    "System Shock 2: Mr Ignavy / CC BY-SA 2.0 / Wikimedia Commons",
+    "Metal Gear Solid: - EMR - from Chicago, USA / CC BY 2.0 / Wikimedia Commons",
+    "Silhouette in the dark: Santhiya Kavitha / CC0 / Wikimedia Commons",
+    "Padlock: Petar Milošević / CC BY-SA 4.0 / Wikimedia Commons",
+    "Padlock: Trougnouf / CC BY 4.0 / Wikimedia Commons",
+    "Padlock: Superbass / CC BY-SA 3.0 / Wikimedia Commons"
+  ],
+  "video_id": "K10ng7G2Rzc",
+  "url": "https://youtu.be/K10ng7G2Rzc",
+  "published_at": "2026-12-05T08:56:55+00:00",
+  "privacy": "scheduled 2026-12-06T16:07:00Z",
+  "duration_s": 348.8,
+  "chapter_starts": [
+    0.0,
+    56.5,
+    120.4,
+    183.0,
+    244.6,
+    305.4
+  ],
+  "scheduled_for": "2026-12-06T16:07:00+00:00"
 }
