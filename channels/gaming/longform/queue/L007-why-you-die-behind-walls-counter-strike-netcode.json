@@ -1,0 +1,251 @@
+{
+  "id": "L007-why-you-die-behind-walls-counter-strike-netcode",
+  "title": "Why you die behind walls: how Counter-Strike netcode and tick rate really work",
+  "description": "Why do you sometimes die after you already hid behind a wall in Counter-Strike? This video explains how online shooters like Counter-Strike 2 handle lag, tick rate, lag compensation and peeker's advantage. You will learn why two players can see different moments, how the server decides who shot first, and what sub-tick updates changed, just as the PGL Major Singapore 2026 plays on.",
+  "tags": [
+    "Counter-Strike netcode",
+    "Counter-Strike 2",
+    "tick rate explained",
+    "lag compensation",
+    "peeker's advantage",
+    "sub-tick",
+    "PGL Major Singapore 2026",
+    "CS2 esports",
+    "how online games work",
+    "gaming mechanics"
+  ],
+  "thumb_text": "Dead behind the wall",
+  "thumb_highlight": "Dead",
+  "sources": [
+    "https://csstory.net/guides/cs2-sub-tick-explained-what-changed-for-peeker-s-advantage-and-what-di",
+    "https://dexerto.com/counter-strike-2/counter-strike-2-sub-tick-updates-explained-2094004",
+    "https://theloadout.com/pgl-major-singapore-2026"
+  ],
+  "chapters": [
+    {
+      "title": "You were already behind the wall",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Dead behind the wall",
+          "sub": "the netcode explained",
+          "backdrop": "Concrete wall",
+          "say": "You swing behind cover, you are safe, and then you die. Every Counter-Strike player knows the feeling. In this video you will learn exactly why it happens, who is actually telling the truth, and why even the best players in the world live with it."
+        },
+        {
+          "kind": "game",
+          "query": "Counter-Strike 2",
+          "caption": "Counter-Strike 2",
+          "say": "The answer is not that the game is broken. It is that two computers, yours and the server, are always looking at slightly different moments in time. Every online shooter has to decide whose moment counts."
+        },
+        {
+          "kind": "clip",
+          "query": "Intel Extreme Masters",
+          "caption": "A packed esports arena",
+          "say": "This matters right now, because the PGL Major Singapore 2026 is on the trending lists. At that level, one round can swing a match, and the same netcode rules apply to every player on stage."
+        },
+        {
+          "kind": "photo",
+          "query": "Computer mouse",
+          "caption": "A gaming mouse",
+          "say": "Here is the plan. We will cover the server's heartbeat, the trick that makes shots feel fair, the edge that peeking gives you, and what Valve changed in Counter-Strike 2."
+        }
+      ]
+    },
+    {
+      "title": "The server's heartbeat",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "The server's heartbeat",
+          "sub": "tick rate, simply",
+          "backdrop": "Metronome",
+          "say": "Everything starts with a rhythm. Online shooters do not update continuously. They update in small steps called ticks, and the length of those steps shapes what you see."
+        },
+        {
+          "kind": "photo",
+          "query": "Server rack",
+          "caption": "Servers in a data center",
+          "say": "In Counter-Strike, the server is the referee. Your computer sends your actions, and the server decides what really happened. Everyone else only gets the referee's version."
+        },
+        {
+          "kind": "game",
+          "query": "Counter-Strike 2",
+          "caption": "Counter-Strike gameplay",
+          "say": "At sixty-four ticks per second, the server updates roughly every fifteen and a half milliseconds. At one hundred twenty-eight, it updates about every eight. More updates means smaller gaps in where players are drawn, but also more work for the server."
+        },
+        {
+          "kind": "steps",
+          "steps": [
+            "You press fire",
+            "Your PC sends it",
+            "Server checks the world",
+            "Server tells everyone"
+          ],
+          "backdrop": "Network cable",
+          "say": "That chain takes time. Your press has to travel to the server, the server has to decide, and the answer has to travel back. Even on a fast connection, it is a tiny delay, but in a game where a shot is decided in a blink, tiny delays matter."
+        },
+        {
+          "kind": "clip",
+          "query": "Ethernet cable",
+          "caption": "An ethernet cable",
+          "say": "That delay is called latency, and you can see it as your ping. Nobody can remove it. The game can only be clever about hiding it, which is what the next trick does."
+        }
+      ]
+    },
+    {
+      "title": "Rewinding time to be fair",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Rewinding time",
+          "sub": "lag compensation",
+          "backdrop": "Clock face",
+          "say": "Here is the clever part. If the server only used the present moment, you would have to aim ahead of every moving enemy, and online play would feel awful. So the server cheats time."
+        },
+        {
+          "kind": "game",
+          "query": "Counter-Strike 2",
+          "caption": "Counter-Strike 2 firefight",
+          "say": "The idea is called lag compensation. When your shot arrives at the server, the server rewinds the world back to roughly what you were seeing when you pulled the trigger. Then it checks whether the enemy was under your crosshair at that moment."
+        },
+        {
+          "kind": "photo",
+          "query": "Hourglass",
+          "caption": "An hourglass",
+          "say": "That is why shots feel fair to the shooter. You aim at what you see, and the game judges the shot against what you saw. Without it, you would have to lead every target by your own lag."
+        },
+        {
+          "kind": "versus",
+          "left": {
+            "label": "The shooter sees",
+            "items": [
+              "Enemy under the crosshair",
+              "Pulls the trigger",
+              "Hit confirmed by rewind"
+            ]
+          },
+          "right": {
+            "label": "The victim sees",
+            "items": [
+              "Already behind the wall",
+              "Died anyway",
+              "Feels unfair"
+            ]
+          },
+          "backdrop": "Balance scales",
+          "say": "This is the price. Fairness to the shooter means the victim lives in the past. By the time the server accepts the shot, the victim's screen may already show them safe. Nobody lied. They were just looking at different moments."
+        },
+        {
+          "kind": "game",
+          "query": "Counter-Strike 2",
+          "caption": "Counter-Strike 2",
+          "say": "Valve did not invent this idea alone, since similar techniques appear across many online shooters, but Counter-Strike makes it famous because its rounds are so short and its deaths are so final."
+        }
+      ]
+    },
+    {
+      "title": "The peeker's advantage",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Peeker's advantage",
+          "sub": "who sees first",
+          "backdrop": "Doorway",
+          "say": "Now put that together with a corner, and you get one of the most debated ideas in the whole game."
+        },
+        {
+          "kind": "game",
+          "query": "Counter-Strike 2",
+          "caption": "Counter-Strike 2 peek",
+          "say": "When you step out from a corner, you see the defender right away on your own screen. The defender has to wait for the server to tell them you moved. According to guides on the topic, the attacker responds sooner, and the defender is hit first once the attacker acts."
+        },
+        {
+          "kind": "photo",
+          "query": "Corner of a building",
+          "caption": "A building corner",
+          "say": "That edge is called peeker's advantage. It comes from a mix of latency, the tick rate and how the game predicts movement. It is real, but it is small, and it does not guarantee a win."
+        },
+        {
+          "kind": "big",
+          "big": "Small edge",
+          "sub": "one round decides a map",
+          "backdrop": "Stopwatch",
+          "say": "In a pro match, a few milliseconds can decide a duel. That is why professional events run on fast connections and why players talk about angles, timing and shoulder peeks. They are playing the netcode as much as the map."
+        },
+        {
+          "kind": "clip",
+          "query": "Intel Extreme Masters",
+          "caption": "Esports crowd",
+          "say": "Even so, a good defender can fight back. Holding an angle early, using utility to blind, or peeking first instead of waiting turns the same rule in their favor."
+        }
+      ]
+    },
+    {
+      "title": "What sub-tick changed",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "What sub-tick changed",
+          "sub": "Counter-Strike 2",
+          "backdrop": "Stopwatch",
+          "say": "Counter-Strike 2 launched with a new idea, and it has been argued about ever since. It is called sub-tick."
+        },
+        {
+          "kind": "game",
+          "query": "Counter-Strike 2",
+          "caption": "Counter-Strike 2",
+          "say": "Instead of snapping your shot to the nearest server update, the game timestamps your inputs, such as moving, shooting and throwing grenades, down to a fine slice of a millisecond. That reduces the timing randomness between ticks."
+        },
+        {
+          "kind": "photo",
+          "query": "Stopwatch",
+          "caption": "A stopwatch",
+          "say": "But there is a catch. According to guides, sub-tick does not fix network delay or packet loss, and it does not erase peeker's advantage. It just makes the timing of your own actions more precise."
+        },
+        {
+          "kind": "game",
+          "query": "Counter-Strike 2",
+          "caption": "Counter-Strike 2 match",
+          "say": "So the lesson for players is to treat the netcode as part of the map. Know that cover can lie by a split second, and play your angles with that in mind."
+        },
+        {
+          "kind": "quiz",
+          "question": "What does lag compensation do?",
+          "options": [
+            "Speeds up your PC",
+            "Rewinds the server's view",
+            "Removes all ping"
+          ],
+          "answer": 1,
+          "backdrop": "Clock",
+          "say": "Quick check. Lag compensation rewinds the server's view to what the shooter saw. It does not speed up your computer, and it cannot remove ping."
+        }
+      ]
+    },
+    {
+      "title": "What to watch next",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Watch for it live",
+          "sub": "netcode at the Major",
+          "backdrop": "Stadium",
+          "say": "Now you can spot netcode in action, even in the biggest tournaments in Counter-Strike."
+        },
+        {
+          "kind": "clip",
+          "query": "Intel Extreme Masters",
+          "caption": "Tournament stage",
+          "say": "When a pro dies right after tucking behind cover, they have not been cheated. They have met the rewind. The best teams know which moments the netcode helps and which it hurts, and plan around it."
+        },
+        {
+          "kind": "game",
+          "query": "Counter-Strike 2",
+          "caption": "Counter-Strike 2",
+          "say": "So the next time you die behind a wall, remember: both screens were true, just at different moments. If you enjoyed this, subscribe to Boss Room Archive. Next up, we look at the hidden forgiving tricks that make platformer controls feel perfect. See you there."
+        }
+      ]
+    }
+  ]
+}

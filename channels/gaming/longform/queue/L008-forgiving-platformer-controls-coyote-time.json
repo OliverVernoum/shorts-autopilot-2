@@ -1,0 +1,263 @@
+{
+  "id": "L008-forgiving-platformer-controls-coyote-time",
+  "title": "Coyote time and jump buffering: the forgiving controls hidden in platformers",
+  "description": "Why do platformer jumps feel so good even when you press the button a little late? This video explains coyote time, jump buffering, corner correction and variable jump height, the invisible forgiveness built into games like Celeste and Super Mario Bros. You will learn how each trick works, why designers rarely mention them, and how to spot them yourself.",
+  "tags": [
+    "coyote time",
+    "jump buffering",
+    "platformer controls",
+    "game feel",
+    "Celeste",
+    "Super Mario Bros.",
+    "corner correction",
+    "game design tricks",
+    "hidden mechanics",
+    "game development"
+  ],
+  "thumb_text": "Your jumps are rigged",
+  "thumb_highlight": "rigged",
+  "sources": [
+    "https://threadreaderapp.com/thread/1238338574220546049.html",
+    "https://gigazine.net/gsc_news/en/20200317-celeste-action-feel-things/"
+  ],
+  "chapters": [
+    {
+      "title": "Your jumps are rigged",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Your jumps are rigged",
+          "sub": "in your favor",
+          "backdrop": "Cliff edge",
+          "say": "You walk off a ledge, press jump a split second late, and the character jumps anyway. That is not luck. In this video you will learn four hidden tricks that make platformers feel fair, and how to spot them in your favorite games."
+        },
+        {
+          "kind": "game",
+          "query": "Celeste",
+          "caption": "Celeste, 2018",
+          "say": "Celeste is a perfect example. It is a hard game, but it feels fair, and one reason is that its developer, Maddy Thorson, once listed a set of small control tricks in a short public thread, and said they did not think they had invented any of them."
+        },
+        {
+          "kind": "photo",
+          "query": "Cliff",
+          "caption": "A cliff edge",
+          "say": "The idea is simple. Humans are not machines. Our fingers are slightly late or slightly early, and a game that demands perfect timing feels cruel. So designers quietly bend the rules to match what the player meant to do."
+        },
+        {
+          "kind": "game",
+          "query": "Super Mario Bros.",
+          "caption": "Super Mario Bros.",
+          "say": "These tricks are invisible by design. If they work, nobody notices. If they are missing, the game just feels off. Let's meet them one by one."
+        }
+      ]
+    },
+    {
+      "title": "Coyote time",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Coyote time",
+          "sub": "the ledge grace period",
+          "backdrop": "Desert canyon",
+          "say": "The first trick is named after a cartoon, and it solves a very common frustration."
+        },
+        {
+          "kind": "photo",
+          "query": "Coyote",
+          "caption": "A coyote",
+          "say": "The name comes from the classic cartoon gag where a coyote runs off a cliff and does not fall until he looks down. In games, coyote time is a short window after you leave a ledge where you can still jump."
+        },
+        {
+          "kind": "game",
+          "query": "Celeste",
+          "caption": "Celeste",
+          "say": "Celeste uses it, and Thorson described it in that thread as a short time you can still jump after leaving a ledge. The exact length is not given in that thread, but it is short, and you feel it without seeing it."
+        },
+        {
+          "kind": "steps",
+          "steps": [
+            "You run off a ledge",
+            "Game starts a tiny timer",
+            "You press jump late",
+            "The jump still works"
+          ],
+          "backdrop": "Cliff edge",
+          "say": "Here is how it plays out. The game keeps pretending you are standing for a few extra moments. Because you pressed jump on what felt like the edge, the game agrees with what you felt, not with what the physics said."
+        },
+        {
+          "kind": "clip",
+          "query": "Canyon",
+          "caption": "A canyon edge",
+          "say": "Without it, you would blame yourself for every missed ledge. With it, you blame the game when you fail, and that is rare, because the game tried to help."
+        }
+      ]
+    },
+    {
+      "title": "Jump buffering",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Jump buffering",
+          "sub": "the early press",
+          "backdrop": "Doorbell",
+          "say": "The second trick is the mirror image of coyote time. It forgives you for pressing too early."
+        },
+        {
+          "kind": "game",
+          "query": "Celeste",
+          "caption": "Celeste jumping",
+          "say": "Thorson's thread describes jump buffering like this: if you press and hold jump a short time before landing, you jump on the exact frame that you land. The game remembers your input and uses it the moment it can."
+        },
+        {
+          "kind": "photo",
+          "query": "Doorbell",
+          "caption": "A doorbell",
+          "say": "Think of it as the game keeping a note. You rang the bell a moment before the door opened, and the game still answers. Fighting games and many action games use similar input memory, so combos feel smooth."
+        },
+        {
+          "kind": "versus",
+          "left": {
+            "label": "Without buffering",
+            "items": [
+              "Early press is lost",
+              "Feels unresponsive",
+              "You blame the controller"
+            ]
+          },
+          "right": {
+            "label": "With buffering",
+            "items": [
+              "Early press is saved",
+              "Jump fires on landing",
+              "You feel in control"
+            ]
+          },
+          "backdrop": "Balance scales",
+          "say": "The difference is huge in a fast game. In a room full of hazards, a single missed press can cost a life. Buffering turns many near misses into clean landings, and you never see the rule that saved you."
+        },
+        {
+          "kind": "game",
+          "query": "Super Mario Bros.",
+          "caption": "Super Mario Bros. gameplay",
+          "say": "Note that these are small fixes, easy to miss. They help most when the game is fast and the player is under pressure, which is exactly when frustration builds up."
+        }
+      ]
+    },
+    {
+      "title": "Corner correction",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Corner correction",
+          "sub": "nudged past the edge",
+          "backdrop": "Brick corner",
+          "say": "The third trick moves your character for you. Done well, you never feel the push."
+        },
+        {
+          "kind": "game",
+          "query": "Celeste",
+          "caption": "Celeste corner",
+          "say": "Thorson also lists jump corner correction. If you bonk your head on a corner, the game nudges you sideways around it. A related dash version pops you up onto a ledge if you clip its corner while dashing sideways."
+        },
+        {
+          "kind": "photo",
+          "query": "Brick wall",
+          "caption": "A brick wall corner",
+          "say": "The player pressed the right button at nearly the right place. The game decides that a few pixels of error should not decide the outcome. Thorson mentions even tiny distances for wall jumps, such as being able to wall jump from two pixels away."
+        },
+        {
+          "kind": "big",
+          "big": "A few pixels",
+          "sub": "the whole difference",
+          "backdrop": "Ruler",
+          "say": "Think about that scale. A pixel is tiny, but in a precise platformer it is the gap between a clean climb and a restart. The game spends a few pixels of mercy to buy many minutes of enjoyment."
+        },
+        {
+          "kind": "clip",
+          "query": "Brick wall",
+          "caption": "A brick wall",
+          "say": "These helpers are why Celeste can ask for precision and still feel fair. The challenge is real, but the game keeps rounding in the player's favor."
+        }
+      ]
+    },
+    {
+      "title": "Variable jump height",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Variable jump height",
+          "sub": "the long press",
+          "backdrop": "Springboard",
+          "say": "The last trick is one of the oldest, and it is about how long you hold the button."
+        },
+        {
+          "kind": "game",
+          "query": "Super Mario Bros.",
+          "caption": "Super Mario Bros., 1985",
+          "say": "In Super Mario Bros., holding the jump button longer makes Mario jump higher, and a quick tap makes a short hop. That gives you control over the arc after you leave the ground, not just before."
+        },
+        {
+          "kind": "photo",
+          "query": "Springboard",
+          "caption": "A springboard",
+          "say": "Thorson's thread adds a refinement: holding jump halves gravity near the top of the jump, giving you more time to adjust your landing. Same idea, a smoother feel."
+        },
+        {
+          "kind": "game",
+          "query": "Celeste",
+          "caption": "Celeste",
+          "say": "Notice what all four tricks share. They make the character do what the player intended, not just what the player pressed. That small gap between intent and input is where good controls live."
+        },
+        {
+          "kind": "quiz",
+          "question": "What does coyote time allow?",
+          "options": [
+            "Jump after leaving a ledge",
+            "Pressing jump early",
+            "Flying forever"
+          ],
+          "answer": 0,
+          "backdrop": "Cliff",
+          "say": "Quick check. Coyote time lets you jump shortly after leaving a ledge. Pressing early is jump buffering, and nobody gets to fly forever."
+        }
+      ]
+    },
+    {
+      "title": "How to spot them",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "How to spot them",
+          "sub": "and what to watch next",
+          "backdrop": "Magnifying glass",
+          "say": "Now you can test these tricks yourself in any platformer you play."
+        },
+        {
+          "kind": "timeline",
+          "events": [
+            {
+              "year": "1985",
+              "text": "Variable jump height"
+            },
+            {
+              "year": "2018",
+              "text": "Celeste"
+            },
+            {
+              "year": "2020",
+              "text": "Developer thread"
+            }
+          ],
+          "backdrop": "Calendar",
+          "say": "Variable jump height is old, and Super Mario Bros. is a famous example. Celeste launched in 2018, and its developer explained a handful of these ideas publicly in a thread in 2020. The tricks are older than any single game."
+        },
+        {
+          "kind": "game",
+          "query": "Celeste",
+          "caption": "Celeste",
+          "say": "Remember, none of this is cheating in a bad way. It is design that respects human reaction time, and it is part of why great platformers feel so fair, so fast, and so replayable. To test coyote time, run off a ledge and press jump a hair late. To test buffering, press jump slightly before landing. If you still jump, the game is on your side. If you enjoyed this, subscribe to Boss Room Archive, and next up, see how hidden difficulty systems quietly adapt to you."
+        }
+      ]
+    }
+  ]
+}

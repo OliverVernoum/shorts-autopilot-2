@@ -1,0 +1,315 @@
+{
+  "id": "L009-uk-ransomware-payment-ban-explained",
+  "title": "UK Ransomware Payment Ban Explained: What It Means for You",
+  "description": "The UK ransomware payment ban is the government's plan to stop hospitals, councils, schools and critical infrastructure paying criminal gangs. This video explains what was announced, what it changes, what it does not, and the simple home and work habits that protect you from ransomware, using the GOV.UK announcement and press reporting.",
+  "tags": [
+    "UK ransomware payment ban",
+    "ransomware explained",
+    "ransomware ban public sector",
+    "National Cyber Action Plan",
+    "what is ransomware",
+    "how to protect from ransomware",
+    "ransomware backups",
+    "3-2-1 backup rule",
+    "ransomware reporting UK",
+    "cyber security for beginners"
+  ],
+  "thumb_text": "Ransomware ban: what changes",
+  "thumb_highlight": "ban",
+  "sources": [
+    "https://www.gov.uk/government/news/government-to-make-uk-hardest-place-in-the-world-to-conduct-ransomware-cyber-attacks-by-introducing-first-of-its-kind-ban",
+    "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/"
+  ],
+  "chapters": [
+    {
+      "title": "What the UK announced",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Ransomware payments banned",
+          "sub": "what it means for you",
+          "backdrop": "Houses of Parliament Westminster",
+          "say": "The UK government has announced a plan to ban hospitals, councils and schools from paying ransomware gangs. In this video you will learn what is changing, what is not, and the simple habits that protect you at home and at work, whatever the law says."
+        },
+        {
+          "kind": "photo",
+          "query": "Palace of Westminster",
+          "caption": "Announced on 3 December",
+          "say": "The announcement came from the Government on the third of December. Ministers say the aim is to remove the profit from attacks, so criminals stop targeting services people rely on. Details are due in a National Cyber Action Plan, and the measures are to be taken forward in legislation."
+        },
+        {
+          "kind": "big",
+          "big": "About £15bn a year",
+          "sub": "estimated cost of cyber attacks to UK organisations",
+          "backdrop": "Pound sterling banknotes",
+          "say": "The Government's own figure is that cyber attacks cost UK organisations almost fifteen billion pounds a year. It also says a record forty three per cent of UK companies were affected in twenty twenty five. That is the backdrop for this plan."
+        },
+        {
+          "kind": "clip",
+          "query": "Hospital",
+          "caption": "Hospitals, councils and schools covered",
+          "say": "Under the plan, hospitals, councils and schools would be barred from paying ransom demands. Providers of critical national infrastructure, from power stations to transport hubs, would face an outright ban. Note the word would: this is an announced plan, not yet a finished law."
+        }
+      ]
+    },
+    {
+      "title": "Why ban the payment?",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Cut off the money",
+          "sub": "the idea behind the ban",
+          "backdrop": "Money cash stack",
+          "say": "Here is the reasoning. Ransomware is a business, and the ban targets its income. If the most likely victims cannot pay, the Government argues, those targets become less attractive. Let us look at how that logic is meant to work."
+        },
+        {
+          "kind": "photo",
+          "query": "British Library",
+          "caption": "Named by Government as past victims",
+          "say": "The announcement names the British Library and Royal Mail as ransomware victims. These are public services, which is why they sit at the centre of the plan. When a service people depend on is frozen, the pressure to pay quickly becomes enormous."
+        },
+        {
+          "kind": "steps",
+          "steps": [
+            "A gang locks a public service",
+            "The service faces huge pressure to pay",
+            "Payment funds the next attack",
+            "A ban removes the reward"
+          ],
+          "backdrop": "Padlock chain",
+          "say": "This is the cycle the ban aims to break. A gang locks systems, the pressure to pay is intense, and every payment funds the next attack. If the payment is off the table, the reasoning goes, the attack stops being worth the effort."
+        },
+        {
+          "kind": "clip",
+          "query": "Royal Mail van",
+          "caption": "Real services, real disruption",
+          "say": "Reported impact is not just data. Ransomware can stop letters moving, appointments happening and records opening. That human cost is why ministers describe it as a direct threat to national security, in the words of the Security Minister."
+        },
+        {
+          "kind": "versus",
+          "left": {
+            "label": "Banned from paying",
+            "items": [
+              "Hospitals",
+              "Councils and schools",
+              "Critical infrastructure"
+            ]
+          },
+          "right": {
+            "label": "Must report attacks",
+            "items": [
+              "Medium businesses",
+              "Large businesses",
+              "Smaller firms: voluntary"
+            ]
+          },
+          "backdrop": "Two columns table",
+          "say": "The plan has two parts. Public bodies and critical infrastructure would be banned from paying. Medium and large businesses would have to report attacks, while smaller firms are encouraged to report. Reporting helps police see the full picture of who is being hit."
+        },
+        {
+          "kind": "clip",
+          "query": "Hospital corridor",
+          "caption": "Frozen services affect people",
+          "say": "Behind every frozen system is a person waiting for an appointment, a letter or a service. That is the human reason the ban is aimed at public bodies first."
+        }
+      ]
+    },
+    {
+      "title": "What the ban does not change",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "It will not stop attacks",
+          "sub": "and it is not for individuals",
+          "backdrop": "Computer security warning screen",
+          "say": "Before you relax, a reality check. A ban on paying does not stop ransomware existing, and it is aimed at organisations, not at you. Gangs may simply look elsewhere, so the basics still matter. Here is what that means."
+        },
+        {
+          "kind": "clip",
+          "query": "Office building",
+          "caption": "Smaller firms still exposed",
+          "say": "Many private businesses are not covered by the payment ban, and criminals can still target them. Press reporting of the plan stresses reporting duties for medium and large companies. A small shop or family firm still has to protect itself."
+        },
+        {
+          "kind": "big",
+          "big": "43% affected",
+          "sub": "UK companies in 2025, per Government",
+          "backdrop": "Office desks computers",
+          "say": "Remember that forty three per cent figure. Attacks are common, and ransomware is only one type among many. Most start with something ordinary: a phishing email, a stolen password, or software that was never updated."
+        },
+        {
+          "kind": "photo",
+          "query": "Laptop computer",
+          "caption": "Your own devices still matter",
+          "say": "So even with a ban, you could face this on a personal laptop. The ban does not cover family computers or home photos. If your files get locked, the only real rescue is a copy the criminals cannot reach."
+        }
+      ]
+    },
+    {
+      "title": "How ransomware reaches you",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "It starts small",
+          "sub": "an email, a login, an old flaw",
+          "backdrop": "Email inbox screen",
+          "say": "Ransomware sounds dramatic, but it usually begins with something small. Knowing the common routes in is the cheapest protection you have. This chapter walks through the typical path, from first click to ransom note."
+        },
+        {
+          "kind": "photo",
+          "query": "Email",
+          "caption": "Phishing is a common first step",
+          "say": "A common route is a phishing email with a fake invoice or delivery notice. One click on a link or attachment, or one typed password, can give a criminal their first foothold. Slow down on anything urgent."
+        },
+        {
+          "kind": "timeline",
+          "events": [
+            {
+              "year": "Step 1",
+              "text": "Phishing email or stolen login"
+            },
+            {
+              "year": "Step 2",
+              "text": "Attacker explores the network"
+            },
+            {
+              "year": "Step 3",
+              "text": "Data copied and backups sought"
+            },
+            {
+              "year": "Step 4",
+              "text": "Files are locked"
+            },
+            {
+              "year": "Step 5",
+              "text": "Ransom note appears"
+            }
+          ],
+          "backdrop": "Server room racks",
+          "say": "Reported attacks often follow a pattern. Entry, then quiet exploring, then copying data, then locking files, then the demand. The gap between steps one and four can be days, which is why fast reporting and good logins give defenders a chance."
+        },
+        {
+          "kind": "clip",
+          "query": "Data center",
+          "caption": "Locking files is the last step",
+          "say": "By the time you see a ransom note, the criminals have usually been inside for a while. Some gangs also steal data first, so they can threaten to publish it. That is why prevention and backups matter together."
+        },
+        {
+          "kind": "quiz",
+          "question": "A ransom note appears at work. First?",
+          "options": [
+            "Pay to be safe",
+            "Disconnect it, tell IT",
+            "Ignore it and carry on"
+          ],
+          "answer": 1,
+          "backdrop": "Question mark sign",
+          "say": "A ransom note appears on your work laptop. Do not pay, and do not carry on. Disconnect from the network, if you can, and tell your IT team straight away. Fast reporting limits the spread and keeps evidence for investigators."
+        },
+        {
+          "kind": "clip",
+          "query": "Server room",
+          "caption": "Prepare before it happens",
+          "say": "The lesson is preparation. Report quickly, keep backups, and know who to call before you ever need to. Panic is what criminals count on."
+        }
+      ]
+    },
+    {
+      "title": "Your defence at home",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Backups beat ransoms",
+          "sub": "a copy they cannot reach",
+          "backdrop": "External hard drive",
+          "say": "If you remember one thing, make it this. A good backup turns a ransom demand into an inconvenience. Here is a simple setup anyone can follow, and the habits that stop most attacks reaching you in the first place."
+        },
+        {
+          "kind": "photo",
+          "query": "External hard drive",
+          "caption": "Offline copies cannot be locked",
+          "say": "Keep one copy of important files on a drive you unplug afterwards. Ransomware can only lock what it can reach. A second copy in a separate cloud service, with its own strong login, gives you another way back."
+        },
+        {
+          "kind": "steps",
+          "steps": [
+            "Three copies of what matters",
+            "On two kinds of storage",
+            "One copy kept offline",
+            "Test a restore once a year"
+          ],
+          "backdrop": "Checklist clipboard",
+          "say": "This is the well known three, two, one rule. Three copies, on two kinds of storage, with one kept away from your computer. And actually test getting a file back, because a backup you have never restored is only a hope."
+        },
+        {
+          "kind": "clip",
+          "query": "Padlock",
+          "caption": "Updates and strong logins close doors",
+          "say": "Then close the doors. Install updates, use a unique password for every account, and switch on two step verification for email first. These habits do not make headlines, but they block the routes most attacks use."
+        },
+        {
+          "kind": "versus",
+          "left": {
+            "label": "If files are locked",
+            "items": [
+              "Disconnect from Wi-Fi",
+              "Do not pay or reply",
+              "Report it, restore from backup"
+            ]
+          },
+          "right": {
+            "label": "Never do this",
+            "items": [
+              "Pay in a panic",
+              "Click the note's links",
+              "Wipe everything unthinking"
+            ]
+          },
+          "backdrop": "Warning sign triangle",
+          "say": "If it happens to you, disconnect first, then report it and restore from a clean backup. Avoid panic payments and note links. Paying never guarantees your files return, and it marks you as someone who pays."
+        },
+        {
+          "kind": "clip",
+          "query": "Computer keyboard",
+          "caption": "Calm beats panic",
+          "say": "Stay calm, work through the list, and ask for help. Ransomware is stressful, but a clear head and a good backup put you back in control."
+        }
+      ]
+    },
+    {
+      "title": "What to watch next",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "The ban is a start",
+          "sub": "your habits are the defence",
+          "backdrop": "Smartphone",
+          "say": "Policy can raise the cost for criminals, but it cannot sit on your laptop. Let us recap what you can do today, then where to go next on this channel."
+        },
+        {
+          "kind": "photo",
+          "query": "Hard disk drive",
+          "caption": "Do this weekend",
+          "say": "This weekend, make a backup, keep one copy offline, and turn on two step verification for your email. Thirty minutes of effort now can save weeks of grief later, whatever happens in Parliament."
+        },
+        {
+          "kind": "steps",
+          "steps": [
+            "Back up and keep one copy offline",
+            "Update devices and apps",
+            "Unique passwords, 2SV on email",
+            "Report attacks, never pay in panic"
+          ],
+          "backdrop": "Notebook pen",
+          "say": "Four habits to take away. Back up with one offline copy. Keep devices updated. Use unique passwords with two step verification on email. And if you are hit, report it and avoid paying in panic."
+        },
+        {
+          "kind": "photo",
+          "query": "Smartphone",
+          "caption": "Subscribe, then watch the setup video",
+          "say": "If this helped, subscribe for more plain English security. Next, watch Before You Get Hacked, five things to set up now, which covers the logins and updates that stop most attacks. See you there."
+        }
+      ]
+    }
+  ]
+}

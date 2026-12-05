@@ -1,0 +1,290 @@
+{
+  "id": "L006-superhero-games-history-iron-man",
+  "title": "Superhero game history: why they were bad, then great, and what Iron Man needs",
+  "description": "Why were superhero games so bad for so long, and what changed? This video traces superhero game history from rushed movie tie-ins like Superman 64 to Batman: Arkham Asylum and Marvel's Spider-Man, then looks at what the new Marvel's Iron Man reveal trailer suggests about flight, combat and suit upgrades. You will learn why deadlines ruined licensed games and what the best ones did instead.",
+  "tags": [
+    "superhero game history",
+    "Marvel's Iron Man game",
+    "Iron Man reveal trailer",
+    "Batman Arkham Asylum",
+    "Marvel's Spider-Man",
+    "Superman 64",
+    "licensed games",
+    "movie tie-in games",
+    "game design",
+    "gaming history"
+  ],
+  "thumb_text": "Why hero games flopped",
+  "thumb_highlight": "flopped",
+  "sources": [
+    "https://www.cbr.com/marvel-iron-man-gameplay-trailer-reveal/",
+    "https://www.shacknews.com/article/151538/marvels-iron-man-reveal-trailer-shows-off-high-flying-gameplay-aerial-combat",
+    "https://videogameschronicle.com/news/ea-officially-reveals-marvels-iron-man-and-promises-the-game-fans-have-always-dreamed-of",
+    "https://www.gog.com/blog/batman-arkham-and-rocksteady-studio/",
+    "https://www.slashfilm.com/1857506/superman-64-worst-video-game"
+  ],
+  "chapters": [
+    {
+      "title": "The power fantasy problem",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Why hero games flopped",
+          "sub": "and how they got fixed",
+          "backdrop": "Comic book store",
+          "say": "Marvel's Iron Man just got its first official reveal trailer, and it is trending. But superhero games have a messy past. In this video you will learn why so many were bad, what finally fixed them, and what Iron Man has to get right."
+        },
+        {
+          "kind": "game",
+          "query": "Marvel's Iron Man",
+          "caption": "Marvel's Iron Man reveal trailer",
+          "say": "The new Iron Man game is being made by EA Motive, and the trailer lists a 2027 release on PlayStation 5, Xbox Series X and S, and PC. Most of the trailer is cinematic, so treat any gameplay you see as a hint, not a promise."
+        },
+        {
+          "kind": "photo",
+          "query": "Comic book",
+          "caption": "A stack of comic books",
+          "say": "Here is the core problem. A superhero is a power fantasy, and a game has to turn that fantasy into controls. Flying, swinging and punching have to feel like the hero. The words and the logo are easy. The feeling is the hard part."
+        },
+        {
+          "kind": "game",
+          "query": "Marvel's Iron Man",
+          "caption": "Iron Man in flight",
+          "say": "Keep that in mind, because the whole history of superhero games is a story of studios learning that the feeling is the product. Let's start with the years when nobody was trying to build it."
+        }
+      ]
+    },
+    {
+      "title": "The tie-in trap",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "The tie-in trap",
+          "sub": "deadlines beat design",
+          "backdrop": "Movie theater",
+          "say": "Why were so many licensed games bad? The reason was often a calendar, not a lack of talent. Here is how the movie tie-in trap worked."
+        },
+        {
+          "kind": "game",
+          "query": "Superman 64",
+          "caption": "Superman 64, 1999",
+          "say": "Superman 64 for the Nintendo 64 is the famous cautionary tale. Players and critics widely mocked its flying rings and its unresponsive controls. A hero who can fly anywhere ended up trapped in a tunnel of obstacles."
+        },
+        {
+          "kind": "photo",
+          "query": "Cinema marquee",
+          "caption": "A cinema marquee",
+          "say": "The pattern behind many tie-ins was simple. A film had a fixed release date, and the game had to land beside it to sell. Marketing wanted the game on shelves in time. Design often got whatever months were left."
+        },
+        {
+          "kind": "steps",
+          "steps": [
+            "Studio sets a movie date",
+            "Game deal arrives late",
+            "Short development window",
+            "Rushed game ships with the film"
+          ],
+          "backdrop": "Calendar on wall",
+          "say": "That chain explains a lot. A short schedule means little time to tune controls, test camera angles or find the fun. Many publishers also saw the logo as the selling point, so the game itself felt secondary."
+        },
+        {
+          "kind": "clip",
+          "query": "Nintendo 64",
+          "caption": "A Nintendo 64 console",
+          "say": "The Nintendo 64 era shows the bind. New 3D hardware promised freedom, but nobody had solved flying and camera control yet. A rush job on a new problem is a recipe for the games people still joke about."
+        }
+      ]
+    },
+    {
+      "title": "Arkham Asylum changes the rules",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Arkham Asylum changes the rules",
+          "sub": "2009 turning point",
+          "backdrop": "Bat cave",
+          "say": "Then something changed. In 2009 a studio decided to build a superhero game around the hero's actual skills, and critics noticed straight away."
+        },
+        {
+          "kind": "game",
+          "query": "Batman: Arkham Asylum",
+          "caption": "Batman: Arkham Asylum, 2009",
+          "say": "Rocksteady's Batman: Arkham Asylum arrived in 2009 and was widely praised. It did not try to let you do everything Batman can do. It focused on three things: fighting a crowd, hiding in the shadows, and detective work."
+        },
+        {
+          "kind": "photo",
+          "query": "Boxing ring",
+          "caption": "A boxing ring",
+          "say": "The fighting system became the template. You press attack in the direction of an enemy, the hero flows from target to target, and a counter prompt rewards timing. The result is simple to start and a pleasure to master, and it makes you feel like you are dancing through a brawl."
+        },
+        {
+          "kind": "versus",
+          "left": {
+            "label": "Old tie-in recipe",
+            "items": [
+              "Copy the movie plot",
+              "Everything the hero can do",
+              "Rushed to a release date"
+            ]
+          },
+          "right": {
+            "label": "Arkham recipe",
+            "items": [
+              "Original story",
+              "Two or three skills done well",
+              "Built around feel"
+            ]
+          },
+          "backdrop": "Balance scales",
+          "say": "That is the real lesson. The best superhero games stopped listing powers and started choosing the few that could be made to feel great. A narrow design, polished well, beat a wide one done badly."
+        },
+        {
+          "kind": "game",
+          "query": "Batman: Arkham Asylum",
+          "caption": "Arkham Asylum combat",
+          "say": "Many later action games borrowed that fluid, rhythm-based fighting, and Arkham's own sequels expanded the formula in other directions. The takeaway for designers was clear: timing and flow can carry a fantasy."
+        }
+      ]
+    },
+    {
+      "title": "Swinging into the open world",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Swinging into the open world",
+          "sub": "Spider-Man's lesson",
+          "backdrop": "City skyline",
+          "say": "Combat was one half of the puzzle. Movement was the other, and the next big success showed how much movement alone can carry a hero."
+        },
+        {
+          "kind": "game",
+          "query": "Marvel's Spider-Man",
+          "caption": "Marvel's Spider-Man, 2018",
+          "say": "Insomniac's Marvel's Spider-Man launched on PlayStation 4 in 2018. Its biggest hook was web-swinging through a detailed Manhattan. Traveling between missions was not a chore. For many players it was the best part of the game."
+        },
+        {
+          "kind": "photo",
+          "query": "Manhattan skyline",
+          "caption": "Manhattan skyline",
+          "say": "The trick is that swinging has weight and rhythm. You launch, build speed, and release at the right moment, so a trip across town can feel like a small performance. When movement feels good by itself, a city becomes a playground instead of a map."
+        },
+        {
+          "kind": "game",
+          "query": "Marvel's Spider-Man",
+          "caption": "Spider-Man swinging",
+          "say": "Notice the same rule as Arkham. The designers picked the core skill of the hero and tuned it until it was a joy to repeat. The story and fights sit on top of that foundation."
+        },
+        {
+          "kind": "quiz",
+          "question": "What did Arkham Asylum focus on?",
+          "options": [
+            "Every Batman power",
+            "A few skills done well",
+            "Racing and driving"
+          ],
+          "answer": 1,
+          "backdrop": "Dark alley",
+          "say": "Quick check. What was Arkham Asylum's winning approach? It focused on a few skills, fighting, stealth and detective work, and made each one feel great. It did not try to include every power or tack on driving."
+        }
+      ]
+    },
+    {
+      "title": "What Iron Man has to nail",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "What Iron Man has to nail",
+          "sub": "flight is the whole game",
+          "backdrop": "Skyscraper",
+          "say": "Now back to the trailer that is trending. Iron Man brings a design problem that Batman and Spider-Man never faced, because his signature move is flying."
+        },
+        {
+          "kind": "game",
+          "query": "Marvel's Iron Man",
+          "caption": "Iron Man reveal trailer",
+          "say": "According to coverage of the trailer, Tony drifts and adjusts momentum in flight rather than moving in straight lines. That detail matters. Momentum gives weight, and weight is what makes flight feel like a suit instead of a camera drone."
+        },
+        {
+          "kind": "photo",
+          "query": "Chicago River",
+          "caption": "The Chicago River",
+          "say": "Reports on the trailer say the game is set in Chicago, with Iron Man flying over the river. A real city gives the player landmarks to fly through and past, which helps sell speed and scale."
+        },
+        {
+          "kind": "game",
+          "query": "Marvel's Iron Man",
+          "caption": "Iron Man suit upgrades",
+          "say": "The trailer also reportedly shows a lab where Tony rebuilds the suit, with limited installation space for parts and weapons. If that holds up, it is a classic choice: more power in one area means less in another, which makes upgrades a decision, not a checklist."
+        },
+        {
+          "kind": "versus",
+          "left": {
+            "label": "Risks",
+            "items": [
+              "Flight feels floaty",
+              "Combat shows off less",
+              "Cinematic trailer misleads"
+            ]
+          },
+          "right": {
+            "label": "Opportunities",
+            "items": [
+              "Momentum gives weight",
+              "Suit tradeoffs add depth",
+              "Open skies for speed"
+            ]
+          },
+          "backdrop": "Balance scales",
+          "say": "So there are two possible outcomes. If the flight feels weighty and the upgrades force real choices, Iron Man could follow the Arkham and Spider-Man lesson. If not, it risks being a pretty trailer. A fuller look has been announced for January 20."
+        }
+      ]
+    },
+    {
+      "title": "The lesson and what is next",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "The lesson",
+          "sub": "feel first, logo second",
+          "backdrop": "Movie film reel",
+          "say": "So what does the history teach us? Here is the simple version, and a way to judge any superhero game before you buy it."
+        },
+        {
+          "kind": "timeline",
+          "events": [
+            {
+              "year": "1999",
+              "text": "Superman 64"
+            },
+            {
+              "year": "2009",
+              "text": "Arkham Asylum"
+            },
+            {
+              "year": "2018",
+              "text": "Marvel's Spider-Man"
+            },
+            {
+              "year": "2027",
+              "text": "Iron Man, reported"
+            }
+          ],
+          "backdrop": "Calendar",
+          "say": "Look at the timeline. A rushed hero in 1999, a focused hero in 2009, a hero whose movement was the point in 2018, and now a new test in 2027. Each step made the hero's signature skill the center of the design."
+        },
+        {
+          "kind": "game",
+          "query": "Batman: Arkham Asylum",
+          "caption": "Batman: Arkham Asylum",
+          "say": "When you see the next reveal, ask three questions. What is the one skill this hero does best? Does it have weight and rhythm? And does the game let you master it, instead of just watching it?"
+        },
+        {
+          "kind": "photo",
+          "query": "Film reel",
+          "caption": "A film reel",
+          "say": "If this video helped, subscribe to Boss Room Archive. Next up, we look at how hidden netcode decides who wins a shot in Counter-Strike. See you in the next one."
+        }
+      ]
+    }
+  ]
+}

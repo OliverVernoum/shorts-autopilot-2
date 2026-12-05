@@ -1,0 +1,278 @@
+{
+  "id": "L011-fake-software-download-sites-install-safely",
+  "title": "Fake Software Download Sites: How to Install Apps Safely and Spot Imposters",
+  "description": "Fake software download sites copy popular apps, AI tools and VPNs to trick you into installing malware. This video shows how copycat download pages work, the checks that expose them in seconds, and a safe routine for installing software and updates, drawing on published research into fake lure sites.",
+  "tags": [
+    "fake software download sites",
+    "fake download websites",
+    "how to download software safely",
+    "fake VPN site",
+    "fake AI tool site",
+    "malware download",
+    "safe software install",
+    "copycat websites",
+    "official app store",
+    "cyber security for beginners"
+  ],
+  "thumb_text": "Download page: real or fake?",
+  "thumb_highlight": "fake",
+  "sources": [
+    "https://thehackernews.com/2025/05/100-fake-chrome-extensions-found.html"
+  ],
+  "chapters": [
+    {
+      "title": "The copycat download page",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Is this download real?",
+          "sub": "a safe install routine",
+          "backdrop": "Laptop computer",
+          "say": "Before you install anything, you should know one thing: the page can look perfect and still be fake. This video explains how copycat download sites work, five checks that expose them, and a routine for installing software safely."
+        },
+        {
+          "kind": "photo",
+          "query": "Computer monitor",
+          "caption": "A perfect copy takes minutes",
+          "say": "Copying a website is easy. A criminal can clone a download page for a popular app, AI tool or VPN, swap in a harmful file, and wait for traffic. Looks tell you nothing. Where you got there tells you far more."
+        },
+        {
+          "kind": "big",
+          "big": "Copy, not real",
+          "sub": "the page copies, the file betrays",
+          "backdrop": "Padlock closed",
+          "say": "The page is the lure, the file is the trap. Once you run an installer or add an extension, it can act with your permissions. So the safest moment to stop is before the download, not after."
+        },
+        {
+          "kind": "clip",
+          "query": "Website",
+          "caption": "Lure sites impersonating real brands",
+          "say": "A May twenty twenty five report in The Hacker News described researchers finding lure sites imitating real products, including AI tools, a crypto tool and a VPN brand. Visitors were then steered to install something harmful. It is a reminder that popular names are bait, because popularity brings visitors."
+        }
+      ]
+    },
+    {
+      "title": "How you end up there",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Four common routes",
+          "sub": "ads, search, videos, messages",
+          "backdrop": "Smartphone screen notifications",
+          "say": "Nobody types a fake address on purpose. People arrive by four routes, and knowing them is half the defence. Let us walk through each one."
+        },
+        {
+          "kind": "photo",
+          "query": "Search engine",
+          "caption": "Sponsored results and look-alike names",
+          "say": "First, search. A paid advert at the top of results can look identical to the real site. Second, videos, where a description link promises a free tool. Third, social media posts. Fourth, messages from friends whose accounts have been hacked."
+        },
+        {
+          "kind": "steps",
+          "steps": [
+            "Paid search adverts",
+            "Video description links",
+            "Social media posts",
+            "Messages from hacked friends"
+          ],
+          "backdrop": "Road signs",
+          "say": "Four routes: paid search adverts, video description links, social media posts and messages from hacked friends. All of them ask you to trust a link. The fix is to stop trusting links for downloads, and go to the source yourself."
+        },
+        {
+          "kind": "clip",
+          "query": "YouTube",
+          "caption": "Videos pushing fake gamer tools",
+          "say": "Videos whose description links promise free cheats or tools are a long-running way to push malware. However popular the video looks, treat that link as untrusted. Free cheats and hacks are the favourite bait."
+        },
+        {
+          "kind": "versus",
+          "left": {
+            "label": "Risky route",
+            "items": [
+              "Click an advert",
+              "Follow a video link",
+              "Reply to a friend's link"
+            ]
+          },
+          "right": {
+            "label": "Safer route",
+            "items": [
+              "Type the address yourself",
+              "Use your app store",
+              "Use the maker's own site"
+            ]
+          },
+          "backdrop": "Signpost arrows",
+          "say": "Compare the habits. Risky is clicking whatever appears. Safer is typing the maker's address yourself, using your phone or computer's official app store, and following links from the real company's own website."
+        },
+        {
+          "kind": "clip",
+          "query": "Laptop keyboard",
+          "caption": "Slow down at the click",
+          "say": "Slow down at the moment of the click. Urgency and excitement are what a fake page relies on, so a calm pause is your best protection."
+        }
+      ]
+    },
+    {
+      "title": "Five checks in seconds",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Five quick checks",
+          "sub": "each takes under ten seconds",
+          "backdrop": "Magnifying glass",
+          "say": "Here is a checklist you can run in under a minute. No single check is perfect, but together they catch most copycats. Pause, then work down the list."
+        },
+        {
+          "kind": "photo",
+          "query": "Web address bar",
+          "caption": "Read the address slowly",
+          "say": "Check one: the web address. Look for swapped letters, extra words, or odd endings. Fake sites often use names that are close but wrong. Check two: did you arrive from a link, or did you type or bookmark it?"
+        },
+        {
+          "kind": "steps",
+          "steps": [
+            "Is the address exactly right?",
+            "Did I arrive from an advert?",
+            "Is it the maker's own site?",
+            "Does it ask for odd permissions?",
+            "Does it promise something free?"
+          ],
+          "backdrop": "Checklist clipboard",
+          "say": "Five questions. Is the address exactly right. Did I come from an advert. Is this the maker's own site. Does it ask for unusual permissions. And does it promise something suspiciously free. Two or more worrying answers means stop."
+        },
+        {
+          "kind": "clip",
+          "query": "Padlock",
+          "caption": "The padlock only means encrypted",
+          "say": "Remember that the padlock symbol in your browser only means the connection is encrypted. A fake site can have one too. It does not mean the site is honest, so never treat it as proof."
+        },
+        {
+          "kind": "quiz",
+          "question": "A free VPN link in a video. You?",
+          "options": [
+            "Download it right now",
+            "Go to the official store",
+            "Ask in the comments"
+          ],
+          "answer": 1,
+          "backdrop": "Question mark sign",
+          "say": "The safe move is to leave the link alone and search for the maker's official site or your app store yourself. Ask whether you need the tool at all. Comments under a video are not a safe source."
+        },
+        {
+          "kind": "clip",
+          "query": "Web browser",
+          "caption": "Take a second look",
+          "say": "Take a second look at every download. A few seconds of checking is far cheaper than cleaning up a compromised account."
+        }
+      ]
+    },
+    {
+      "title": "Updates and extras",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Updates can be faked too",
+          "sub": "a fake update is a fake download",
+          "backdrop": "Software update progress bar",
+          "say": "Fake download sites are not the only trap. Pop ups claiming your browser, player or system is out of date are another route. Real updates rarely arrive that way."
+        },
+        {
+          "kind": "photo",
+          "query": "Computer screen",
+          "caption": "Update from inside the app",
+          "say": "If a web page says your browser needs an update, close the page. Open the settings of the browser or your operating system and update from there instead. That one habit defeats a whole family of fake update tricks."
+        },
+        {
+          "kind": "big",
+          "big": "Free is the bait",
+          "sub": "cracked and cheat tools are favourites",
+          "backdrop": "Gift box",
+          "say": "Cracked software and free cheats are favourite bait because people expect to download them from odd places. If a paid product is offered free, someone is paying for it, and the cost is usually you."
+        },
+        {
+          "kind": "clip",
+          "query": "Padlock",
+          "caption": "Keep automatic updates on",
+          "say": "Switch on automatic updates for your phone and computer. Genuine updates then arrive without you clicking anything, so a surprise pop up stands out as suspicious. It is the lazy, safe option."
+        }
+      ]
+    },
+    {
+      "title": "Share the habit",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Protect your family",
+          "sub": "parents, kids and friends",
+          "backdrop": "Family at laptop",
+          "say": "The people most at risk are often the ones who install things quickly: children wanting a game tool, parents wanting a free PDF reader. A short chat now helps."
+        },
+        {
+          "kind": "photo",
+          "query": "Family",
+          "caption": "One rule for everyone",
+          "say": "Agree one simple rule at home: nothing gets installed from a link. Go to the official store or the maker's site, and ask someone if unsure. Children respond well to a rule that is the same for everyone."
+        },
+        {
+          "kind": "steps",
+          "steps": [
+            "Nothing installed from links",
+            "Ask before installing",
+            "Official stores only",
+            "Automatic updates on"
+          ],
+          "backdrop": "Notebook pen",
+          "say": "A family rule can be four lines. Nothing installed from links. Ask before installing. Official stores only. Automatic updates on. Put it on the fridge, and make sure the adults follow it too."
+        },
+        {
+          "kind": "clip",
+          "query": "Mobile phone",
+          "caption": "Talk it through together",
+          "say": "Walk through one real example together, such as a free game tool link. Show how to check the address and where the official store is. Ten minutes of practice beats a long lecture, and it keeps the conversation friendly."
+        }
+      ]
+    },
+    {
+      "title": "A safe install routine",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Install the safe way",
+          "sub": "same steps every time",
+          "backdrop": "Smartphone and laptop",
+          "say": "Habits beat willpower. If you follow the same short routine every time, you will not have to rely on spotting a clever fake. Here it is."
+        },
+        {
+          "kind": "photo",
+          "query": "Mobile phone",
+          "caption": "Official stores first",
+          "say": "Start with your official app store, which does some checking, though not perfectly. For desktop software, go to the maker's own website by typing it or using a trusted bookmark. Avoid cracked software and cheat tools entirely."
+        },
+        {
+          "kind": "steps",
+          "steps": [
+            "Use the official store or maker site",
+            "Check publisher and reviews",
+            "Decline odd permissions",
+            "Keep it updated from the app itself"
+          ],
+          "backdrop": "Notebook pen",
+          "say": "The routine. Use the official store or the maker's own site. Check the publisher and look for reviews that sound human. Decline permissions that do not match the job. And update from inside the app, not from an email link."
+        },
+        {
+          "kind": "clip",
+          "query": "Antivirus",
+          "caption": "If you installed something dodgy",
+          "say": "If you suspect you installed something fake, disconnect it from the internet, run your security scan, and change important passwords from a different, clean device. Then sign out of accounts everywhere and tell the bank if money is involved."
+        },
+        {
+          "kind": "photo",
+          "query": "Smartphone",
+          "caption": "Subscribe, then watch browser extensions",
+          "say": "If this helped, subscribe for more plain English security. Next, watch our guide to malicious browser extensions, which covers the add-ons that fake sites often push. See you in the next one."
+        }
+      ]
+    }
+  ]
+}

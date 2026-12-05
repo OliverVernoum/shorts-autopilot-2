@@ -1,0 +1,267 @@
+{
+  "id": "L010-malicious-browser-extensions-fake-add-ons",
+  "title": "Malicious Browser Extensions: How Fake Add-ons Steal Logins and How to Check Yours",
+  "description": "Malicious browser extensions are add-ons that look useful but can read the sites you visit, steal login sessions and redirect your traffic. This video explains how fake extensions get onto your browser, the permissions that should worry you, and a five minute check that removes the risky ones, using published research on more than 100 fake Chrome extensions.",
+  "tags": [
+    "malicious browser extensions",
+    "fake chrome extensions",
+    "browser extension security",
+    "are my extensions safe",
+    "extension permissions",
+    "session hijacking cookies",
+    "remove chrome extensions",
+    "browser security tips",
+    "fake AI extension",
+    "cyber security for beginners"
+  ],
+  "thumb_text": "Is your add-on spying?",
+  "thumb_highlight": "spying",
+  "sources": [
+    "https://thehackernews.com/2025/05/100-fake-chrome-extensions-found.html"
+  ],
+  "chapters": [
+    {
+      "title": "Why extensions are risky",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Your add-ons can see all",
+          "sub": "check them in five minutes",
+          "backdrop": "Web browser window",
+          "say": "Browser extensions can read the pages you visit, including your logins. Some fake ones have been reported stealing sessions and redirecting traffic. In the next few minutes you will learn how they get in, the permission that matters most, and a five minute check."
+        },
+        {
+          "kind": "photo",
+          "query": "Web browser",
+          "caption": "One click, always running",
+          "say": "An extension is a small program that lives inside your browser. It runs every time you browse, without asking again. That convenience is exactly why criminals like them: install once, and they sit quietly in the place where your accounts live."
+        },
+        {
+          "kind": "big",
+          "big": "100+ fake add-ons",
+          "sub": "reported by DomainTools researchers",
+          "backdrop": "Computer keyboard close-up",
+          "say": "According to a May twenty twenty five report in The Hacker News, researchers at DomainTools found more than one hundred malicious Chrome extensions linked to one unknown actor, active since February twenty twenty four. A separate firm, LayerX, reported more than forty in follow up work. This is not a rare problem."
+        },
+        {
+          "kind": "clip",
+          "query": "Computer mouse",
+          "caption": "Trusted look, hidden job",
+          "say": "What did they do? Reporting says they stole browser cookies and credentials, hijacked sessions, injected adverts and redirected visitors. The extensions looked like useful tools, which is the point. A fake only works if it looks like the real thing."
+        }
+      ]
+    },
+    {
+      "title": "How fake add-ons reach you",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "The lure comes first",
+          "sub": "a convincing page, then an install",
+          "backdrop": "Website landing page",
+          "say": "Nobody installs something called steal my passwords. The trick is the lure. Here is how the reported campaign got people to add the extension themselves, and why a store listing is not a guarantee of safety."
+        },
+        {
+          "kind": "photo",
+          "query": "Laptop computer",
+          "caption": "Fake sites for popular tools",
+          "say": "The researchers reported lure websites imitating popular products, including AI tools, a crypto tool and a VPN brand. Visitors were pointed to install the extension from the official Chrome Web Store. A genuine store page can still hold a fake product."
+        },
+        {
+          "kind": "steps",
+          "steps": [
+            "See an ad or search result",
+            "Land on a copycat site",
+            "Click add to browser",
+            "Extension asks broad permissions",
+            "Your sessions are exposed"
+          ],
+          "backdrop": "Staircase",
+          "say": "The journey is short. You search for a tool, land on a copycat page, click add to browser, accept permissions without reading them, and you have invited the problem in. Every step feels routine, which is why people miss it."
+        },
+        {
+          "kind": "clip",
+          "query": "Search engine",
+          "caption": "Where did victims come from?",
+          "say": "How victims reached those lure sites is not confirmed in the report. Researchers noted tracking details that suggested social media adverts might have played a part. Treat any unexpected prompt to install something as suspicious, wherever it appeared."
+        },
+        {
+          "kind": "versus",
+          "left": {
+            "label": "Looks safe",
+            "items": [
+              "Polished store page",
+              "Familiar brand name",
+              "Nice screenshots"
+            ]
+          },
+          "right": {
+            "label": "Check instead",
+            "items": [
+              "Who is the publisher?",
+              "Reviews and install count",
+              "Do you need it at all?"
+            ]
+          },
+          "backdrop": "Magnifying glass",
+          "say": "A polished page proves nothing, because copying looks is easy. Check who published it, read reviews that sound like real people, and ask the honest question: do you actually need this add-on?"
+        },
+        {
+          "kind": "clip",
+          "query": "Laptop keyboard",
+          "caption": "Slow down at the click",
+          "say": "Slow down at the moment of the click. Urgency and excitement are what a fake page relies on, so a calm pause is your best protection."
+        }
+      ]
+    },
+    {
+      "title": "The permission that matters",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Read the permission prompt",
+          "sub": "especially the one about all sites",
+          "backdrop": "Warning sign",
+          "say": "When you add an extension, your browser shows what it wants. Most people click straight through. This chapter explains the one prompt that deserves a pause, and why it is such a big deal."
+        },
+        {
+          "kind": "photo",
+          "query": "Padlock",
+          "caption": "Access to every site you visit",
+          "say": "The reported extensions asked for excessive permissions, which let them interact with every site the user visited. Read and change your data on all websites is the wording to look for. That includes your email, banking and work tools."
+        },
+        {
+          "kind": "big",
+          "big": "Cookies = keys",
+          "sub": "a session cookie proves you are logged in",
+          "backdrop": "Keys on a keychain",
+          "say": "Here is why cookies matter. After you log in, a site gives your browser a session cookie to remember you. Steal it and a criminal can sometimes act as you, without your password, which is why researchers highlight session hijacking."
+        },
+        {
+          "kind": "clip",
+          "query": "Lock and key",
+          "caption": "Passwords alone are not the end",
+          "say": "This is also why two step verification is not a complete shield. If a session is stolen after you have logged in, the lock has already been opened. Fewer, trusted extensions mean fewer ways in."
+        },
+        {
+          "kind": "quiz",
+          "question": "An add-on wants access to all sites. You?",
+          "options": [
+            "Click allow, it is quick",
+            "Check publisher and need",
+            "Allow, then read reviews"
+          ],
+          "answer": 1,
+          "backdrop": "Question mark sign",
+          "say": "A simple rule: if a tool wants access to every website, it needs a very good reason. Check the publisher, ask whether you need it, and decline if you are unsure. Reading reviews after granting access is too late."
+        },
+        {
+          "kind": "clip",
+          "query": "Smartphone",
+          "caption": "Same rule on your phone",
+          "say": "The same rule applies on your phone. Be careful with any app or add-on that asks for broad access, and remove the ones you no longer use."
+        }
+      ]
+    },
+    {
+      "title": "The five minute check",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Audit your extensions",
+          "sub": "five minutes, once a quarter",
+          "backdrop": "Checklist clipboard",
+          "say": "Now the practical part. Everything on this list can be done in your browser's extensions page in minutes. You do not need technical skill, only a little ruthlessness."
+        },
+        {
+          "kind": "photo",
+          "query": "Laptop keyboard",
+          "caption": "Open your extensions list",
+          "say": "Open your browser's extensions page and read the list. For each one ask: do I recognise it, do I use it, and do I know who made it? Anything you cannot answer yes to is a candidate for removal."
+        },
+        {
+          "kind": "steps",
+          "steps": [
+            "Remove what you do not use",
+            "Check the publisher of the rest",
+            "Limit access to sites when offered",
+            "Update or remove old ones"
+          ],
+          "backdrop": "Notebook pen",
+          "say": "Four steps. Remove what you do not use. Check the publisher of the rest. If the browser lets you limit access to specific sites, use it. And remove anything abandoned, since old extensions stop getting security fixes."
+        },
+        {
+          "kind": "clip",
+          "query": "Trash can",
+          "caption": "Remove, then check your accounts",
+          "say": "One caution from the reporting: Google removing extensions from its store does not automatically uninstall them from devices, according to the article. So check your own list. If you removed something suspicious, change important passwords from a clean device and sign out of all sessions."
+        }
+      ]
+    },
+    {
+      "title": "If you were caught out",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Think you installed one?",
+          "sub": "here is the calm order",
+          "backdrop": "Smartphone screen lock",
+          "say": "If you spot something you do not remember installing, do not panic. A calm order of steps limits the damage. Work through them from a device you trust."
+        },
+        {
+          "kind": "photo",
+          "query": "Padlock",
+          "caption": "Remove, then secure",
+          "say": "First remove the extension. Then sign out of every session in your important accounts, starting with email, and change those passwords from a different, clean device. Turn on two step verification where it is missing."
+        },
+        {
+          "kind": "steps",
+          "steps": [
+            "Remove the extension",
+            "Use a clean device for passwords",
+            "Sign out of all sessions",
+            "Check bank and email activity"
+          ],
+          "backdrop": "Checklist clipboard",
+          "say": "Four steps. Remove the extension. Use a clean device to change passwords. Sign out of all sessions, which kills stolen cookies. And review recent activity in your email and bank for anything you do not recognise."
+        },
+        {
+          "kind": "clip",
+          "query": "Telephone",
+          "caption": "Tell your bank if money moved",
+          "say": "If any payment looks wrong, phone your bank using the number on your card, not one from a message. Early reports give the best chance of stopping a transfer. Then keep watching your accounts for a few weeks."
+        }
+      ]
+    },
+    {
+      "title": "Free tools and gaming scams",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "It is not only adults",
+          "sub": "gamers and kids are targeted too",
+          "backdrop": "Video game controller",
+          "say": "This is not only a workplace risk. Gamers are often targeted, because their accounts are valuable and their communities share downloads freely. Parents, this next part is for you."
+        },
+        {
+          "kind": "photo",
+          "query": "YouTube",
+          "caption": "Videos that promise free tools",
+          "say": "Videos with description links that promise free tools are a long-running way to push malicious downloads and add-ons. This is a general pattern, not a claim about one named campaign. The lesson holds either way."
+        },
+        {
+          "kind": "clip",
+          "query": "Gamepad",
+          "caption": "If it promises free money, be wary",
+          "say": "Free currency, free items and free cheats are the classic bait. A video description link is not a trusted source. If a game or tool is genuine, it will be on the official store or the publisher's own site."
+        },
+        {
+          "kind": "photo",
+          "query": "Smartphone",
+          "caption": "Next: fake cheat downloads",
+          "say": "If this was useful, subscribe for more plain English security. Next, watch our short on fake game cheat downloads, then check your extensions tonight. It takes five minutes, and it may save your accounts."
+        }
+      ]
+    }
+  ]
+}
