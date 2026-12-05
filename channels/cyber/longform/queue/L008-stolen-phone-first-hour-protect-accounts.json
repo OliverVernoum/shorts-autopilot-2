@@ -1,0 +1,320 @@
+{
+  "id": "L008-stolen-phone-first-hour-protect-accounts",
+  "title": "Phone Stolen? The First Hour That Protects Your Money and Accounts",
+  "description": "What to do if your phone is stolen is a question worth answering before it happens, because a snatched phone is a key to your email, banking and accounts. This video shows how to set up your phone now, the exact order to work through in the first hour after a theft, and how to guard against follow-up scams, with figures from the House of Commons Library briefing on mobile phone theft.",
+  "tags": [
+    "phone stolen what to do",
+    "stolen phone",
+    "phone theft UK",
+    "lock stolen phone",
+    "Find My iPhone",
+    "Find My Device Android",
+    "block stolen phone",
+    "IMEI",
+    "protect accounts after phone theft",
+    "cyber security for beginners"
+  ],
+  "thumb_text": "Phone stolen? Do this first",
+  "thumb_highlight": "first",
+  "sources": [
+    "https://commonslibrary.parliament.uk/research-briefings/cdp-2025-0150/"
+  ],
+  "chapters": [
+    {
+      "title": "Why your phone is the target",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Phone stolen? Act first",
+          "sub": "set up now, relax later",
+          "backdrop": "Smartphone lock screen",
+          "say": "If your phone is snatched tonight, the thief does not just get a handset. They get a route into your email, your banking and your accounts. This video shows how to set your phone up now so a theft is an annoyance, not a disaster, and exactly what to do in the first hour if it happens."
+        },
+        {
+          "kind": "clip",
+          "query": "Smartphone",
+          "caption": "Your whole life, in one pocket",
+          "say": "Think about what is on your phone: your email, which resets every other password, your banking apps, your photos, and the codes that prove it is you. A stolen phone is only as dangerous as the access it gives. Our aim is to make that access as small as possible."
+        },
+        {
+          "kind": "big",
+          "big": "78,000 snatched",
+          "sub": "in a year, Crime Survey estimate",
+          "backdrop": "City street pedestrians",
+          "say": "The Commons Library, citing the Crime Survey for England and Wales, estimates about 78,000 phones or bags were snatched on the street in the year to March 2024. That is around two hundred a day, and a rise of 153 per cent on the year before."
+        },
+        {
+          "kind": "photo",
+          "query": "London street",
+          "caption": "London is described as the epicentre",
+          "say": "London is described as the epicentre of the problem, but this is not only a London story. Police data in the same briefing shows thefts reported across many forces. Snatching is quick and opportunistic, so the defences have to be in place before it happens."
+        }
+      ]
+    },
+    {
+      "title": "Before it happens: setup",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Four settings, five minutes",
+          "sub": "a lock a thief cannot easily beat",
+          "backdrop": "Smartphone settings screen",
+          "say": "So what can you do today, before anything goes wrong? Four small settings make a stolen phone far less useful. None of them need technical skill, and together they take a few minutes."
+        },
+        {
+          "kind": "photo",
+          "query": "Mobile phone",
+          "caption": "A short code is the weak link",
+          "say": "First, the screen lock. A short passcode is the weak link, because thieves are reported to watch people type it in public before grabbing the phone. Use a longer passcode, and avoid your birthday or one two three four. Use face or fingerprint in public, so there is less to watch."
+        },
+        {
+          "kind": "steps",
+          "steps": [
+            "Longer passcode, not a birthday",
+            "Turn on Find My or Find My Device",
+            "Switch on theft protection options",
+            "Hide lock screen notifications"
+          ],
+          "backdrop": "Padlock phone",
+          "say": "Second, turn on the finder tools: Find My iPhone, or Find My Device on Android. Third, check your phone's settings for theft protection options, which some phones offer to lock the screen automatically after a snatch. Fourth, set notifications to hide their content on the lock screen, so codes do not show."
+        },
+        {
+          "kind": "clip",
+          "query": "Padlock",
+          "caption": "Locks beat recovery",
+          "say": "The Commons Library notes that features such as remote lock, remote erase, and sensors that detect a thief running off and lock the phone automatically already exist. They only help if they were switched on beforehand. Recovery is a bonus. Locking the thief out is the real goal."
+        },
+        {
+          "kind": "versus",
+          "left": {
+            "label": "Unprepared",
+            "items": [
+              "Short code, easy to watch",
+              "No finder tools on",
+              "Codes visible on screen"
+            ]
+          },
+          "right": {
+            "label": "Prepared",
+            "items": [
+              "Long code, face unlock",
+              "Find My switched on",
+              "Notifications hidden"
+            ]
+          },
+          "backdrop": "Two smartphones",
+          "say": "Compare the two situations. A phone with a short code and no finder tools gives a thief time and options. A phone with a long code, theft settings and hidden notifications gives them a handset they can barely use, and gives you time to respond."
+        },
+        {
+          "kind": "photo",
+          "query": "Smartphone box",
+          "caption": "Note the IMEI before you need it",
+          "say": "One more job: find your phone's IMEI, the unique identifier for the handset. It is in your phone's settings and often printed on the box. Save it somewhere that is not the phone itself, because your network or police may ask for it after a theft."
+        }
+      ]
+    },
+    {
+      "title": "The first hour after a theft",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "The first hour matters",
+          "sub": "stay safe, then work in order",
+          "backdrop": "Emergency telephone",
+          "say": "Now imagine it has happened. Your phone is gone and your heart is pounding. Do not chase anyone, because safety matters more than a handset. Then work through this order. The first hour is where most of the damage is either stopped or allowed."
+        },
+        {
+          "kind": "photo",
+          "query": "Laptop computer",
+          "caption": "Use another device to lock it",
+          "say": "Step one: from a laptop, a friend's phone or a family device, sign in to your Apple or Google account and mark the phone as lost, which locks it and shows a message. Do not turn off the finder, and do not tap any message claiming your phone has been found, because those are phishing."
+        },
+        {
+          "kind": "timeline",
+          "events": [
+            {
+              "year": "Minute 1",
+              "text": "Lock the phone remotely"
+            },
+            {
+              "year": "Minute 10",
+              "text": "Call your network"
+            },
+            {
+              "year": "Minute 20",
+              "text": "Call your bank"
+            },
+            {
+              "year": "Hour 1",
+              "text": "Change key passwords"
+            },
+            {
+              "year": "Later",
+              "text": "Report it to police"
+            }
+          ],
+          "backdrop": "Wall clock",
+          "say": "Here is a sensible order. Lock the phone first, then call your network to block the SIM and the handset, then call your bank, then change your key passwords, then report it to police. Speed beats perfection, so start with whatever you can do right now."
+        },
+        {
+          "kind": "clip",
+          "query": "Telephone",
+          "caption": "Your network can block SIM and handset",
+          "say": "Your mobile network can block your SIM, which stops thieves using your number to take calls and texts, and it can report the handset as stolen. Since 2015, the big UK networks have committed to blocking reported-stolen handsets as soon as practically possible, so tell them straight away."
+        }
+      ]
+    },
+    {
+      "title": "Protect your money and accounts",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Protect what it unlocks",
+          "sub": "money, email and accounts",
+          "backdrop": "Bank card reader",
+          "say": "Locking the phone is only half the job, because the phone is a key to other things. The next steps protect your money and your accounts, and they are the ones people forget."
+        },
+        {
+          "kind": "clip",
+          "query": "Bank card",
+          "caption": "Tell your bank it is gone",
+          "say": "Ring your bank using the number on your card, from another phone. Explain the phone was stolen and ask them to secure your banking app and watch for odd payments. They do this every day, and speed is what helps them stop money leaving."
+        },
+        {
+          "kind": "versus",
+          "left": {
+            "label": "Do first",
+            "items": [
+              "Email password",
+              "Apple or Google account",
+              "Banking and payment apps"
+            ]
+          },
+          "right": {
+            "label": "Can wait",
+            "items": [
+              "Shopping accounts",
+              "Old social accounts",
+              "Games and streaming"
+            ]
+          },
+          "backdrop": "Password login page",
+          "say": "Then protect the accounts that matter most. Your email comes first, because it resets everything else. Change that password from another device, then your Apple or Google account password, which also helps sign the stolen phone out. Compare what to do first and what can wait."
+        },
+        {
+          "kind": "photo",
+          "query": "Laptop keyboard",
+          "caption": "Stay alert for follow-up scams",
+          "say": "Expect messages. Scammers who know a phone was stolen may text your number claiming to be your network, or the police, or a helpful finder with a link. Treat any link about your lost phone as suspect. Use the official finder site by typing the address yourself."
+        },
+        {
+          "kind": "quiz",
+          "question": "A text says your phone was found. You?",
+          "options": [
+            "Tap the link to check",
+            "Use the official finder only",
+            "Reply with your passcode"
+          ],
+          "answer": 1,
+          "backdrop": "Question mark sign",
+          "say": "Quick check. Your lost phone suddenly buzzes with a text saying it has been found, with a link to see where. What do you do? You ignore the link and use the official finder from another device. A convincing text is not proof of anything."
+        },
+        {
+          "kind": "clip",
+          "query": "Mobile phone",
+          "caption": "Replace the SIM, restore from backup",
+          "say": "Finally, get a replacement SIM from your network, and restore your data from a backup onto a new phone. Because you already locked the old one, your photos and files are not simply sitting open. A recent backup turns a crisis into a shopping trip."
+        }
+      ]
+    },
+    {
+      "title": "Where stolen phones go",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Why theft is worth it",
+          "sub": "and why locking helps",
+          "backdrop": "Shipping containers port",
+          "say": "It helps to know why phones are stolen at all. Understanding the market explains why locking and reporting really do make a difference, rather than being a formality."
+        },
+        {
+          "kind": "photo",
+          "query": "Shipping container",
+          "caption": "Many are reported to leave the country",
+          "say": "The National Crime Agency says stolen phones are sold overseas, with destinations reported including China, Dubai and Algeria. Reports cited by the Commons Library say organised groups pay up to two hundred pounds per phone. A locked, blocked phone is worth far less to a buyer."
+        },
+        {
+          "kind": "bars",
+          "title": "Reported phone thefts",
+          "unit": "thefts",
+          "bars": [
+            {
+              "label": "Metropolitan",
+              "value": 64244
+            },
+            {
+              "label": "Kent",
+              "value": 1722
+            },
+            {
+              "label": "South Yorkshire",
+              "value": 1577
+            },
+            {
+              "label": "Lancashire",
+              "value": 1467
+            },
+            {
+              "label": "Essex",
+              "value": 1383
+            }
+          ],
+          "backdrop": "Police station sign",
+          "say": "Police data for the year to March 2024 shows where reports were concentrated. The Metropolitan Police recorded 64,244 thefts, more than three quarters of the total in the briefing. Other forces, such as Kent and South Yorkshire, recorded far fewer, though still well over a thousand each."
+        },
+        {
+          "kind": "clip",
+          "query": "Police car",
+          "caption": "Crackdowns are reported to help",
+          "say": "The briefing reports a Met week of action in February 2025 that seized 1,000 stolen phones and led to 230 arrests, and a City of London Police operation where thefts fell by roughly 28 per cent year on year in early 2025. Enforcement helps, but your settings protect you in the moment."
+        }
+      ]
+    },
+    {
+      "title": "Your five minute checklist",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Do this tonight",
+          "sub": "five minutes, then you are ready",
+          "backdrop": "Checklist clipboard",
+          "say": "Let's finish with a checklist you can do right now. It is the same advice we have covered, in the order that gives the most protection for the least effort."
+        },
+        {
+          "kind": "clip",
+          "query": "Smartphone",
+          "caption": "Check the three that matter most",
+          "say": "Check three things now. Is your passcode long and not guessable? Is Find My or Find My Device switched on, and can you sign in to it from another device? And can you reach your email and bank without relying only on this one phone?"
+        },
+        {
+          "kind": "steps",
+          "steps": [
+            "Long passcode, face unlock",
+            "Finder tool on, test it",
+            "Save IMEI and bank numbers",
+            "Backup is recent",
+            "Hide lock screen alerts"
+          ],
+          "backdrop": "Notebook pen",
+          "say": "Then save the safety net. Write down your IMEI, keep a recent backup, and put your network and bank phone numbers somewhere you can reach without your phone. Five small steps now, and a theft becomes a plan you already know."
+        },
+        {
+          "kind": "photo",
+          "query": "Smartphone",
+          "caption": "Subscribe for the next scam to know",
+          "say": "That is the whole plan: lock it down before, move fast after, and protect what it unlocks. If this helped, subscribe to Plain Text Threats and send it to someone who carries their phone loose in a back pocket. Next, watch our video on SIM swap scams, which shows how criminals steal a phone number without touching your phone."
+        }
+      ]
+    }
+  ]
+}

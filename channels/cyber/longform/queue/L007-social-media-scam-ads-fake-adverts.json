@@ -1,0 +1,270 @@
+{
+  "id": "L007-social-media-scam-ads-fake-adverts",
+  "title": "Scam Ads on Facebook and Instagram: How Fake Adverts Work and How to Spot Them",
+  "description": "Scam ads on Facebook and Instagram look like ordinary adverts, which is why fake investment, shopping and login adverts catch so many people. This video explains how scam adverts work, what the European Commission reported this week about Meta, a ten second check to spot them, and what to do if you have already clicked or paid. The Commission's findings are preliminary and Meta disputes them.",
+  "tags": [
+    "scam ads",
+    "Facebook scam ads",
+    "Instagram scam ads",
+    "fake adverts",
+    "how to spot a scam ad",
+    "investment scams",
+    "deepfake adverts",
+    "Meta EU Digital Services Act",
+    "online fraud",
+    "cyber security for beginners"
+  ],
+  "thumb_text": "Scam ads look real",
+  "thumb_highlight": "real",
+  "sources": [
+    "https://www.helpnetsecurity.com/2026/12/04/meta-scam-ads-facebook-instagram-eu-dsa/",
+    "https://www.ofcom.org.uk/online-safety/online-fraud/consultation-fraudulent-advertising-code-of-practice"
+  ],
+  "chapters": [
+    {
+      "title": "The advert that looks real",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Scam ads look real",
+          "sub": "and the EU has raised concerns",
+          "backdrop": "Smartphone social media app",
+          "say": "Scam ads on Facebook and Instagram look like ordinary adverts, and that is exactly why they work. In this video you will learn how fake adverts trick people, a ten second check that catches most of them, and what to do if you have already clicked. And there is fresh news from Brussels this week."
+        },
+        {
+          "kind": "clip",
+          "query": "Smartphone",
+          "caption": "Scrolling is when we are least careful",
+          "say": "You are scrolling, relaxed, half paying attention. An advert appears for an investment, a bargain or a famous brand. It has a logo, a friendly photo and a sensible-sounding headline. Nothing about it feels like crime. That relaxed state is the scammer's real target, not your computer."
+        },
+        {
+          "kind": "big",
+          "big": "159 million",
+          "sub": "scam ads Meta says it removed in 2025",
+          "backdrop": "Social media icons",
+          "say": "Meta says it removed more than 159 million scam ads in 2025, and that 92 per cent were taken down before anyone reported them. That is Meta's own figure, and it shows the scale. Even with that much removal, plenty still reach people's feeds, which is why your own checks matter."
+        },
+        {
+          "kind": "photo",
+          "query": "Computer keyboard",
+          "caption": "Paid placement is not a safety stamp",
+          "say": "Here is the first idea to drop. An advert appearing on a big platform is not a stamp of approval. Adverts are bought, and criminals can buy them too. Some use stolen accounts or fake business pages. Treat every advert like a stranger's flyer, not like a recommendation from the platform."
+        }
+      ]
+    },
+    {
+      "title": "What the EU said this week",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Brussels versus Meta",
+          "sub": "preliminary findings, not a verdict",
+          "backdrop": "European Commission building",
+          "say": "So what happened this week? The European Commission, which enforces the EU's Digital Services Act, announced preliminary findings against Meta over scam adverts. Let's separate what is confirmed from what is still just a charge, because the difference matters."
+        },
+        {
+          "kind": "photo",
+          "query": "Berlaymont building",
+          "caption": "European Commission, Brussels",
+          "say": "On Thursday, the Commission said it had preliminarily found that Meta did not do enough to understand and limit the risk from scam adverts on Facebook and Instagram. It reported millions of scam adverts generating billions of impressions in the EU. If confirmed, the fine could reach six per cent of Meta's worldwide annual turnover."
+        },
+        {
+          "kind": "steps",
+          "steps": [
+            "AI impersonation of public figures",
+            "Fake accounts posting in bulk",
+            "Weak tools to report adverts"
+          ],
+          "backdrop": "Magnifying glass document",
+          "say": "The Commission pointed to three gaps. It said Meta did not look closely enough at adverts using AI-generated or manipulated content to impersonate public figures, often in fake investment claims. It said detection of fake accounts posting scam adverts in bulk fell short. And it said users lacked adequate tools to report suspicious adverts."
+        },
+        {
+          "kind": "clip",
+          "query": "Mobile phone",
+          "caption": "Meta calls the findings preliminary",
+          "say": "Meta's spokesperson said the company flat out rejects the findings, and pointed out that they are preliminary, not conclusive. No final decision has been made. So treat this as a reported charge, not a proven fact. But whatever happens in Brussels, the practical lesson for you is the same."
+        }
+      ]
+    },
+    {
+      "title": "Three advert tricks to know",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Three repeating shapes",
+          "sub": "learn the pattern, not each ad",
+          "backdrop": "Credit card payment",
+          "say": "Next, the tricks themselves. Scam adverts come in a few repeating shapes, and once you know the shapes, they stop being convincing. Here are three that the reported findings and common fraud advice point to."
+        },
+        {
+          "kind": "photo",
+          "query": "Credit card",
+          "caption": "The goal is usually your payment details",
+          "say": "The Commission described fake investment adverts that use impersonated public figures and lead to fraudulent pages seeking payment details. The pitch is a famous face recommending a guaranteed return. Famous people do not sell guaranteed returns through social adverts. If a face is selling money, assume it is borrowed or faked."
+        },
+        {
+          "kind": "versus",
+          "left": {
+            "label": "Real advertiser",
+            "items": [
+              "Known business, real history",
+              "Sensible prices",
+              "Official site address"
+            ]
+          },
+          "right": {
+            "label": "Scam advert",
+            "items": [
+              "Brand new page",
+              "Guaranteed returns",
+              "Odd address, urgent timer"
+            ]
+          },
+          "backdrop": "Shop window sale sign",
+          "say": "The second shape is the bargain that is too good, from a shop you have never heard of, and the third is a fake page copying a real brand, asking you to log in. Compare how a real advertiser behaves with how a scam advert behaves, and the gap becomes easy to see."
+        },
+        {
+          "kind": "clip",
+          "query": "Online shopping",
+          "caption": "Check the shop, not the advert",
+          "say": "A quick way to test a shop: search its name plus the word reviews in a separate tab, and look at how new the page is. A page created last month with a flood of identical comments is a warning. One weak sign proves nothing. Several together mean walk away."
+        }
+      ]
+    },
+    {
+      "title": "A ten second check",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Ten seconds, four questions",
+          "sub": "the same routine every time",
+          "backdrop": "Stopwatch",
+          "say": "Here is the part that protects you. You cannot spot every fake advert, so do not try to. Instead, run the same short routine every time an advert asks for money, details or a login. It takes about ten seconds."
+        },
+        {
+          "kind": "clip",
+          "query": "Magnifying glass",
+          "caption": "Look at who is behind it",
+          "say": "Question one: who is paying for this? Tap the advertiser's name. A real business has a history, posts and followers that make sense. Question two: does the claim sound too good? Guaranteed profit, free money or a huge discount are the oldest hooks there are."
+        },
+        {
+          "kind": "steps",
+          "steps": [
+            "Who is paying for it?",
+            "Does it sound too good?",
+            "Am I being rushed?",
+            "Where does the link go?"
+          ],
+          "backdrop": "Checklist clipboard",
+          "say": "Question three: am I being rushed? Countdown timers and last few items left are pressure tactics. Question four: where does the link really go? Do not log in or pay through an advert. Instead open the brand's official app or type its address yourself."
+        },
+        {
+          "kind": "photo",
+          "query": "Padlock",
+          "caption": "Your own app is safer than the advert",
+          "say": "If you like a product, go and find it yourself. Search for the company, use its official app, or type the address you already trust. Going around the advert removes the scammer's whole trick, because they only control the link they gave you."
+        },
+        {
+          "kind": "quiz",
+          "question": "A star promises guaranteed returns. You?",
+          "options": [
+            "Invest a small amount",
+            "Report it and move on",
+            "Message them for details"
+          ],
+          "answer": 1,
+          "backdrop": "Question mark sign",
+          "say": "Quick check. A famous presenter appears in an advert promising guaranteed returns on an investment. What do you do? The answer is to ignore the advert and report it. Guaranteed returns are a classic red flag, and faces can be copied with AI."
+        },
+        {
+          "kind": "clip",
+          "query": "Telephone",
+          "caption": "Real firms do not demand payment in chat",
+          "say": "If an advert leads to a chat where a stranger pushes you to pay quickly, or move to another app, stop. Genuine businesses are happy to let you think and check. A person who gets annoyed at a pause is telling you what they are."
+        }
+      ]
+    },
+    {
+      "title": "If you already clicked",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Already clicked? Act fast",
+          "sub": "the next hour matters most",
+          "backdrop": "Smartphone alert",
+          "say": "Now the bit nobody tells you. Suppose you already clicked, or even paid. Do not panic or feel foolish, because these adverts catch careful people. What you do in the next hour matters far more than how you got there."
+        },
+        {
+          "kind": "photo",
+          "query": "Bank card reader",
+          "caption": "Tell your bank straight away",
+          "say": "If you paid, contact your bank or card provider at once, using the number on the back of your card. Ask about getting the payment stopped or recovered. In the UK, you can also report fraud to Report Fraud, the national reporting service. Speed gives you the best chance."
+        },
+        {
+          "kind": "steps",
+          "steps": [
+            "Call your bank, stop the payment",
+            "Change passwords, turn on 2FA",
+            "Scan the device if you installed",
+            "Report the advert and the page"
+          ],
+          "backdrop": "Padlock keyboard",
+          "say": "If you typed a password, change it right away, from a different device if you can, and turn on two-step verification. If you gave card details, ask your bank to block the card. If you installed anything after clicking, run a security scan. Then report the advert itself."
+        },
+        {
+          "kind": "clip",
+          "query": "Smartphone",
+          "caption": "Report it, even if reporting is clunky",
+          "say": "Use the platform's report option on the advert. The Commission reported that Meta's reporting tools were inadequate, so it may feel clumsy, but each report is a data point. Also warn family and friends who might have seen the same advert."
+        }
+      ]
+    },
+    {
+      "title": "What changes in the UK next",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Rules are catching up",
+          "sub": "slowly, so keep your own checks",
+          "backdrop": "Parliament building London",
+          "say": "You might wonder whether the rules are catching up. In the UK, they are moving, though slowly. Here is a quick look at what the regulator Ofcom has proposed, and what stays on your shoulders in the meantime."
+        },
+        {
+          "kind": "clip",
+          "query": "Palace of Westminster",
+          "caption": "Rules are being written",
+          "say": "Under the Online Safety Act, Ofcom published a consultation on 10 July 2026 on fraudulent advertising codes of practice. It covers paid-for adverts on the biggest categorised services, not ordinary user posts. Ofcom says it expects to publish its final statement by mid-2027 at the latest."
+        },
+        {
+          "kind": "timeline",
+          "events": [
+            {
+              "year": "July 2026",
+              "text": "Ofcom opens ad consultation"
+            },
+            {
+              "year": "2 Oct 2026",
+              "text": "Ofcom responses due"
+            },
+            {
+              "year": "3 Dec 2026",
+              "text": "EU preliminary findings"
+            },
+            {
+              "year": "Mid-2027",
+              "text": "Ofcom final statement due"
+            }
+          ],
+          "backdrop": "Calendar wall",
+          "say": "Put together, the timeline looks like this. Ofcom opened its consultation in July, responses closed in early October, the European Commission set out its preliminary findings this week, and Ofcom's final statement is due by mid-2027. Rules will take time, so your habits are the protection you have today."
+        },
+        {
+          "kind": "photo",
+          "query": "Smartphone",
+          "caption": "Subscribe for the next scam to know",
+          "say": "That is the whole routine: treat adverts as strangers, run the ten second check, never pay or log in through an advert, and report it. If this helped, subscribe to Plain Text Threats. Next, watch our video on the safe account scam, where fake bank calls push people into moving their own money."
+        }
+      ]
+    }
+  ]
+}
