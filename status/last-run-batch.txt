@@ -10,6 +10,40 @@
 ::warning::[gaming] REPEAT on YouTube: https://youtube.com/shorts/2C7EUqX4XM4 'Game Awards 2026: the six Game of the Year nominees' repeats https://youtube.com/shorts/cSJMONfvrpg - delete it in YouTube Studio
 ::warning::[gaming] REPEAT on YouTube: https://youtube.com/shorts/XJisQewanhU 'How Ocarina of Time's lock-on button works' repeats https://youtube.com/shorts/TWBOnw_0P-I - delete it in YouTube Studio
 [gaming] 31 videos on the channel, titles saved to youtube_titles.txt
+[cyber] rendered 022-old-iphone-updates (50.3s)
+Uploading to channel: Plain Text Threats
+  60%
+[cyber] uploaded **Old iPhone software: why apps stop working and updates matter** -> https://youtube.com/shorts/waREZ8D2Txs (scheduled 2026-12-06T17:07:00Z)
+[gaming] rendered long-form L005-hidden-difficulty-ai-director (5.7 min)
+Uploading to channel: Boss Room Archive
+  22%
+  44%
+  66%
+  88%
+  thumbnail set
+[gaming] uploaded long-form **Hidden difficulty in games: how Resident Evil 4 and Left 4 Dead adapt** -> https://youtu.be/ZVsRJeNi7n8 (scheduled 2026-12-07T16:07:00Z)
+[cyber] rendered long-form L006-marketplace-scams-fake-buyers-sellers (6.6 min)
+Uploading to channel: Plain Text Threats
+  17%
+  34%
+  52%
+  69%
+  87%
+  thumbnail set
+[cyber] uploaded long-form **Marketplace Scams: How Fake Buyers and Sellers Work, and How to Spot Them** -> https://youtu.be/Ccna7UdAIhg (scheduled 2026-12-07T15:07:00Z)
+[gaming] rendered g016-counter-strike-mod-history (37.2s)
+Uploading to channel: Boss Room Archive
+  77%
+[gaming] uploaded **Counter-Strike history: how a Half-Life mod became an esport** -> https://youtube.com/shorts/HcEdd8_de0Q (scheduled 2026-12-07T10:07:00Z)
+[media] steam: no trailer found for 'Roblox' (0 search hits)
+[gaming] rendered g017-roblox-history-dynablocks (39.8s)
+Uploading to channel: Boss Room Archive
+  63%
+[gaming] uploaded **Roblox history: how a physics lab became a game platform** -> https://youtube.com/shorts/f117ARNGw68 (scheduled 2026-12-07T19:07:00Z)
+[cyber] rendered 023-usb-risks (49.1s)
+Uploading to channel: Plain Text Threats
+  76%
+[cyber] uploaded **Unknown USB sticks and public chargers: what's the real risk?** -> https://youtube.com/shorts/fpvWInABmXA (scheduled 2026-12-07T08:07:00Z)
 daily upload budget (6) used; next run carries on
-scheduled up to: {"long-cyber": "2026-12-06T15:07:00+00:00", "long-gaming": "2026-12-06T16:07:00+00:00", "short-cyber": "2026-12-06T08:07:00+00:00", "short-gaming": "2026-12-06T19:07:00+00:00"}; uploads today 6/6
-run at 2026-12-06T07:07:04Z (batch)
+scheduled up to: {"long-cyber": "2026-12-07T15:07:00+00:00", "long-gaming": "2026-12-07T16:07:00+00:00", "short-cyber": "2026-12-07T08:07:00+00:00", "short-gaming": "2026-12-07T19:07:00+00:00"}; uploads today 6/6
+run at 2026-12-06T09:11:50Z (batch)
