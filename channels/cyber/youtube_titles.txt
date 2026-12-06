@@ -36,7 +36,6 @@ What a VPN hides from others, and what it doesn't
 Man-in-the-middle attacks in under a minute
 Before You Get Hacked: 5 Things to Set Up Now
 Free game cheats: how fake cheat downloads steal accounts
-SIM Swap Scams: How Criminals Steal Your Phone Number (and How to Stop It)
 Why Software Updates Matter: WannaCry and Your Old Devices
 Can quantum computers break RSA? What's real and what's hype
 Android malware that watches your screen: the permission to check
@@ -46,3 +45,4 @@ Password vault stolen? Why a strong master password still saves you
 Old iPhone software: why apps stop working and updates matter
 Marketplace Scams: How Fake Buyers and Sellers Work, and How to Spot Them
 Unknown USB sticks and public chargers: what's the real risk?
+SIM Swap Scams: How Criminals Steal Your Phone Number (and How to Stop It)
