@@ -10,6 +10,48 @@
 ::warning::[gaming] REPEAT on YouTube: https://youtube.com/shorts/2C7EUqX4XM4 'Game Awards 2026: the six Game of the Year nominees' repeats https://youtube.com/shorts/cSJMONfvrpg - delete it in YouTube Studio
 ::warning::[gaming] REPEAT on YouTube: https://youtube.com/shorts/XJisQewanhU 'How Ocarina of Time's lock-on button works' repeats https://youtube.com/shorts/TWBOnw_0P-I - delete it in YouTube Studio
 [gaming] 34 videos on the channel, titles saved to youtube_titles.txt
+/home/ubuntu/shorts-autopilot-2/.venv/lib/python3.12/site-packages/PIL/Image.py:1136: UserWarning: Palette images with Transparency expressed in bytes should be converted to RGBA images
+  warnings.warn(
+[cyber] rendered 024-ai-attacks-basics (52.6s)
+Uploading to channel: Plain Text Threats
+  52%
+[cyber] uploaded **AI-assisted attacks: why the basics still stop them** -> https://youtube.com/shorts/fYnAatEhJvk (scheduled 2026-12-07T17:07:00Z)
+[media] steam: no trailer found for "Marvel's Iron Man" (0 search hits)
+[media] steam: no trailer found for "Marvel's Iron Man" (0 search hits)
+[media] steam: no trailer found for 'Superman 64' (0 search hits)
+[media] steam: no trailer found for "Marvel's Iron Man" (0 search hits)
+[media] steam: no trailer found for "Marvel's Iron Man" (0 search hits)
+[gaming] rendered long-form L006-superhero-games-history-iron-man (5.5 min)
+Uploading to channel: Boss Room Archive
+  22%
+  44%
+  66%
+  89%
+  thumbnail set
+[gaming] uploaded long-form **Superhero game history: why they were bad, then great, and what Iron Man needs** -> https://youtu.be/SPtvRCXLKwM (scheduled 2026-12-08T16:07:00Z)
+[cyber] rendered long-form L007-social-media-scam-ads-fake-adverts (7.5 min)
+Uploading to channel: Plain Text Threats
+  15%
+  31%
+  47%
+  63%
+  79%
+  95%
+  thumbnail set
+[cyber] uploaded long-form **Scam Ads on Facebook and Instagram: How Fake Adverts Work and How to Spot Them** -> https://youtu.be/HgMh6UKny7c (scheduled 2026-12-08T15:07:00Z)
+[gaming] rendered g018-minecraft-creeper-mistake (38.6s)
+Uploading to channel: Boss Room Archive
+  68%
+[gaming] uploaded **Minecraft's creeper: the modeling mistake that became a mob** -> https://youtube.com/shorts/NnQJ2oePVkE (scheduled 2026-12-08T10:07:00Z)
+[media] steam: no trailer found for 'Super Mario Bros.' (0 search hits)
+[gaming] rendered g019-mario-flagpole-fireworks (35.9s)
+Uploading to channel: Boss Room Archive
+  70%
+[gaming] uploaded **Super Mario Bros. fireworks: the timer digit that decides** -> https://youtube.com/shorts/GPQl8DHcNyM (scheduled 2026-12-08T19:07:00Z)
+[cyber] rendered 025-breach-followup-scams (44.5s)
+Uploading to channel: Plain Text Threats
+  60%
+[cyber] uploaded **Breach follow-up scams: why the second call is the real risk** -> https://youtube.com/shorts/NWu0wQgm7do (scheduled 2026-12-08T08:07:00Z)
 daily upload budget (6) used; next run carries on
-scheduled up to: {"long-cyber": "2026-12-07T15:07:00+00:00", "long-gaming": "2026-12-07T16:07:00+00:00", "short-cyber": "2026-12-07T08:07:00+00:00", "short-gaming": "2026-12-07T19:07:00+00:00"}; uploads today 6/6
-run at 2026-12-07T07:07:04Z (batch)
+scheduled up to: {"long-cyber": "2026-12-08T15:07:00+00:00", "long-gaming": "2026-12-08T16:07:00+00:00", "short-cyber": "2026-12-08T08:07:00+00:00", "short-gaming": "2026-12-08T19:07:00+00:00"}; uploads today 6/6
+run at 2026-12-07T09:08:48Z (batch)

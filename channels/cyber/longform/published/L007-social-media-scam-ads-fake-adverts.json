@@ -266,5 +266,49 @@
         }
       ]
     }
-  ]
+  ],
+  "credits": [
+    "Smartphone: Wong J, Li X, Liu F, Yu H / CC BY 4.0 / Wikimedia Commons",
+    "Computer keyboard: W.carter / CC BY-SA 4.0 / Wikimedia Commons",
+    "Computer keyboard: Fredericknoronha / CC BY-SA 4.0 / Wikimedia Commons",
+    "Computer keyboard: Maksym Kozlenko / CC BY-SA 4.0 / Wikimedia Commons",
+    "Berlaymont building: Trougnouf (Benoit Brummer) / CC BY 4.0 / Wikimedia Commons",
+    "Berlaymont building: acediscovery / CC BY 4.0 / Wikimedia Commons",
+    "Berlaymont building: KenSwe72 / CC BY 4.0 / Wikimedia Commons",
+    "Mobile phone: Acabashi / CC BY-SA 4.0 / Wikimedia Commons",
+    "Credit card: Lotus Head from Johannesburg, Gauteng, South Africa / CC BY-SA 2.5 / Wikimedia Commons",
+    "Credit card: XoMEoX / CC BY 4.0 / Wikimedia Commons",
+    "Credit card: Inlineprogramming / CC BY-SA 4.0 / Wikimedia Commons",
+    "Online shopping: Bogdan Hoyaux / European Commission / CC BY 4.0 / Wikimedia Commons",
+    "Online shopping: Person Lin / CC BY-SA 2.0 / Wikimedia Commons",
+    "Online shopping: Faisal756 / CC BY-SA 4.0 / Wikimedia Commons",
+    "Magnifying glass: Heptagon / Public domain / Wikimedia Commons",
+    "Magnifying glass: AntanO / CC BY-SA 4.0 / Wikimedia Commons",
+    "Magnifying glass: Niabot / CC BY-SA 3.0 / Wikimedia Commons",
+    "Padlock: Petar Milošević / CC BY-SA 4.0 / Wikimedia Commons",
+    "Padlock: Trougnouf / CC BY 4.0 / Wikimedia Commons",
+    "Padlock: Superbass / CC BY-SA 3.0 / Wikimedia Commons",
+    "Telephone: Bray studio / Public Domain / Wikimedia Commons",
+    "Smartphone: Wong J, Li X, Liu F, Yu H / CC BY 4.0 / Wikimedia Commons",
+    "Palace of Westminster: DaniKauf / CC BY-SA 3.0 / Wikimedia Commons",
+    "Palace of Westminster: Diliff / CC BY-SA 2.5 / Wikimedia Commons",
+    "Palace of Westminster: Colin / CC BY-SA 4.0 / Wikimedia Commons",
+    "Smartphone: Skitterphoto / CC0 / Wikimedia Commons",
+    "Smartphone: Maps.interlude / CC BY 4.0 / Wikimedia Commons",
+    "Smartphone: The Tech Cheat / CC BY-SA 4.0 / Wikimedia Commons"
+  ],
+  "video_id": "HgMh6UKny7c",
+  "url": "https://youtu.be/HgMh6UKny7c",
+  "published_at": "2026-12-07T08:58:23+00:00",
+  "privacy": "scheduled 2026-12-08T15:07:00Z",
+  "duration_s": 447.9,
+  "chapter_starts": [
+    0.0,
+    75.9,
+    150.2,
+    216.1,
+    311.2,
+    376.3
+  ],
+  "scheduled_for": "2026-12-08T15:07:00+00:00"
 }
