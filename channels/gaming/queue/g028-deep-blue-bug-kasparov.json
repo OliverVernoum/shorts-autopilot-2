@@ -1,0 +1,58 @@
+{
+  "id": "g028-deep-blue-bug-kasparov",
+  "title": "Deep Blue vs Kasparov: the bug that may have rattled a champion",
+  "description": "In 1997 Deep Blue beat Garry Kasparov. A reported software bug in game one may have rattled him.",
+  "tags": [
+    "Deep Blue",
+    "Kasparov",
+    "chess",
+    "computer history",
+    "gaming history"
+  ],
+  "series_tag": "#G028",
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "A bug beat Kasparov?",
+      "sub": "Deep Blue, 1997",
+      "backdrop": "Chess pieces",
+      "say": "In 1997 a chess computer beat the world champion, and a reported bug may have helped."
+    },
+    {
+      "kind": "photo",
+      "query": "Garry Kasparov",
+      "caption": "Garry Kasparov",
+      "say": "Garry Kasparov had beaten IBM's machine a year earlier. In the 1997 rematch he won game one, but something odd happened late in that game."
+    },
+    {
+      "kind": "big",
+      "big": "One odd move",
+      "sub": "Deep Blue, game one",
+      "backdrop": "Chess pieces",
+      "say": "Deep Blue made a strange move that no human would choose. Kasparov feared it saw deeper than he could, and by game two he looked shaken."
+    },
+    {
+      "kind": "photo",
+      "query": "Deep Blue (chess computer)",
+      "caption": "IBM's Deep Blue",
+      "say": "A team member later said a software bug caused that move. When it hit a glitch, it picked a random one. Kasparov did not know that at the time."
+    },
+    {
+      "kind": "big",
+      "big": "3.5 to 2.5",
+      "sub": "IBM wins the match",
+      "backdrop": "Chess pieces",
+      "say": "Kasparov lost the match, 3.5 to 2.5."
+    },
+    {
+      "kind": "photo",
+      "query": "Chess",
+      "caption": "Engines never looked back",
+      "say": "Whether the bug mattered is debated, but chess engines never looked back. Follow for more."
+    }
+  ],
+  "sources": [
+    "https://www.nbcnews.com/tech/tech-news/glitch-may-have-helped-supercomputer-beat-chess-champ-historic-match-flna6206532",
+    "https://www.ibm.com/it-it/history/deep-blue"
+  ]
+}

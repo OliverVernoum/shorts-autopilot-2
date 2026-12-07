@@ -1,0 +1,77 @@
+{
+  "id": "033-card-vs-transfer",
+  "title": "Pay by credit card, not bank transfer: the UK protection gap",
+  "description": "Why a credit card payment often gives you more protection than a bank transfer or debit card on bigger online purchases.",
+  "tags": [
+    "Section 75",
+    "online shopping safety",
+    "credit card protection",
+    "bank transfer scams",
+    "UK consumer rights"
+  ],
+  "series_tag": "#033",
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "Same price, less risk",
+      "sub": "how you pay matters",
+      "backdrop": "Credit card",
+      "say": "Two people buy the same bargain online. One pays by credit card, one by bank transfer. Only one has a strong safety net."
+    },
+    {
+      "kind": "photo",
+      "query": "Credit card",
+      "caption": "Credit card protection",
+      "say": "In the UK, Section 75 of the Consumer Credit Act can make your card provider jointly responsible if an item costing between one hundred and thirty thousand pounds is not delivered or is not as described."
+    },
+    {
+      "kind": "versus",
+      "left": {
+        "label": "Weaker",
+        "items": [
+          "Bank transfer to a stranger",
+          "Gift cards",
+          "Crypto payments"
+        ]
+      },
+      "right": {
+        "label": "Stronger",
+        "items": [
+          "Credit card",
+          "Approved payment services",
+          "Pay on collection"
+        ]
+      },
+      "backdrop": "Banknote",
+      "say": "Bank transfers to strangers are hard to reverse, and gift cards and crypto are worse. Cards and trusted payment services give you a route to a refund."
+    },
+    {
+      "kind": "photo",
+      "query": "Smartphone",
+      "caption": "Fake shops want transfers",
+      "say": "A shop that insists on a transfer for a console or a phone is a red flag. Real shops take cards."
+    },
+    {
+      "kind": "quiz",
+      "question": "Safest way to pay a stranger online?",
+      "options": [
+        "Bank transfer",
+        "Credit card",
+        "Gift card"
+      ],
+      "answer": 1,
+      "backdrop": "Credit card",
+      "say": "So, which of these is safest? The credit card, because it can offer protection."
+    },
+    {
+      "kind": "photo",
+      "query": "Receipt",
+      "caption": "Keep your receipts",
+      "say": "Use a credit card when you can, and keep your receipts. Follow for more."
+    }
+  ],
+  "sources": [
+    "https://www.which.co.uk/consumer-rights/regulation/section-75-of-the-consumer-credit-act-aRZIu0r3DBKi",
+    "https://www.moneysavingexpert.com/credit-cards/refunds-and-protection/"
+  ]
+}

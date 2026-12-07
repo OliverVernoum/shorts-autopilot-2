@@ -1,0 +1,62 @@
+{
+  "id": "032-bin-identity-theft",
+  "title": "Your bin can leak your identity: what to shred and what to bin",
+  "description": "Old letters, statements and gadgets can hand fraudsters your details. Learn what to shred and how to dispose of it safely.",
+  "tags": [
+    "identity theft",
+    "shredding documents",
+    "UK fraud",
+    "data protection",
+    "household security"
+  ],
+  "series_tag": "#032",
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "Your bin talks",
+      "sub": "what you throw out can help thieves",
+      "backdrop": "Rubbish bin",
+      "say": "Fraudsters do not always hack you. Sometimes they just read what you put in the bin."
+    },
+    {
+      "kind": "photo",
+      "query": "Paper shredder",
+      "caption": "Shred, do not just tear",
+      "say": "A name, address and date of birth on a bank letter can help someone open accounts in your name. A cross-cut shredder turns paper into tiny confetti that is far harder to reassemble than torn halves."
+    },
+    {
+      "kind": "steps",
+      "steps": [
+        "Bank and card statements",
+        "Pre-approved credit offers",
+        "Medical and tax letters",
+        "Envelopes with your address"
+      ],
+      "backdrop": "Letter",
+      "say": "Shred bank letters, credit offers, medical and tax paperwork. Even an addressed envelope helps a fraudster build a picture of you."
+    },
+    {
+      "kind": "photo",
+      "query": "Hard disk drive",
+      "caption": "Old drives hold old secrets",
+      "say": "Old laptops and drives need proper wiping before they go. Deleting files is not enough, so use the maker's reset tool or physically destroy a drive you will not reuse."
+    },
+    {
+      "kind": "big",
+      "big": "Fraud checks",
+      "sub": "review statements monthly",
+      "backdrop": "Credit card",
+      "say": "If you ever see unfamiliar accounts or credit searches, report it to your bank and the credit reference agencies."
+    },
+    {
+      "kind": "photo",
+      "query": "Envelope",
+      "caption": "Addressed envelopes count too",
+      "say": "Shredding takes two minutes and costs very little. Follow for the next safety habit."
+    }
+  ],
+  "sources": [
+    "https://www.cifas.org.uk/",
+    "https://www.actionfraud.police.uk/"
+  ]
+}

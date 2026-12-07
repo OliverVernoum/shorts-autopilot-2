@@ -1,0 +1,73 @@
+{
+  "id": "034-contactless-myths",
+  "title": "Contactless card skimming: do RFID wallets really help?",
+  "description": "A look at what contactless card skimming can and cannot do, and the easier protections that actually matter.",
+  "tags": [
+    "contactless cards",
+    "RFID myths",
+    "card fraud",
+    "UK banking",
+    "payment security"
+  ],
+  "series_tag": "#034",
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "Is your card sniffable?",
+      "sub": "contactless myths checked",
+      "backdrop": "Contactless payment",
+      "say": "Can a thief steal money from your wallet just by walking past? Mostly, no, and the reason is clever."
+    },
+    {
+      "kind": "photo",
+      "query": "Contactless payment",
+      "caption": "Works only up close",
+      "say": "A contactless card must be within a few centimetres of a reader. Each payment also uses a one-time code, so copied data cannot simply be replayed as a new payment."
+    },
+    {
+      "kind": "versus",
+      "left": {
+        "label": "Myth",
+        "items": [
+          "Walk-by theft is common",
+          "Shielded wallets are essential"
+        ]
+      },
+      "right": {
+        "label": "Fact",
+        "items": [
+          "Risk is very low",
+          "A lost card matters more"
+        ]
+      },
+      "backdrop": "Wallet",
+      "say": "Fraud reports point to lost and stolen cards, and to phishing, as the bigger problems. A shielded wallet solves a rare problem."
+    },
+    {
+      "kind": "photo",
+      "query": "Banknote",
+      "caption": "Limits protect you",
+      "say": "In the UK, contactless payments have a per-payment limit of one hundred pounds, and cards ask for your PIN every so often. Banks generally refund payments you did not make."
+    },
+    {
+      "kind": "steps",
+      "steps": [
+        "Freeze lost cards in the app",
+        "Switch on payment alerts",
+        "Check statements weekly"
+      ],
+      "backdrop": "Credit card",
+      "say": "Better habits are freezing a lost card in your banking app, turning on payment alerts and checking statements."
+    },
+    {
+      "kind": "photo",
+      "query": "Wallet",
+      "caption": "Spend on better habits",
+      "say": "Save the money on gadgets and use alerts instead. Follow for more."
+    }
+  ],
+  "sources": [
+    "https://www.ukfinance.org.uk/press/press-releases/contactless-limit-increase-100-15-october",
+    "https://www.actionfraud.police.uk/"
+  ]
+}

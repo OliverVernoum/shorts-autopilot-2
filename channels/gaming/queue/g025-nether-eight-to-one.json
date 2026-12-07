@@ -1,0 +1,70 @@
+{
+  "id": "g025-nether-eight-to-one",
+  "title": "Minecraft Nether portals: why one step equals eight blocks",
+  "description": "Minecraft Nether portal travel: why 1 block in the Nether equals 8 in the Overworld, and how to build a fast highway.",
+  "tags": [
+    "Minecraft",
+    "Nether",
+    "Nether portal",
+    "game mechanics",
+    "gaming facts"
+  ],
+  "series_tag": "#G025",
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "1 step = 8 blocks",
+      "sub": "the Nether shortcut",
+      "backdrop": "Lava lake",
+      "say": "Walk ten steps in the Nether and you cross eighty blocks back home. Here is the rule behind it, and how to use it."
+    },
+    {
+      "kind": "game",
+      "query": "Minecraft",
+      "caption": "Official trailer footage",
+      "say": "Minecraft's Nether is a smaller mirror of the Overworld. Its coordinates are squeezed by a factor of eight, so distance shrinks the moment you step through a portal. It is one of the cheapest fast travel tricks in the game."
+    },
+    {
+      "kind": "bars",
+      "bars": [
+        {
+          "label": "Nether walk",
+          "value": 100
+        },
+        {
+          "label": "Overworld equal",
+          "value": 800
+        }
+      ],
+      "unit": "blocks",
+      "title": "Same trip, two worlds",
+      "backdrop": "Obsidian",
+      "say": "Walk a hundred blocks in the Nether and you have covered eight hundred in the Overworld. That is why players build their travel highways down there."
+    },
+    {
+      "kind": "photo",
+      "query": "Obsidian",
+      "caption": "Portal frames are obsidian",
+      "say": "Portals link by position, not by magic. Build two portals badly out of line and the game may connect you somewhere you never planned."
+    },
+    {
+      "kind": "steps",
+      "steps": [
+        "Write down your base position",
+        "Divide it by eight",
+        "Build the return portal there"
+      ],
+      "backdrop": "Netherrack",
+      "say": "So the trick is simple. Pick a spot, divide by eight, and build your second portal there."
+    },
+    {
+      "kind": "photo",
+      "query": "Netherrack",
+      "caption": "Netherrack fills the Nether",
+      "say": "Share this with someone still walking everywhere."
+    }
+  ],
+  "sources": [
+    "https://minecraft.wiki/w/Tutorial%3ANether_hub"
+  ]
+}

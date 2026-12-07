@@ -1,0 +1,57 @@
+{
+  "id": "g031-minecraft-far-lands-glitch",
+  "title": "Minecraft Far Lands: the glitch that broke the world's terrain",
+  "description": "Minecraft's Far Lands were a terrain generation glitch far from spawn, created by number precision limits and later removed.",
+  "tags": [
+    "Minecraft",
+    "Far Lands",
+    "glitch",
+    "game mechanics",
+    "gaming history"
+  ],
+  "series_tag": "#G031",
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "The Far Lands",
+      "sub": "where Minecraft broke",
+      "backdrop": "Mountain range",
+      "say": "Walk far enough in old Minecraft and the world turns to wild, stretched walls. These are the Far Lands."
+    },
+    {
+      "kind": "game",
+      "query": "Minecraft",
+      "caption": "Official trailer footage",
+      "say": "Minecraft builds terrain from smooth number patterns. Far from spawn, in early versions, the math lost precision and shapes stretched into huge ridges."
+    },
+    {
+      "kind": "big",
+      "big": "12.5 million",
+      "sub": "blocks from spawn",
+      "backdrop": "Mountain range",
+      "say": "It began roughly twelve and a half million blocks out. That would take real players hundreds of hours of walking, and the closer you get, the weirder it looks."
+    },
+    {
+      "kind": "photo",
+      "query": "Mountain range",
+      "caption": "Terrain stretched like this",
+      "say": "Mojang removed the glitch in 2011, and some players missed it. Fans still bring it back with mods, just to explore its wild cliffs and floating shapes."
+    },
+    {
+      "kind": "big",
+      "big": "Glitch to landmark",
+      "sub": "now mostly gone",
+      "backdrop": "Mountain range",
+      "say": "A numbers limit created a famous place."
+    },
+    {
+      "kind": "photo",
+      "query": "Perlin noise",
+      "caption": "Smooth noise, stretched",
+      "say": "Share this with a Minecraft explorer who loves strange places."
+    }
+  ],
+  "sources": [
+    "https://minecraft.wiki/w/Far_Lands_(Java_Edition)"
+  ]
+}

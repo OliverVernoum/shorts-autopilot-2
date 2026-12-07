@@ -1,0 +1,54 @@
+{
+  "id": "g030-psycho-mantis-memory-card",
+  "title": "Metal Gear Solid's Psycho Mantis: the boss that reads your save data",
+  "description": "Metal Gear Solid's Psycho Mantis boss reads your memory card, and you must swap controller ports to beat him.",
+  "tags": [
+    "Metal Gear Solid",
+    "Psycho Mantis",
+    "PlayStation",
+    "Hideo Kojima",
+    "boss fights"
+  ],
+  "series_tag": "#G030",
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "He reads your save data",
+      "sub": "Psycho Mantis, 1998",
+      "backdrop": "PlayStation memory card",
+      "say": "This boss reads your mind. Metal Gear Solid's Psycho Mantis actually checks your memory card."
+    },
+    {
+      "kind": "photo",
+      "query": "PlayStation memory card",
+      "caption": "A PlayStation memory card",
+      "say": "On the original PlayStation, the game looks at other saved games on your memory card. If it finds certain Konami ones, he comments on them."
+    },
+    {
+      "kind": "game",
+      "query": "Metal Gear Solid",
+      "caption": "Official trailer footage",
+      "say": "He also makes your controller vibrate, claiming it is mind control. And your own moves seem to be read, so he dodges every shot you aim at him."
+    },
+    {
+      "kind": "steps",
+      "steps": [
+        "Unplug controller one",
+        "Plug into port two",
+        "His mind reading fails"
+      ],
+      "backdrop": "Video game controller",
+      "say": "The fix is a design joke. Unplug the controller from the first port and plug it into the second. He can no longer read you."
+    },
+    {
+      "kind": "photo",
+      "say": "A brilliant fourth-wall break from Hideo Kojima. Few games since have teased players so cleverly. Follow for more strange boss tricks.",
+      "query": "Hideo Kojima",
+      "caption": "Hideo Kojima, series creator"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Psycho_Mantis",
+    "https://www.destructoid.com/the-memory-card-03-the-encounter-with-psycho-mantis/"
+  ]
+}

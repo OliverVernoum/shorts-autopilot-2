@@ -1,0 +1,69 @@
+{
+  "id": "g026-fortnite-battle-royale-origin",
+  "title": "Fortnite history: the battle royale mode built as a side project",
+  "description": "How Fortnite began as a co-op builder, and how Epic added a free battle royale mode in 2017 that took over.",
+  "tags": [
+    "Fortnite",
+    "Epic Games",
+    "battle royale",
+    "gaming history",
+    "PUBG"
+  ],
+  "series_tag": "#G026",
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "Fortnite's side project",
+      "sub": "became the main event",
+      "backdrop": "Epic Games",
+      "say": "Fortnite was never meant to be a battle royale. The mode that made it famous started as a side project."
+    },
+    {
+      "kind": "game",
+      "query": "Fortnite",
+      "caption": "Official trailer footage",
+      "say": "Epic first launched Fortnite in 2017 as a paid co-op game about building forts and fending off monsters. It struggled to find a big crowd."
+    },
+    {
+      "kind": "timeline",
+      "events": [
+        {
+          "year": "Jul 2017",
+          "text": "Co-op mode launches"
+        },
+        {
+          "year": "Sep 2017",
+          "text": "Free battle royale arrives"
+        },
+        {
+          "year": "2018",
+          "text": "Mobile and huge growth"
+        }
+      ],
+      "backdrop": "Video game controller",
+      "say": "Then PUBG's success showed what players wanted. Epic reportedly built its own version in about two months, according to its developers and released it free."
+    },
+    {
+      "kind": "photo",
+      "query": "Video game controller",
+      "caption": "Free and everywhere",
+      "say": "Free to play changed everything. Anyone with a console or a PC could drop in, and the building mechanic gave fights a twist rivals lacked. Matches stayed quick, and friends could join in seconds."
+    },
+    {
+      "kind": "big",
+      "big": "Side mode wins",
+      "sub": "Fortnite today",
+      "backdrop": "Epic Games",
+      "say": "The side mode now outshines the game it was attached to. It turned a modest launch into one of the biggest games on the planet."
+    },
+    {
+      "kind": "photo",
+      "query": "Epic Games",
+      "caption": "Epic Games headquarters",
+      "say": "Follow for more origin stories."
+    }
+  ],
+  "sources": [
+    "https://www.pcgamer.com/fortnite-battle-royale-was-developed-in-just-two-months-and-wasnt-originally-going-to-be-free-to-play"
+  ]
+}

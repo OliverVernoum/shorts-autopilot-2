@@ -1,0 +1,62 @@
+{
+  "id": "036-sextortion-email-bluff",
+  "title": "The 'I recorded you' email that quotes your password: a bluff",
+  "description": "Mass sextortion emails claim to have footage of you and quote an old password. Learn why it is a bluff and what to do.",
+  "tags": [
+    "sextortion email",
+    "scam email",
+    "data breach",
+    "email security",
+    "report phishing"
+  ],
+  "series_tag": "#036",
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "It knows my password?",
+      "sub": "the 'I filmed you' email",
+      "backdrop": "Email",
+      "say": "An email says it has filmed you, quotes your password and demands payment. Take a breath, because it is almost always a bluff."
+    },
+    {
+      "kind": "photo",
+      "query": "Computer keyboard",
+      "caption": "Where the password came from",
+      "say": "The password is usually from an old data breach, sold in bulk. The criminals have no footage, they just sent the same message to millions."
+    },
+    {
+      "kind": "steps",
+      "steps": [
+        "Do not pay or reply",
+        "Change that old password",
+        "Switch on two-step login",
+        "Report the email"
+      ],
+      "backdrop": "Envelope",
+      "say": "Do not pay or reply. Change any account that used that password, switch on two-step login, and report the email."
+    },
+    {
+      "kind": "photo",
+      "query": "Laptop computer",
+      "caption": "Report suspicious emails",
+      "say": "In the UK, forward suspicious emails to report at phishing dot gov dot uk."
+    },
+    {
+      "kind": "big",
+      "big": "A bluff, not proof",
+      "sub": "if it names you, still check",
+      "backdrop": "Email",
+      "say": "If the password is current, change it everywhere it was used, then keep calm."
+    },
+    {
+      "kind": "photo",
+      "query": "Padlock",
+      "caption": "Keep calm, then lock up",
+      "say": "Fear is how the scam works. If you feel in danger, contact the police. Follow for more."
+    }
+  ],
+  "sources": [
+    "https://www.ncsc.gov.uk/collection/phishing-scams/report-scam-email",
+    "https://www.actionfraud.police.uk/"
+  ]
+}

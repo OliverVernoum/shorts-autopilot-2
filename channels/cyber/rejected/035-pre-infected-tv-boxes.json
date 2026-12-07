@@ -1,0 +1,72 @@
+{
+  "id": "035-pre-infected-tv-boxes",
+  "title": "Cheap streaming boxes: how a bargain TV box can come pre-infected",
+  "description": "Some unbranded streaming boxes arrive with malware built in. Learn how to spot the risk and what to buy instead.",
+  "tags": [
+    "smart TV security",
+    "streaming box",
+    "Android TV",
+    "IoT security",
+    "BadBox"
+  ],
+  "series_tag": "#035",
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "Free TV, hidden cost",
+      "sub": "cheap boxes can come infected",
+      "backdrop": "Television set",
+      "say": "That cheap box promising every channel free might arrive already compromised, before you even plug it in."
+    },
+    {
+      "kind": "photo",
+      "query": "Set-top box",
+      "caption": "Off-brand boxes worry experts",
+      "say": "In 2025 the FBI warned about unbranded Android streaming boxes sold online that came with malware or picked it up during setup, quietly turning home connections into tools for criminals."
+    },
+    {
+      "kind": "versus",
+      "left": {
+        "label": "Warning signs",
+        "items": [
+          "Promises free premium channels",
+          "No known brand",
+          "Sold on odd websites"
+        ]
+      },
+      "right": {
+        "label": "Safer",
+        "items": [
+          "Known maker",
+          "Updates provided",
+          "Official store apps"
+        ]
+      },
+      "backdrop": "Remote control",
+      "say": "Warning signs are free premium channels, no known brand and strange sellers. Safer boxes come from known makers with regular updates."
+    },
+    {
+      "kind": "photo",
+      "query": "Router",
+      "caption": "Your network is exposed",
+      "say": "A compromised box sits on your home network, so keep guests and smart devices on a separate guest network if your router offers one."
+    },
+    {
+      "kind": "big",
+      "big": "Not sure? Unplug",
+      "sub": "and stop using it",
+      "backdrop": "Television set",
+      "say": "If a box seems suspicious, unplug it and return it for a refund. A factory reset may not remove malware built into the firmware."
+    },
+    {
+      "kind": "photo",
+      "query": "Television set",
+      "caption": "Stick to trusted brands",
+      "say": "Your TV deserves better. Follow for more."
+    }
+  ],
+  "sources": [
+    "https://www.ic3.gov/PSA/2025/PSA250605",
+    "https://www.ncsc.gov.uk/guidance/smart-devices-in-the-home"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "g029-street-fighter-combo-bug",
+  "title": "Street Fighter II combos: the accidental bug that made a genre",
+  "description": "Street Fighter II's combo system wasn't planned. Capcom noticed it in testing and kept it, changing fighting games.",
+  "tags": [
+    "Street Fighter II",
+    "Capcom",
+    "combos",
+    "fighting games",
+    "gaming history"
+  ],
+  "series_tag": "#G029",
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "Combos were a bug",
+      "sub": "Street Fighter II, 1991",
+      "backdrop": "Arcade cabinet",
+      "say": "Fighting game combos were reportedly not designed. They began as a quirk that Capcom chose to keep."
+    },
+    {
+      "kind": "photo",
+      "query": "Street Fighter II arcade",
+      "caption": "The 1991 arcade game",
+      "say": "In the arcade original, an attack that landed could leave the opponent in hitstun just long enough for a second hit to connect before they recovered. It was reportedly unplanned."
+    },
+    {
+      "kind": "steps",
+      "steps": [
+        "Hit lands",
+        "Rival still reeling",
+        "Next hit connects"
+      ],
+      "backdrop": "Arcade cabinet",
+      "say": "Developers reportedly spotted it in testing and chose to leave it in. Players then found ways to chain moves together on purpose."
+    },
+    {
+      "kind": "game",
+      "query": "Street Fighter 6",
+      "caption": "Official trailer footage",
+      "say": "Today combos are the heart of the genre, from tiny two-hit strings to flashy long chains. Modern entries are built entirely around the idea, with training modes that teach it."
+    },
+    {
+      "kind": "photo",
+      "say": "One happy accident spawned decades of fighting games. Share this with your sparring partner.",
+      "query": "Capcom",
+      "caption": "Capcom made Street Fighter II"
+    }
+  ],
+  "sources": [
+    "https://www.ggrecon.com/articles/how-street-fighter-2-accidentally-invented-combos/",
+    "https://gameinformer.com/feature/2022/12/27/returning-to-round-one-the-history-of-street-fighter"
+  ]
+}

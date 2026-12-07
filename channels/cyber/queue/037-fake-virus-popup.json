@@ -1,0 +1,62 @@
+{
+  "id": "037-fake-virus-popup",
+  "title": "Fake virus pop-up with a phone number? Close it, do not call",
+  "description": "A flashing browser warning with a helpline number is a scam. Learn how to close it safely and what to do if you called.",
+  "tags": [
+    "fake virus warning",
+    "tech support scam",
+    "browser pop-up",
+    "remote access scam",
+    "scam prevention"
+  ],
+  "series_tag": "#037",
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "Virus warning on screen?",
+      "sub": "the phone number is the trap",
+      "backdrop": "Computer monitor",
+      "say": "A red screen shouts that your computer is infected and tells you to call a number now. It is a scam page, not your antivirus."
+    },
+    {
+      "kind": "photo",
+      "query": "Laptop computer",
+      "caption": "Browsers cannot scan you",
+      "say": "A website cannot scan your computer for viruses. Real security software does not ask you to phone anyone from a web page."
+    },
+    {
+      "kind": "steps",
+      "steps": [
+        "Do not call the number",
+        "Close the tab or browser",
+        "Restart if it will not close",
+        "Run your real antivirus"
+      ],
+      "backdrop": "Computer monitor",
+      "say": "Do not call. Close the tab or browser, restart if it will not close, then run your real antivirus."
+    },
+    {
+      "kind": "photo",
+      "query": "Telephone",
+      "caption": "The call is the con",
+      "say": "On the phone, scammers ask you to install remote access software and then pay for fake fixes. Never allow a stranger to control your computer."
+    },
+    {
+      "kind": "big",
+      "big": "Already called?",
+      "sub": "disconnect, then ring your bank",
+      "backdrop": "Telephone",
+      "say": "If you already gave access, disconnect from the internet, tell your bank and change passwords from another device."
+    },
+    {
+      "kind": "photo",
+      "query": "Computer monitor",
+      "caption": "Pause, then close",
+      "say": "Pause, close and carry on. Follow for more."
+    }
+  ],
+  "sources": [
+    "https://www.ncsc.gov.uk/collection/phishing-scams",
+    "https://www.actionfraud.police.uk/"
+  ]
+}

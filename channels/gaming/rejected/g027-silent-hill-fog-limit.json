@@ -1,0 +1,63 @@
+{
+  "id": "g027-silent-hill-fog-limit",
+  "title": "Silent Hill's fog: the PlayStation limit that made it scary",
+  "description": "Silent Hill's famous fog hid the PlayStation's draw distance limits, and became the series' signature horror tool.",
+  "tags": [
+    "Silent Hill",
+    "PlayStation",
+    "horror games",
+    "game dev tricks",
+    "Konami"
+  ],
+  "series_tag": "#G027",
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "That fog hid a limit",
+      "sub": "and made it scarier",
+      "backdrop": "Foggy street",
+      "say": "Silent Hill's famous fog was reportedly not only an art choice. It hid what the PlayStation could not draw."
+    },
+    {
+      "kind": "photo",
+      "query": "PlayStation (original)",
+      "caption": "Sony's first PlayStation",
+      "say": "The 1999 original ran on the first PlayStation. Drawing a whole town at once was too much for it, so distant buildings would pop in awkwardly and spoil the mood."
+    },
+    {
+      "kind": "versus",
+      "left": {
+        "label": "Problem",
+        "items": [
+          "Short draw distance",
+          "Buildings popping in"
+        ]
+      },
+      "right": {
+        "label": "Result",
+        "items": [
+          "Fog everywhere",
+          "Constant dread"
+        ]
+      },
+      "backdrop": "Foggy street",
+      "say": "Thick fog and darkness let the team cut how much the console drew. A technical fix turned into the series' look, and later games kept it."
+    },
+    {
+      "kind": "game",
+      "query": "Silent Hill f",
+      "caption": "Official trailer footage",
+      "say": "The developers leaned in. What you cannot see makes you imagine something worse, and the radio static adds to that dread. Fear came from what the console could not show."
+    },
+    {
+      "kind": "photo",
+      "say": "Limits can make a classic. Which game's weakness became its charm? Tell me below.",
+      "query": "Fog",
+      "caption": "Fog does the hiding"
+    }
+  ],
+  "sources": [
+    "https://www.gamespot.com/articles/silent-hill-15th-anniversary-retrospective/1100-6419889/",
+    "https://en.wikipedia.com/wiki/Silent_Hill_1"
+  ]
+}
