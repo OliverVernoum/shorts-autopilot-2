@@ -43,6 +43,9 @@ The Safe Account Scam: How Fake Bank Calls Work and How to Stop One
 Fake authenticator apps: how to spot fakes in an app store
 Password vault stolen? Why a strong master password still saves you
 Marketplace Scams: How Fake Buyers and Sellers Work, and How to Spot Them
-Unknown USB sticks and public chargers: what's the real risk?
 SIM Swap Scams: How Criminals Steal Your Phone Number (and How to Stop It)
 Old iPhone software: why apps stop working and updates matter
+Unknown USB sticks and public chargers: what's the real risk?
+AI-assisted attacks: why the basics still stop them
+Scam Ads on Facebook and Instagram: How Fake Adverts Work and How to Spot Them
+Breach follow-up scams: why the second call is the real risk
