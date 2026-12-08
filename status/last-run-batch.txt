@@ -4,48 +4,12 @@
 ::warning::[cyber] REPEAT on YouTube: https://youtube.com/shorts/SlTtgcm3S0c 'Man-in-the-middle attacks in under a minute' repeats https://youtube.com/shorts/APjC1iCOI3U - delete it in YouTube Studio
 ::warning::[cyber] REPEAT on YouTube: https://youtube.com/shorts/jJTfSJHslH4 'The 5 stages of a ransomware attack, and how to stop each' repeats https://youtube.com/shorts/fKP19_xSQZ0 - delete it in YouTube Studio
 ::warning::[cyber] REPEAT on YouTube: https://youtube.com/shorts/nUuom7QoH_8 'How passwords actually get stolen — and the 4 habits that stop it' repeats https://youtube.com/shorts/9bNtOeEj6zc - delete it in YouTube Studio
-[cyber] 51 videos on the channel, titles saved to youtube_titles.txt
+[cyber] 54 videos on the channel, titles saved to youtube_titles.txt
 ::warning::[gaming] REPEAT on YouTube: https://youtube.com/shorts/4ZVtQMQma5E 'GTA VI: the 13-year wait, in one timeline' repeats https://youtube.com/shorts/QyV4CiN4e7E - delete it in YouTube Studio
 ::warning::[gaming] REPEAT on YouTube: https://youtube.com/shorts/ZaKreSxk6Sk 'Pac-Man's ghosts aren't random. Each has a rule' repeats https://youtube.com/shorts/v7ctFYwg11o - delete it in YouTube Studio
 ::warning::[gaming] REPEAT on YouTube: https://youtube.com/shorts/2C7EUqX4XM4 'Game Awards 2026: the six Game of the Year nominees' repeats https://youtube.com/shorts/cSJMONfvrpg - delete it in YouTube Studio
 ::warning::[gaming] REPEAT on YouTube: https://youtube.com/shorts/XJisQewanhU 'How Ocarina of Time's lock-on button works' repeats https://youtube.com/shorts/TWBOnw_0P-I - delete it in YouTube Studio
-[gaming] 37 videos on the channel, titles saved to youtube_titles.txt
-[cyber] rendered 026-key-copying (50.0s)
-Uploading to channel: Plain Text Threats
-  65%
-[cyber] uploaded **Can a photo of your keys be copied? What's real and what to do** -> https://youtube.com/shorts/MQ5hkisr8VI (scheduled 2026-12-08T17:07:00Z)
-[gaming] rendered long-form L007-why-you-die-behind-walls-counter-strike-netcode (4.7 min)
-Uploading to channel: Boss Room Archive
-  19%
-  38%
-  57%
-  76%
-  95%
-  thumbnail set
-[gaming] uploaded long-form **Why you die behind walls: how Counter-Strike netcode and tick rate really work** -> https://youtu.be/g8I8l00cKYs (scheduled 2026-12-09T16:07:00Z)
-[cyber] rendered long-form L008-stolen-phone-first-hour-protect-accounts (7.4 min)
-Uploading to channel: Plain Text Threats
-  14%
-  29%
-  44%
-  58%
-  73%
-  88%
-  thumbnail set
-[cyber] uploaded long-form **Phone Stolen? The First Hour That Protects Your Money and Accounts** -> https://youtu.be/vITf7WXMoMY (scheduled 2026-12-09T15:07:00Z)
-[gaming] rendered g020-doom-fake-3d (37.7s)
-Uploading to channel: Boss Room Archive
-  73%
-[gaming] uploaded **How Doom faked 3D: why you can't stack rooms** -> https://youtube.com/shorts/V0nO3oACShs (scheduled 2026-12-09T10:07:00Z)
-[media] steam: no trailer found for 'Pokemon HeartGold and SoulSilver' (0 search hits)
-[gaming] rendered g021-pokemon-gold-silver-iwata (37.5s)
-Uploading to channel: Boss Room Archive
-  83%
-[gaming] uploaded **Pokémon Gold and Silver: the programmer who fit two regions** -> https://youtube.com/shorts/MsgUOhq4Hlo (scheduled 2026-12-09T19:07:00Z)
-[cyber] rendered 027-pension-scams (51.0s)
-Uploading to channel: Plain Text Threats
-  58%
-[cyber] uploaded **Pension scams: the UK rule that makes cold calls a red flag** -> https://youtube.com/shorts/_lN-PFgEjOY (scheduled 2026-12-09T08:07:00Z)
+[gaming] 40 videos on the channel, titles saved to youtube_titles.txt
 daily upload budget (6) used; next run carries on
 scheduled up to: {"long-cyber": "2026-12-09T15:07:00+00:00", "long-gaming": "2026-12-09T16:07:00+00:00", "short-cyber": "2026-12-09T08:07:00+00:00", "short-gaming": "2026-12-09T19:07:00+00:00"}; uploads today 6/6
-run at 2026-12-08T09:08:43Z (batch)
+run at 2026-12-08T10:07:05Z (batch)
