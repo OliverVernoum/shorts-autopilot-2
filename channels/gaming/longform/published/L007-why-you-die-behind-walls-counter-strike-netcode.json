@@ -247,5 +247,45 @@
         }
       ]
     }
-  ]
+  ],
+  "credits": [
+    "Counter-Strike 2: Valve / Public domain / Wikimedia Commons",
+    "Counter-Strike 2: Yannick Croissant / CC BY 2.0 / Wikimedia Commons",
+    "Counter-Strike 2: xReDeYe / CC BY 2.0 / Wikimedia Commons",
+    "Intel Extreme Masters: Krigore / CC BY-SA 4.0 / Wikimedia Commons",
+    "Intel Extreme Masters: ESL / Public domain / Wikimedia Commons",
+    "Intel Extreme Masters: Patrick H~ / CC BY 2.0 / Wikimedia Commons",
+    "Computer mouse: Original:  Alexander Klepnev\nDerivative work:  IamMM / CC BY-SA 4.0 / Wikimedia Commons",
+    "Computer mouse: FASTILY / CC BY-SA 4.0 / Wikimedia Commons",
+    "Computer mouse: Pittigrilli / CC BY-SA 4.0 / Wikimedia Commons",
+    "Server rack: Abigor / CC BY-SA 3.0 / Wikimedia Commons",
+    "Server rack: Federal Bureau of Investigation / Public domain / Wikimedia Commons",
+    "Server rack: Trique303 / CC BY-SA 4.0 / Wikimedia Commons",
+    "Ethernet cable: Raimond Spekking / CC BY-SA 4.0 / Wikimedia Commons",
+    "Ethernet cable: Pittigrilli / CC BY-SA 4.0 / Wikimedia Commons",
+    "Hourglass: User:S Sepp / CC BY-SA 3.0 / Wikimedia Commons",
+    "Hourglass: Aaaatu / CC BY-SA 4.0 / Wikimedia Commons",
+    "Hourglass: Wikimedia Commons / CC BY 4.0 / Wikimedia Commons",
+    "Corner of a building: Basile Morin / CC BY-SA 4.0 / Wikimedia Commons",
+    "Corner of a building: Frank Schulenburg / CC BY-SA 4.0 / Wikimedia Commons",
+    "Stopwatch: Ansgar Koreng / CC BY-SA 4.0 / Wikimedia Commons",
+    "Stopwatch: Ikonicstopwatch / CC BY-SA 4.0 / Wikimedia Commons",
+    "Stopwatch: Srini297 / CC BY-SA 4.0 / Wikimedia Commons",
+    "Footage: Counter-Strike 2 trailer, (c) Valve, via Steam",
+    "Footage: Counter-Strike 2 trailer, (c) Valve, via Steam"
+  ],
+  "video_id": "g8I8l00cKYs",
+  "url": "https://youtu.be/g8I8l00cKYs",
+  "published_at": "2026-12-08T08:30:51+00:00",
+  "privacy": "scheduled 2026-12-09T16:07:00Z",
+  "duration_s": 284.7,
+  "chapter_starts": [
+    0.0,
+    45.5,
+    100.3,
+    154.8,
+    205.6,
+    252.7
+  ],
+  "scheduled_for": "2026-12-09T16:07:00+00:00"
 }
