@@ -1,0 +1,281 @@
+{
+  "id": "L009-minecraft-world-generation-seed-noise",
+  "title": "Minecraft world generation: how one seed builds endless worlds",
+  "description": "How does Minecraft build endless land from a single number? This video explains Minecraft world generation, seeds, chunks and Perlin noise, then traces the idea back through Elite, Rogue and No Man's Sky. You will see why a seed can rebuild the same terrain on demand, how biomes, caves and ores are layered on top, and where the world's real limits are.",
+  "tags": [
+    "Minecraft",
+    "Minecraft world generation",
+    "Minecraft seeds",
+    "procedural generation",
+    "Perlin noise",
+    "game development",
+    "Elite",
+    "No Man's Sky",
+    "roguelike",
+    "gaming history"
+  ],
+  "thumb_text": "One number, endless world",
+  "thumb_highlight": "endless",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Perlin_noise"
+  ],
+  "chapters": [
+    {
+      "title": "One number, endless world",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "One number, endless world",
+          "sub": "how Minecraft builds terrain",
+          "backdrop": "Mountain range",
+          "say": "Minecraft keeps building land that nobody ever drew, and that raises a fair question. How does a game do that? In this video you will learn the number that starts every world, the math that shapes the hills, and the old tricks behind it."
+        },
+        {
+          "kind": "game",
+          "query": "Minecraft",
+          "caption": "Minecraft",
+          "say": "Minecraft was created by Markus Persson, known as Notch, and first appeared publicly in 2009. Microsoft later bought its studio, Mojang, in 2014 for two and a half billion dollars, and Microsoft reported in 2023 that it had passed three hundred million copies sold. Yet almost none of its land was placed by a person."
+        },
+        {
+          "kind": "photo",
+          "query": "Mountain range",
+          "caption": "A real mountain range",
+          "say": "Think about how a real mountain range looks. It is not random, and it is not designed either. It has big shapes, smaller ridges on those shapes, and tiny bumps on those ridges. A game that wants believable land has to copy that pattern, and Minecraft does it with a number."
+        },
+        {
+          "kind": "game",
+          "query": "Minecraft",
+          "caption": "Minecraft",
+          "say": "Every Minecraft world starts with a seed. In the Java edition it is a very large whole number. The game does not store a finished planet in that number. It stores a recipe starter, so that the same land can be rebuilt again and again, exactly as before."
+        }
+      ]
+    },
+    {
+      "title": "Noise, not randomness",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Noise, not randomness",
+          "sub": "why the land looks natural",
+          "backdrop": "Hills landscape",
+          "say": "Here is the catch that surprises people. If the game simply rolled dice for every block, you would get a messy storm of stone and air. Real-looking land needs a smarter kind of random. That is the next piece of the puzzle."
+        },
+        {
+          "kind": "photo",
+          "query": "Dice",
+          "caption": "Plain dice",
+          "say": "Dice are pure chance. Roll one for each block of ground and neighboring blocks would have no connection, so you would get cliffs next to pits next to towers. Pure randomness looks like static, and no player would call that a landscape."
+        },
+        {
+          "kind": "clip",
+          "query": "Perlin noise",
+          "caption": "Perlin noise",
+          "say": "The fix is called gradient noise, and the best known version is Perlin noise. Ken Perlin developed it in 1983, after his work on the film Tron, because computer graphics looked too clean and fake. He received an Academy Award for technical achievement for it in 1997. It produces values that change smoothly from place to place."
+        },
+        {
+          "kind": "steps",
+          "steps": [
+            "Pick a smooth wave of hills",
+            "Add a smaller, bumpier wave",
+            "Add a tiny rough wave",
+            "Stack them into one height"
+          ],
+          "backdrop": "Rolling hills",
+          "say": "Games then stack several layers of this noise, each one finer than the last. The first layer sets big mountains and valleys. The next adds ridges. The last adds small bumps. Add them together and you get something that looks a lot like real ground. Minecraft's generator uses noise in this family, though it has been tuned many times over the years."
+        },
+        {
+          "kind": "photo",
+          "query": "Coastline",
+          "caption": "A rugged coastline",
+          "say": "Nature does the same thing. A coastline has big bays, smaller coves, and tiny rocks, and each scale looks a bit like the others. That repeated detail is exactly what layered noise imitates, and it is why generated land feels natural instead of random."
+        }
+      ]
+    },
+    {
+      "title": "Building a chunk at a time",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Building a chunk at a time",
+          "sub": "the world appears as you walk",
+          "backdrop": "Graph paper",
+          "say": "So the seed and the noise can describe the whole planet. But no computer builds an infinite planet at once. The trick is to build only what you are standing near, and to do it just in time."
+        },
+        {
+          "kind": "game",
+          "query": "Minecraft",
+          "caption": "Minecraft",
+          "say": "Minecraft divides the world into chunks. Each chunk is a square column sixteen blocks wide and sixteen blocks long. As you walk, the game loads the chunks around you, based on your render distance, and builds any chunk that has never existed before."
+        },
+        {
+          "kind": "steps",
+          "steps": [
+            "You walk toward new ground",
+            "The game finds an empty chunk",
+            "Seed and noise shape the terrain",
+            "The finished chunk is saved"
+          ],
+          "backdrop": "Hiking trail",
+          "say": "Here is the loop. Because the seed always gives the same answer for the same spot, the game can make each chunk on demand. Once you have visited it, the chunk is saved, along with every change you made. The seed only matters for places nobody has been."
+        },
+        {
+          "kind": "photo",
+          "query": "Graph paper",
+          "caption": "Graph paper grid",
+          "say": "If you picture graph paper, each small square is a chunk and the seed is the rule for filling in each one. Two players with the same seed and the same game version get matching land, which is why people can share a seed with friends and see the same hills."
+        },
+        {
+          "kind": "versus",
+          "left": {
+            "label": "Store everything",
+            "items": [
+              "Huge save files",
+              "Fixed world size",
+              "Slow to share"
+            ]
+          },
+          "right": {
+            "label": "Use a seed",
+            "items": [
+              "Tiny starting number",
+              "Rebuilt on demand",
+              "Easy to share"
+            ]
+          },
+          "backdrop": "Hard disk drive",
+          "say": "That is the big win. Storing every block of a giant planet would swamp a computer. A seed trades storage for math. The game keeps only your changes and rebuilds the rest, which is cheap, fast and shareable."
+        }
+      ]
+    },
+    {
+      "title": "Biomes, caves and ores",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Biomes, caves and ores",
+          "sub": "the details that make it playable",
+          "backdrop": "Cave interior",
+          "say": "Smooth hills alone would be boring. What makes a Minecraft world worth exploring is what sits inside and on top of the land, and it is built in passes, one layer after another."
+        },
+        {
+          "kind": "game",
+          "query": "Minecraft",
+          "caption": "Minecraft",
+          "say": "Biomes were a later addition. They arrived with Beta 1.8 in 2011, the update that introduced the biome system. The generator uses extra noise for things like temperature and rainfall to decide which biome a spot belongs to."
+        },
+        {
+          "kind": "photo",
+          "query": "Stalactite",
+          "caption": "A cave with stalactites",
+          "say": "Caves come next. The game carves tunnels and open caverns out of the solid ground using more noise, then lays down water and lava. Later updates reworked caves heavily, but the idea stayed the same: start with solid rock and cut shapes out of it."
+        },
+        {
+          "kind": "game",
+          "query": "Minecraft",
+          "caption": "Ores underground",
+          "say": "Then come the ores. Resources like coal, iron and diamond are scattered through the rock by rules that depend on height, so the rare ones sit deep down. It is designed randomness, a set of odds shaped to push you to dig."
+        },
+        {
+          "kind": "timeline",
+          "events": [
+            {
+              "year": "2009",
+              "text": "First public Minecraft"
+            },
+            {
+              "year": "2011",
+              "text": "Beta 1.8 adds biomes"
+            },
+            {
+              "year": "2011",
+              "text": "Full release, November"
+            },
+            {
+              "year": "2014",
+              "text": "Microsoft buys Mojang"
+            },
+            {
+              "year": "2021",
+              "text": "Taller worlds in 1.18"
+            }
+          ],
+          "backdrop": "Notebook and pencil",
+          "say": "The tools kept growing. The game launched fully in November 2011. In late 2021 version 1.18 stretched the build height so worlds run from minus sixty-four up to three hundred twenty, giving deeper caves and taller mountains than before."
+        }
+      ]
+    },
+    {
+      "title": "Older than Minecraft",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Older than Minecraft",
+          "sub": "the long history of generated worlds",
+          "backdrop": "Old computer",
+          "say": "Minecraft did not invent any of this. Developers have been making computers draw worlds from tiny rules for over forty years, and the reason was almost always the same: not enough memory."
+        },
+        {
+          "kind": "photo",
+          "query": "BBC Micro",
+          "caption": "A BBC Micro",
+          "say": "Elite came out in 1984 on computers like the BBC Micro. Its creators, David Braben and Ian Bell, wanted a huge galaxy, but there was no room to store it. So they generated the planets from a short sequence of numbers, and the same numbers gave every player the same galaxy."
+        },
+        {
+          "kind": "game",
+          "query": "No Man's Sky",
+          "caption": "No Man's Sky",
+          "say": "The same idea powers No Man's Sky, released in 2016. Its developers said the universe holds about eighteen quintillion planets, generated from a seed and never stored. Whether you find that thrilling or overwhelming, it is Elite's trick scaled up with modern hardware."
+        },
+        {
+          "kind": "quiz",
+          "question": "What makes two worlds match?",
+          "options": [
+            "The same seed",
+            "The same player name",
+            "The same screen size"
+          ],
+          "answer": 0,
+          "backdrop": "Dice",
+          "say": "Quick check. What makes two Minecraft worlds match? The answer is the same seed, along with the same game version. Your name and screen size make no difference to the land. The recipe starter is the only thing that matters."
+        },
+        {
+          "kind": "game",
+          "query": "Rogue",
+          "caption": "Rogue",
+          "say": "Before any of them, Rogue in 1980 made random dungeons that were different every run. That idea is why the word roguelike exists. Seeds, noise and chunks are all answers to one question: how do you make a lot from a little?"
+        }
+      ]
+    },
+    {
+      "title": "Where the world ends",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Where the world ends",
+          "sub": "limits that remain",
+          "backdrop": "Horizon at sea",
+          "say": "So is a Minecraft world truly infinite? Not quite, and the edge tells you something about how the whole system works."
+        },
+        {
+          "kind": "game",
+          "query": "Minecraft",
+          "caption": "Minecraft",
+          "say": "In the Java edition the world border sits about thirty million blocks from the center in each direction. That is far beyond anything you could walk, but it is a limit, and the game stays playable only because it builds just the land around you."
+        },
+        {
+          "kind": "big",
+          "big": "Not stored",
+          "sub": "a small number and good math",
+          "backdrop": "Night sky stars",
+          "say": "The real lesson is that endless does not mean stored. It means the game can answer a question about any spot on demand. A single number and a few layers of smooth noise are enough to make a world that feels bigger than any map anyone could draw."
+        },
+        {
+          "kind": "game",
+          "query": "Minecraft",
+          "caption": "Minecraft",
+          "say": "If you enjoyed this, subscribe to Boss Room Archive. Next up we look at the history of Red Dead Redemption and how Rockstar built its Wild West, plus the hidden systems that make that world feel alive. See you there."
+        }
+      ]
+    }
+  ]
+}
