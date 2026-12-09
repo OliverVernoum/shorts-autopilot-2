@@ -33,7 +33,6 @@ Counter-Strike history: how a Half-Life mod became an esport
 Hidden difficulty in games: how Resident Evil 4 and Left 4 Dead adapt
 Roblox history: how a physics lab became a game platform
 Why you die behind walls: how Counter-Strike netcode and tick rate really work
-How Doom faked 3D: why you can't stack rooms
 Pokémon Gold and Silver: the programmer who fit two regions
 Minecraft's creeper: the modeling mistake that became a mob
 Superhero game history: why they were bad, then great, and what Iron Man needs
@@ -41,3 +40,4 @@ Super Mario Bros. fireworks: the timer digit that decides
 Coyote time and jump buffering: the forgiving controls hidden in platformers
 Resident Evil's doors: the animation that hid the loading
 The Konami code: why a testing shortcut escaped into games
+How Doom faked 3D: why you can't stack rooms
