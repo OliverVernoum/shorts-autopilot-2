@@ -38,3 +38,6 @@ Pokémon Gold and Silver: the programmer who fit two regions
 Minecraft's creeper: the modeling mistake that became a mob
 Superhero game history: why they were bad, then great, and what Iron Man needs
 Super Mario Bros. fireworks: the timer digit that decides
+Coyote time and jump buffering: the forgiving controls hidden in platformers
+Resident Evil's doors: the animation that hid the loading
+The Konami code: why a testing shortcut escaped into games

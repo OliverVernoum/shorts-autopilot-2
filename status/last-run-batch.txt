@@ -4,56 +4,12 @@
 ::warning::[cyber] REPEAT on YouTube: https://youtube.com/shorts/SlTtgcm3S0c 'Man-in-the-middle attacks in under a minute' repeats https://youtube.com/shorts/APjC1iCOI3U - delete it in YouTube Studio
 ::warning::[cyber] REPEAT on YouTube: https://youtube.com/shorts/jJTfSJHslH4 'The 5 stages of a ransomware attack, and how to stop each' repeats https://youtube.com/shorts/fKP19_xSQZ0 - delete it in YouTube Studio
 ::warning::[cyber] REPEAT on YouTube: https://youtube.com/shorts/nUuom7QoH_8 'How passwords actually get stolen — and the 4 habits that stop it' repeats https://youtube.com/shorts/9bNtOeEj6zc - delete it in YouTube Studio
-[cyber] 54 videos on the channel, titles saved to youtube_titles.txt
+[cyber] 57 videos on the channel, titles saved to youtube_titles.txt
 ::warning::[gaming] REPEAT on YouTube: https://youtube.com/shorts/4ZVtQMQma5E 'GTA VI: the 13-year wait, in one timeline' repeats https://youtube.com/shorts/QyV4CiN4e7E - delete it in YouTube Studio
 ::warning::[gaming] REPEAT on YouTube: https://youtube.com/shorts/ZaKreSxk6Sk 'Pac-Man's ghosts aren't random. Each has a rule' repeats https://youtube.com/shorts/v7ctFYwg11o - delete it in YouTube Studio
 ::warning::[gaming] REPEAT on YouTube: https://youtube.com/shorts/2C7EUqX4XM4 'Game Awards 2026: the six Game of the Year nominees' repeats https://youtube.com/shorts/cSJMONfvrpg - delete it in YouTube Studio
 ::warning::[gaming] REPEAT on YouTube: https://youtube.com/shorts/XJisQewanhU 'How Ocarina of Time's lock-on button works' repeats https://youtube.com/shorts/TWBOnw_0P-I - delete it in YouTube Studio
-[gaming] 40 videos on the channel, titles saved to youtube_titles.txt
-/home/ubuntu/shorts-autopilot-2/.venv/lib/python3.12/site-packages/PIL/Image.py:1136: UserWarning: Palette images with Transparency expressed in bytes should be converted to RGBA images
-  warnings.warn(
-/home/ubuntu/shorts-autopilot-2/.venv/lib/python3.12/site-packages/PIL/Image.py:1136: UserWarning: Palette images with Transparency expressed in bytes should be converted to RGBA images
-  warnings.warn(
-/home/ubuntu/shorts-autopilot-2/.venv/lib/python3.12/site-packages/PIL/Image.py:1136: UserWarning: Palette images with Transparency expressed in bytes should be converted to RGBA images
-  warnings.warn(
-[cyber] rendered 028-wipe-old-phone (45.9s)
-Uploading to channel: Plain Text Threats
-  68%
-[cyber] uploaded **Selling an old phone? How to wipe it properly first** -> https://youtube.com/shorts/d-pgBhBv6U0 (scheduled 2026-12-09T17:07:00Z)
-[media] steam: no trailer found for 'Super Mario Bros.' (0 search hits)
-[media] steam: no trailer found for 'Super Mario Bros.' (0 search hits)
-[media] steam: no trailer found for 'Super Mario Bros.' (0 search hits)
-[gaming] rendered long-form L008-forgiving-platformer-controls-coyote-time (4.6 min)
-Uploading to channel: Boss Room Archive
-  15%
-  31%
-  47%
-  63%
-  79%
-  95%
-  thumbnail set
-[gaming] uploaded long-form **Coyote time and jump buffering: the forgiving controls hidden in platformers** -> https://youtu.be/5tTtJXvenIY (scheduled 2026-12-10T16:07:00Z)
-[cyber] rendered long-form L009-uk-ransomware-payment-ban-explained (7.0 min)
-Uploading to channel: Plain Text Threats
-  15%
-  31%
-  46%
-  62%
-  77%
-  93%
-  thumbnail set
-[cyber] uploaded long-form **UK Ransomware Payment Ban Explained: What It Means for You** -> https://youtu.be/a8TnQsX9RX4 (scheduled 2026-12-10T15:07:00Z)
-[gaming] rendered g022-resident-evil-door-loading (34.3s)
-Uploading to channel: Boss Room Archive
-  96%
-[gaming] uploaded **Resident Evil's doors: the animation that hid the loading** -> https://youtube.com/shorts/EPk6UjBs2ZU (scheduled 2026-12-10T10:07:00Z)
-[gaming] rendered g023-konami-code-gradius (36.8s)
-Uploading to channel: Boss Room Archive
-[gaming] uploaded **The Konami code: why a testing shortcut escaped into games** -> https://youtube.com/shorts/yzv8HGrHsZY (scheduled 2026-12-10T19:07:00Z)
-[cyber] rendered 029-hacked-account-recovery (44.2s)
-Uploading to channel: Plain Text Threats
-  69%
-[cyber] uploaded **Social account hacked? The first 5 things to do, in order** -> https://youtube.com/shorts/J78DEC_ruIg (scheduled 2026-12-10T08:07:00Z)
+[gaming] 43 videos on the channel, titles saved to youtube_titles.txt
 daily upload budget (6) used; next run carries on
 scheduled up to: {"long-cyber": "2026-12-10T15:07:00+00:00", "long-gaming": "2026-12-10T16:07:00+00:00", "short-cyber": "2026-12-10T08:07:00+00:00", "short-gaming": "2026-12-10T19:07:00+00:00"}; uploads today 6/6
-run at 2026-12-09T09:05:46Z (batch)
+run at 2026-12-09T09:07:04Z (batch)
