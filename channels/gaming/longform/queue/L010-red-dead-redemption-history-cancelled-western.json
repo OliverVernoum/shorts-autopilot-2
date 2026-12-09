@@ -1,0 +1,310 @@
+{
+  "id": "L010-red-dead-redemption-history-cancelled-western",
+  "title": "Red Dead Redemption history: how a cancelled Capcom western became a classic",
+  "description": "Red Dead Redemption history from cancelled Capcom western to Rockstar classic. This video traces Red Dead Revolver, Angel Studios, Rockstar San Diego and the RAGE engine, and its arrival on PC in October 2024. You will learn why the original project was rescued, how Dead Eye and honor were built, and how Undead Nightmare came to be.",
+  "tags": [
+    "Red Dead Redemption",
+    "Red Dead Redemption history",
+    "Red Dead Revolver",
+    "Rockstar San Diego",
+    "Capcom",
+    "RAGE engine",
+    "Dead Eye",
+    "Undead Nightmare",
+    "Red Dead Redemption PC",
+    "gaming history"
+  ],
+  "thumb_text": "Cancelled then rescued",
+  "thumb_highlight": "Cancelled",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Red_Dead_Revolver",
+    "https://en.wikipedia.org/wiki/Development_of_Red_Dead_Redemption",
+    "https://en.wikipedia.org/wiki/Red_Dead_Redemption",
+    "https://store.steampowered.com/app/2668510/Red_Dead_Redemption/"
+  ],
+  "chapters": [
+    {
+      "title": "A western nobody wanted",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Saved from the bin",
+          "sub": "Red Dead Redemption",
+          "backdrop": "Revolver pistol",
+          "say": "Red Dead Redemption reached PC in October 2024, fourteen years after launch. But this classic began as a game that was cancelled, unplayable and nearly forgotten. In this video you will learn how a rescued western became one of the biggest series ever made."
+        },
+        {
+          "kind": "game",
+          "query": "Red Dead Redemption",
+          "caption": "Red Dead Redemption",
+          "say": "It is easy to think this series was always a sure thing. It was not. Behind that sunset and that horse is a messy story involving a Japanese publisher, a small studio in California, and a very lucky acquisition."
+        },
+        {
+          "kind": "photo",
+          "query": "Saguaro cactus",
+          "caption": "A desert landscape",
+          "say": "Stay with me to the end, because the best twist comes last: the engineering trick that makes a horse feel alive. First, we go back to the year 2000, long before John Marston ever rode into Mexico."
+        },
+        {
+          "kind": "game",
+          "query": "Red Dead Revolver",
+          "caption": "Red Dead Revolver",
+          "say": "This is where it all started, a shooter called Red Dead Revolver. It is rough, stylized and very different from what came later. Yet every Red Dead game since traces its roots straight back to this one."
+        }
+      ]
+    },
+    {
+      "title": "Capcom's cancelled shooter",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Capcom's gamble",
+          "sub": "the year 2000",
+          "backdrop": "Video game cartridge",
+          "say": "So how did a Japanese publisher end up making a western? Here is the part nobody expects. It started with a game port, a pitch about police officers, and a studio that could not quite meet its publisher's hopes."
+        },
+        {
+          "kind": "photo",
+          "query": "Nintendo 64",
+          "caption": "A Nintendo 64 console",
+          "say": "According to Wikipedia's account, Angel Studios began work under Capcom's funding. The two companies had already worked together on the Nintendo 64 version of Resident Evil 2, and that partnership grew into a brand new project."
+        },
+        {
+          "kind": "steps",
+          "steps": [
+            "Capcom pitches a police shooter",
+            "The idea becomes a western",
+            "Angel Studios builds it",
+            "Development turns troubled"
+          ],
+          "backdrop": "Film clapperboard",
+          "say": "Capcom's Yoshiki Okamoto first pitched the idea as a SWAT game, then it shifted to a western theme. Capcom announced it in March 2002. Development was troubled, partly because of cultural differences between the companies, and the game was reportedly unplayable."
+        },
+        {
+          "kind": "game",
+          "query": "Red Dead Revolver",
+          "caption": "Red Dead Revolver",
+          "say": "The build was in such bad shape that few people expected it to ship. And then something changed that had nothing to do with the game itself. A different company was about to walk into the story."
+        }
+      ]
+    },
+    {
+      "title": "Rockstar steps in",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Rockstar steps in",
+          "sub": "2002 to 2004",
+          "backdrop": "Handshake",
+          "say": "Chapter two begins with a business deal, not a gunfight. In November 2002, Take-Two Interactive, the parent company of Rockstar Games, bought Angel Studios, and the team was renamed Rockstar San Diego."
+        },
+        {
+          "kind": "photo",
+          "query": "Take-Two Interactive",
+          "caption": "A video game publisher office",
+          "say": "Then came a surprise. After Yoshiki Okamoto left Capcom, Capcom cancelled the game in August 2003. Rockstar acquired the rights that December and revived it, so a cancelled western got a second chance."
+        },
+        {
+          "kind": "game",
+          "query": "Red Dead Revolver",
+          "caption": "Red Dead Revolver",
+          "say": "It reached shelves on May 4, 2004, in North America for the PlayStation 2 and Xbox. It was a linear third person shooter about a bounty hunter named Red Harlow, set in the American frontier of the 1880s."
+        },
+        {
+          "kind": "bars",
+          "title": "Revolver sales",
+          "bars": [
+            {
+              "label": "June 2004",
+              "value": 140000
+            },
+            {
+              "label": "July 2010",
+              "value": 920000
+            }
+          ],
+          "backdrop": "Wooden saloon door",
+          "say": "It sold modestly. NPD figures cited by Wikipedia say about 140,000 copies in June 2004, and roughly 920,000 lifetime by July 2010. Not a flop, but nobody called it a phenomenon. Yet Rockstar kept the idea alive."
+        }
+      ]
+    },
+    {
+      "title": "The open world gamble",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "A bigger idea",
+          "sub": "Redemption begins",
+          "backdrop": "Open prairie",
+          "say": "Here is the real turning point. The team in San Diego did not make a Revolver sequel. They made something far larger, and it needed technology Rockstar had been building for years."
+        },
+        {
+          "kind": "photo",
+          "query": "Table tennis",
+          "caption": "A table tennis match",
+          "say": "That technology is the Rockstar Advanced Game Engine, known as RAGE. It was used from Rockstar's Table Tennis in 2006 onward. A sports game quietly became the base for a whole open world western."
+        },
+        {
+          "kind": "game",
+          "query": "Red Dead Redemption",
+          "caption": "Red Dead Redemption",
+          "say": "Full development began in 2006. Around a thousand people worked on the game over five years, led by a core team of about 180 at Rockstar San Diego. That is a huge effort for a series most players had ignored."
+        },
+        {
+          "kind": "big",
+          "big": "1,500 pages",
+          "sub": "the script alone",
+          "backdrop": "Stack of paper",
+          "say": "Dan Houser, Michael Unsworth and Christian Cantamessa wrote a script of roughly 1,500 pages over two years. That is the length of a very long novel, written over two years."
+        },
+        {
+          "kind": "game",
+          "query": "Red Dead Redemption",
+          "caption": "John Marston on horseback",
+          "say": "The game was announced on February 3, 2009. It slipped from an April 2010 target, and finally launched on May 18, 2010 in North America. After all that delay, expectations were enormous."
+        }
+      ]
+    },
+    {
+      "title": "Systems that sold the West",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Why it felt alive",
+          "sub": "systems behind the myth",
+          "backdrop": "Horse in a field",
+          "say": "Now to the engineering trick I promised. The reason the frontier feels so convincing is not one big feature. It is a handful of small systems that all talk to each other."
+        },
+        {
+          "kind": "game",
+          "query": "Red Dead Redemption",
+          "caption": "Red Dead Redemption gunfight",
+          "say": "First, Dead Eye. It slows time so you can mark targets, then fires at every marked spot in quick succession. It upgrades as you progress, turning a shooter into a cinematic duel, and it became a defining part of the series."
+        },
+        {
+          "kind": "versus",
+          "left": {
+            "label": "Honor goes up",
+            "items": [
+              "Capture outlaws alive",
+              "Help strangers",
+              "Townsfolk greet you"
+            ]
+          },
+          "right": {
+            "label": "Honor goes down",
+            "items": [
+              "Murder",
+              "Break the law",
+              "Shops may refuse you"
+            ]
+          },
+          "backdrop": "Sheriff badge",
+          "say": "Then there is honor. Capturing an outlaw alive or saving a stranger raises it, and murder lowers it. It changes how people react to you. High honor brings greetings and some discounts, while low honor can make people nervous and even close shops."
+        },
+        {
+          "kind": "photo",
+          "query": "Horse",
+          "caption": "A horse in a field",
+          "say": "Underneath, the engine uses RAGE together with Euphoria and the Bullet physics engine. Euphoria drives animation in the moment, so a stumbling horse or a falling enemy reacts to the world instead of playing one fixed clip."
+        },
+        {
+          "kind": "game",
+          "query": "Red Dead Redemption",
+          "caption": "Red Dead Redemption riding",
+          "say": "Put together, those systems made the world feel less like scenery and more like a place with rules. That is the real secret behind its success, and it is a lesson the whole industry copied."
+        }
+      ]
+    },
+    {
+      "title": "The ending and the nightmare",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "1911",
+          "sub": "a frontier ending",
+          "backdrop": "Railway track",
+          "say": "The story takes place in 1911, at the decline of the American frontier, with an epilogue that jumps to 1914. That setting is the point. This is a western about the west disappearing."
+        },
+        {
+          "kind": "photo",
+          "query": "Mexico",
+          "caption": "A Mexican desert landscape",
+          "say": "Marston is pulled into a fictional state called Nuevo Paraiso, caught between a colonel and a rebel leader in a civil war. Notice how the story keeps a sense of change and loss, even in its biggest action moments."
+        },
+        {
+          "kind": "game",
+          "query": "Red Dead Redemption: Undead Nightmare",
+          "caption": "Undead Nightmare",
+          "say": "Then Rockstar did something wild. On October 26, 2010, Undead Nightmare arrived, a zombie apocalypse set in a non canonical alternate reality, with John searching for a cure. It started as DLC and later became a standalone release."
+        },
+        {
+          "kind": "quiz",
+          "question": "What did Rockstar's engine start with?",
+          "options": [
+            "Table Tennis",
+            "A racing game",
+            "A zombie game"
+          ],
+          "answer": 0,
+          "backdrop": "Table tennis racket",
+          "say": "Quick check before the final chapter. Which game first used the Rockstar Advanced Game Engine, the technology under Red Dead Redemption? Think about the sports title I mentioned earlier. The answer is Table Tennis."
+        }
+      ]
+    },
+    {
+      "title": "From rescue to legacy",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "The comeback",
+          "sub": "why it still matters",
+          "backdrop": "Trophy",
+          "say": "So what happened to that rescued project? It scored 95 on Metacritic for the PlayStation 3 and Xbox 360 versions, which is described as universal acclaim. Not bad for a series that began as a cancelled game."
+        },
+        {
+          "kind": "game",
+          "query": "Red Dead Redemption 2",
+          "caption": "Red Dead Redemption 2",
+          "say": "Red Dead Redemption 2 followed in October 2018, and the first game alone had sold over 25 million copies by December 2024, according to Wikipedia. The rescue paid off enormously."
+        },
+        {
+          "kind": "photo",
+          "query": "Steam Deck",
+          "caption": "A handheld PC",
+          "say": "And that is why it keeps finding new players. It reached PC in October 2024, while older fans see how far a once unplayable western has travelled."
+        },
+        {
+          "kind": "timeline",
+          "events": [
+            {
+              "year": "2000",
+              "text": "Capcom and Angel begin"
+            },
+            {
+              "year": "2003",
+              "text": "Cancelled, then rescued"
+            },
+            {
+              "year": "2004",
+              "text": "Red Dead Revolver"
+            },
+            {
+              "year": "2010",
+              "text": "Red Dead Redemption"
+            }
+          ],
+          "backdrop": "Old western town",
+          "say": "The whole story fits on one line. Begun in 2000, cancelled and rescued in 2003, released as Revolver in 2004, and reborn as Redemption in 2010. Few games have such a strange path from the bin to the top."
+        },
+        {
+          "kind": "big",
+          "big": "Subscribe",
+          "sub": "next: the Table Tennis engine story",
+          "backdrop": "Vintage newspaper",
+          "say": "If you enjoyed this history, subscribe to Boss Room Archive. Next, we look deeper at the RAGE engine, from Table Tennis to Rockstar's biggest open worlds. See you there."
+        }
+      ]
+    }
+  ]
+}
