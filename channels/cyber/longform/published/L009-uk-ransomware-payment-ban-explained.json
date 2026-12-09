@@ -311,5 +311,52 @@
         }
       ]
     }
-  ]
+  ],
+  "credits": [
+    "Palace of Westminster: DaniKauf / CC BY-SA 3.0 / Wikimedia Commons",
+    "Palace of Westminster: Diliff / CC BY-SA 2.5 / Wikimedia Commons",
+    "Palace of Westminster: Colin / CC BY-SA 4.0 / Wikimedia Commons",
+    "Hospital: Ready Street / CC BY-SA 4.0 / Wikimedia Commons",
+    "British Library: Patche99z / CC BY-SA 3.0 / Wikimedia Commons",
+    "British Library: Original authors were the barons and King John of England. U / Public domain / Wikimedia Commons",
+    "British Library: Fred Cherrygarden / CC BY-SA 4.0 / Wikimedia Commons",
+    "Royal Mail van: NI Greenways / CC BY 3.0 / Wikimedia Commons",
+    "Hospital corridor: Eyluleyel / CC BY-SA 4.0 / Wikimedia Commons",
+    "Hospital corridor: Nalbarian / CC BY-SA 4.0 / Wikimedia Commons",
+    "Hospital corridor: Rich Tea / CC BY-SA 2.0 / Wikimedia Commons",
+    "Office building: Senior Airman Cherise Vaught / Public domain / Wikimedia Commons",
+    "Laptop computer: Carissa Rogers / CC BY 2.0 / Wikimedia Commons",
+    "Laptop computer: KK IN HK / CC BY-SA 4.0 / Wikimedia Commons",
+    "Laptop computer: Bruce Turner from AustinTX / CC BY 2.0 / Wikimedia Commons",
+    "Email: Simon Edwards Esq / Public domain / Wikimedia Commons",
+    "Email: ChatGPT / Public domain / Wikimedia Commons",
+    "Email: Haldu / Public domain / Wikimedia Commons",
+    "Data center: Wikideas1 / CC0 / Wikimedia Commons",
+    "Server room: Indrajit Das / CC BY-SA 3.0 / Wikimedia Commons",
+    "Server room: Esquilo / CC BY-SA 3.0 / Wikimedia Commons",
+    "Server room: Carl Lender from Sunrise, USA / CC BY 2.0 / Wikimedia Commons",
+    "External hard drive: Sgroey / CC BY-SA 4.0 / Wikimedia Commons",
+    "External hard drive: Editor182 (talk) / Public domain / Wikimedia Commons",
+    "Padlock: 2016Believe2016 / CC BY-SA 4.0 / Wikimedia Commons",
+    "Computer keyboard: W.carter / CC BY-SA 4.0 / Wikimedia Commons",
+    "Computer keyboard: Fredericknoronha / CC BY-SA 4.0 / Wikimedia Commons",
+    "Computer keyboard: Maksym Kozlenko / CC BY-SA 4.0 / Wikimedia Commons",
+    "Smartphone: Skitterphoto / CC0 / Wikimedia Commons",
+    "Smartphone: Maps.interlude / CC BY 4.0 / Wikimedia Commons",
+    "Smartphone: The Tech Cheat / CC BY-SA 4.0 / Wikimedia Commons"
+  ],
+  "video_id": "a8TnQsX9RX4",
+  "url": "https://youtu.be/a8TnQsX9RX4",
+  "published_at": "2026-12-09T08:54:27+00:00",
+  "privacy": "scheduled 2026-12-10T15:07:00Z",
+  "duration_s": 421.9,
+  "chapter_starts": [
+    0.0,
+    65.0,
+    150.9,
+    209.8,
+    291.5,
+    370.4
+  ],
+  "scheduled_for": "2026-12-10T15:07:00+00:00"
 }
