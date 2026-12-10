@@ -263,5 +263,47 @@
         }
       ]
     }
-  ]
+  ],
+  "credits": [
+    "Web browser: Muhammad Rafizeldi / CC BY-SA 4.0 / Wikimedia Commons",
+    "Computer mouse: Original:  Alexander Klepnev\nDerivative work:  IamMM / CC BY-SA 4.0 / Wikimedia Commons",
+    "Computer mouse: FASTILY / CC BY-SA 4.0 / Wikimedia Commons",
+    "Computer mouse: Pittigrilli / CC BY-SA 4.0 / Wikimedia Commons",
+    "Laptop computer: Carissa Rogers / CC BY 2.0 / Wikimedia Commons",
+    "Laptop computer: KK IN HK / CC BY-SA 4.0 / Wikimedia Commons",
+    "Laptop computer: Bruce Turner from AustinTX / CC BY 2.0 / Wikimedia Commons",
+    "Search engine: Wikimedia France / CC BY-SA 4.0 / Wikimedia Commons",
+    "Laptop keyboard: Pittigrilli / CC0 / Wikimedia Commons",
+    "Padlock: Petar Milošević / CC BY-SA 4.0 / Wikimedia Commons",
+    "Padlock: Trougnouf / CC BY 4.0 / Wikimedia Commons",
+    "Padlock: Superbass / CC BY-SA 3.0 / Wikimedia Commons",
+    "Lock and key: Swethasakthivel / CC0 / Wikimedia Commons",
+    "Smartphone: Wong J, Li X, Liu F, Yu H / CC BY 4.0 / Wikimedia Commons",
+    "Laptop keyboard: Martin Vorel / CC BY-SA 4.0 / Wikimedia Commons",
+    "Laptop keyboard: Gugalcrom123 / CC BY-SA 4.0 / Wikimedia Commons",
+    "Laptop keyboard: Sridhar Rao / CC BY-SA 4.0 / Wikimedia Commons",
+    "Trash can: U.S. Navy AFN-T by Master Sgt. Timothy Dischinat / Public domain / Wikimedia Commons",
+    "Telephone: Bray studio / Public Domain / Wikimedia Commons",
+    "YouTube: Smile and Learn - English, Rockin Robin Cooks, Nicky's Kitch / Public domain / Wikimedia Commons",
+    "YouTube: Wikiperuvian / CC BY-SA 4.0 / Wikimedia Commons",
+    "YouTube: Calibri42 / Public domain / Wikimedia Commons",
+    "Gamepad: Bafio / CC BY 3.0 / Wikimedia Commons",
+    "Smartphone: Skitterphoto / CC0 / Wikimedia Commons",
+    "Smartphone: Maps.interlude / CC BY 4.0 / Wikimedia Commons",
+    "Smartphone: The Tech Cheat / CC BY-SA 4.0 / Wikimedia Commons"
+  ],
+  "video_id": "PfNvgN-hsFk",
+  "url": "https://youtu.be/PfNvgN-hsFk",
+  "published_at": "2026-12-10T08:35:25+00:00",
+  "privacy": "scheduled 2026-12-11T15:07:00Z",
+  "duration_s": 388.6,
+  "chapter_starts": [
+    0.0,
+    66.7,
+    146.4,
+    223.2,
+    281.1,
+    334.8
+  ],
+  "scheduled_for": "2026-12-11T15:07:00+00:00"
 }

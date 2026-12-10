@@ -10,6 +10,42 @@
 ::warning::[gaming] REPEAT on YouTube: https://youtube.com/shorts/2C7EUqX4XM4 'Game Awards 2026: the six Game of the Year nominees' repeats https://youtube.com/shorts/cSJMONfvrpg - delete it in YouTube Studio
 ::warning::[gaming] REPEAT on YouTube: https://youtube.com/shorts/XJisQewanhU 'How Ocarina of Time's lock-on button works' repeats https://youtube.com/shorts/TWBOnw_0P-I - delete it in YouTube Studio
 [gaming] 43 videos on the channel, titles saved to youtube_titles.txt
+[cyber] rendered 030-fake-investor-messages (44.0s)
+Uploading to channel: Plain Text Threats
+  87%
+[cyber] uploaded **Fake investor or recruiter messages: 4 checks before you reply** -> https://youtube.com/shorts/dQK7fZY_9do (scheduled 2026-12-10T17:07:00Z)
+::error::[gaming] long for Fri 16:07Z: RuntimeError: edge-tts failed: No audio was received. Please verify that your parameters are correct.
+[cyber] rendered long-form L010-malicious-browser-extensions-fake-add-ons (6.5 min)
+Uploading to channel: Plain Text Threats
+  19%
+  38%
+  57%
+  76%
+  96%
+  thumbnail set
+[cyber] uploaded long-form **Malicious Browser Extensions: How Fake Add-ons Steal Logins and How to Check Yours** -> https://youtu.be/PfNvgN-hsFk (scheduled 2026-12-11T15:07:00Z)
+::error::[gaming] short for Fri 10:07Z: RuntimeError: edge-tts failed: No audio was received. Please verify that your parameters are correct.
+[cyber] rendered 031-chatbot-secrets (53.4s)
+Uploading to channel: Plain Text Threats
+  48%
+  96%
+[cyber] uploaded **Pasting into an AI chatbot: what you should never share** -> https://youtube.com/shorts/6QNZNAVOZK4 (scheduled 2026-12-11T08:07:00Z)
+[cyber] rendered 032-bin-identity-theft (49.3s)
+Uploading to channel: Plain Text Threats
+  66%
+[cyber] uploaded **Your bin can leak your identity: what to shred and what to bin** -> https://youtube.com/shorts/10ra4X1U-uQ (scheduled 2026-12-11T17:07:00Z)
+[cyber] rendered long-form L011-fake-software-download-sites-install-safely (6.4 min)
+Uploading to channel: Plain Text Threats
+  20%
+  40%
+  60%
+  80%
+  thumbnail set
+[cyber] uploaded long-form **Fake Software Download Sites: How to Install Apps Safely and Spot Imposters** -> https://youtu.be/rQA3kv4xYZA (scheduled 2026-12-12T15:07:00Z)
+[cyber] rendered 033-card-vs-transfer (49.4s)
+Uploading to channel: Plain Text Threats
+  68%
+[cyber] uploaded **Pay by credit card, not bank transfer: the UK protection gap** -> https://youtube.com/shorts/WjUjE3Cel0w (scheduled 2026-12-12T08:07:00Z)
 daily upload budget (6) used; next run carries on
-scheduled up to: {"long-cyber": "2026-12-10T15:07:00+00:00", "long-gaming": "2026-12-10T16:07:00+00:00", "short-cyber": "2026-12-10T08:07:00+00:00", "short-gaming": "2026-12-10T19:07:00+00:00"}; uploads today 6/6
-run at 2026-12-10T07:07:04Z (batch)
+scheduled up to: {"long-cyber": "2026-12-12T15:07:00+00:00", "long-gaming": "2026-12-10T16:07:00+00:00", "short-cyber": "2026-12-12T08:07:00+00:00", "short-gaming": "2026-12-10T19:07:00+00:00"}; uploads today 6/6
+run at 2026-12-10T09:11:33Z (batch)

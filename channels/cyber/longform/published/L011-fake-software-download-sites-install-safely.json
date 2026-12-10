@@ -274,5 +274,45 @@
         }
       ]
     }
-  ]
+  ],
+  "credits": [
+    "Computer monitor: Lucasbosch / CC BY-SA 4.0 / Wikimedia Commons",
+    "Computer monitor: winkelnkemper / CC BY-SA 2.0 / Wikimedia Commons",
+    "Computer monitor: Wikimedia Commons / CC BY-SA 3.0 / Wikimedia Commons",
+    "Website: Rockwood K, Richard M, Leibman C, Mucha L, Mitnitski A / CC BY 2.0 / Wikimedia Commons",
+    "Search engine: Muhammad Rafizeldi / CC BY 4.0 / Wikimedia Commons",
+    "Search engine: NeoGeoUA / CC BY-SA 4.0 / Wikimedia Commons",
+    "Search engine: Jacobi090 / CC BY-SA 4.0 / Wikimedia Commons",
+    "YouTube: RockosModernLifeFan848 / Public domain / Wikimedia Commons",
+    "Laptop keyboard: Pittigrilli / CC0 / Wikimedia Commons",
+    "Web address bar: Santeri Viinamäki / CC BY-SA 4.0 / Wikimedia Commons",
+    "Padlock: 2016Believe2016 / CC BY-SA 4.0 / Wikimedia Commons",
+    "Web browser: DecafPotato / CC BY-SA 4.0 / Wikimedia Commons",
+    "Computer screen: Wikimedia Commons / CC BY-SA 3.0 / Wikimedia Commons",
+    "Padlock: 2016Believe2016 / CC BY-SA 4.0 / Wikimedia Commons",
+    "Family: Edward S. Curtis / Public domain / Wikimedia Commons",
+    "Family: Unknown authorUnknown author / Public domain / Wikimedia Commons",
+    "Family: Benh LIEU SONG / CC BY-SA 3.0 / Wikimedia Commons",
+    "Mobile phone: Acabashi / CC BY-SA 4.0 / Wikimedia Commons",
+    "Mobile phone: Marus / Public domain / Wikimedia Commons",
+    "Mobile phone: Aciarium / CC BY 4.0 / Wikimedia Commons",
+    "Mobile phone: Jojhnjoy / Public domain / Wikimedia Commons",
+    "Smartphone: Skitterphoto / CC0 / Wikimedia Commons",
+    "Smartphone: Maps.interlude / CC BY 4.0 / Wikimedia Commons",
+    "Smartphone: The Tech Cheat / CC BY-SA 4.0 / Wikimedia Commons"
+  ],
+  "video_id": "rQA3kv4xYZA",
+  "url": "https://youtu.be/rQA3kv4xYZA",
+  "published_at": "2026-12-10T09:07:33+00:00",
+  "privacy": "scheduled 2026-12-12T15:07:00Z",
+  "duration_s": 383.2,
+  "chapter_starts": [
+    0.0,
+    61.1,
+    138.6,
+    213.2,
+    263.2,
+    316.5
+  ],
+  "scheduled_for": "2026-12-12T15:07:00+00:00"
 }
