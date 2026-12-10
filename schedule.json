@@ -1,5 +1,5 @@
 {
-  "_help": "Uploads: 'uploader' = 'mac' (tick.sh batch: the Mac renders and uploads) or 'pi' (tick.sh render on the Mac renders ahead and ships to pi_host; tick.sh upload on the Pi uploads). Times are UTC hours; long-form hours come from longform.txt. Handover to the Pi ('transport'): 'auto' tries SSH to pi_host (same Wi-Fi or Tailscale) and falls back to rclone_remote (a Google Drive folder via rclone) the Pi pulls from; 'ssh' or 'rclone' forces one.",
+  "_help": "Mac renders ahead (tick.sh render, launchd hourly) and ships finished videos over SSH to pi_host (now the Oracle server, key pi_ssh_key), whose hourly tick.sh batch uploads them on schedule ('uploader': 'pi'). Set 'uploader': 'mac' to render+upload on one machine again. Times are UTC hours; long-form hours come from longform.txt.",
   "days_ahead": 3,
   "daily_upload_budget": 4,
   "minute": 7,
@@ -16,11 +16,12 @@
     "cyber"
   ],
   "_paused": "tech (Pocket Silicon) paused 2026-11-26: add it back to shorts/priority and longform.txt to resume",
-  "uploader": "mac",
-  "pi_host": "olly@shorts-pi.local",
+  "uploader": "pi",
+  "pi_host": "ubuntu@145.241.227.174",
   "pi_dir": "shorts-ready",
   "render_days_ahead": 7,
   "max_render_minutes": 50,
-  "transport": "auto",
-  "rclone_remote": "gdrive:shorts-ready"
+  "transport": "ssh",
+  "rclone_remote": "gdrive:shorts-ready",
+  "pi_ssh_key": "shorts-server.key"
 }

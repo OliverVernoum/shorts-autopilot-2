@@ -34,6 +34,10 @@ if [ "$mode" = test ]; then python -m shorts.run --channel cyber --dry-run; exit
 
 git pull --rebase --autostash -q || { git rebase --abort 2>/dev/null; echo "git pull failed, skipping this run"; exit 1; }
 
+# when the Mac renders (schedule.json "uploader": "pi"), this machine's hourly batch only uploads
+if [ "$mode" = batch ] && python -c 'import json,sys;sys.exit(json.load(open("schedule.json")).get("uploader")!="pi")'; then
+  mode=upload
+fi
 h=$((10#$(date -u +%H)))
 today=$(date -u +%F)
 mkdir -p .state status out
@@ -78,10 +82,15 @@ case "$mode" in
     fi ;;
   render)
     log=status/last-run-render.txt; : > "$log"
-    python -m shorts.run --render-ahead 2>&1 | tee -a "$log" ;;
+    python -m shorts.dedupe 2>&1 | tee -a "$log"
+    keepawake=""; command -v caffeinate >/dev/null && keepawake="caffeinate -i"   # Mac: no sleep mid-render
+    $keepawake python -m shorts.run --render-ahead 2>&1 | tee -a "$log" ;;
   upload)
     log=status/last-run-upload.txt; : > "$log"
     python -m shorts.pi_upload 2>&1 | tee -a "$log"
+    if [ "$(sed -n 1p .state/trends 2>/dev/null)" != "$today" ]; then
+      python -m shorts.trends 2>&1 | tee -a "$log" && echo "$today" > .state/trends
+    fi
     if [ "$(sed -n 1p .state/comments 2>/dev/null)" != "$today" ]; then
       python -m shorts.comments 2>&1 | tee -a "$log" && echo "$today" > .state/comments
     fi ;;

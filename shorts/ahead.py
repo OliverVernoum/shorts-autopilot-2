@@ -87,7 +87,9 @@ def _rsync(cfg):
     if not host:
         return False
     dest = f"{host}:{cfg.get('pi_dir', 'shorts-ready')}/"
-    ssh = "ssh -o BatchMode=yes -o ConnectTimeout=10"
+    ssh = "ssh -o BatchMode=yes -o ConnectTimeout=10 -o StrictHostKeyChecking=accept-new"
+    if cfg.get("pi_ssh_key"):
+        ssh += f" -o IdentitiesOnly=yes -i '{os.path.join(slots.ROOT, cfg['pi_ssh_key'])}'"
     base = ["rsync", "-a", "--partial", "--remove-source-files", "-e", ssh, "--exclude", "*.work",
             "--exclude", "*.part.mp4"]
     for pat in (["--include", "*.json", "--include", "*.png", "--exclude", "*"], []):  # videos last

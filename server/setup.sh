@@ -7,7 +7,7 @@ DIR="$HOME/shorts-autopilot-2"
 
 export DEBIAN_FRONTEND=noninteractive NEEDRESTART_MODE=a
 sudo -E apt-get update -q < /dev/null
-sudo -E apt-get install -y -q ffmpeg python3-venv git < /dev/null
+sudo -E apt-get install -y -q ffmpeg python3-venv git rsync < /dev/null
 
 [ -d "$DIR" ] || git clone -q "https://github.com/$REPO.git" "$DIR"
 cd "$DIR"
