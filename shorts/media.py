@@ -328,3 +328,116 @@ def fetch_stock(query, nth=0):
     except Exception as e:
         print(f"[media] stock {query!r}: {e}")
         return None
+
+
+# ---------- 3D shots: a real-object model (Sketchfab) rendered in Blender on the Mac ----------
+SET_HDRI = {"studio": "studio", "living room": "indoor", "desk": "indoor", "dark": "night",
+            "outdoor": "outdoor"}
+
+
+def _blender():
+    import shutil
+    for b in (os.environ.get("BLENDER"), shutil.which("blender"),
+              "/Applications/Blender.app/Contents/MacOS/Blender"):
+        if b and os.path.exists(b):
+            return b
+    return None
+
+
+def _sketchfab(query):
+    """-> (glb path, credit) for the most-liked downloadable CC BY / CC0 model matching `query`."""
+    token = os.environ.get("SKETCHFAB_TOKEN")
+    if not token:
+        return None
+    key = "k" + hashlib.md5(query.lower().encode()).hexdigest()[:15]
+    meta = os.path.join(CACHE, key + ".json")
+    if os.path.exists(meta):
+        m = json.load(open(meta))
+        if os.path.exists(m["path"]):
+            return m["path"], m["credit"]
+    q = urllib.parse.urlencode({"type": "models", "q": query, "downloadable": "true",
+                                "sort_by": "-likeCount", "count": 24, "max_face_count": 400000})
+    res = json.loads(_get("https://api.sketchfab.com/v3/search?" + q)).get("results", [])
+    words = [w for w in re.sub(r"[^a-z0-9]+", " ", query.lower()).split() if len(w) >= 3]
+    for m in res:
+        lic = ((m.get("license") or {}).get("slug") or "").lower()
+        name = re.sub(r"[^a-z0-9]+", " ", (m.get("name") or "").lower())
+        if lic not in ("by", "cc0") or sum(w in name for w in words) * 2 < len(words):
+            continue  # no share-alike / non-commercial models; at least half the words in the name
+        req = urllib.request.Request(f"https://api.sketchfab.com/v3/models/{m['uid']}/download",
+                                     headers={"Authorization": f"Token {token}", "User-Agent": UA})
+        dl = json.loads(urllib.request.urlopen(req, timeout=30).read())
+        glb = dl.get("glb") or {}
+        if not glb.get("url") or glb.get("size", 0) > 120e6:
+            continue
+        path = os.path.join(CACHE, key + ".glb")
+        with open(path, "wb") as fh:
+            fh.write(_get(glb["url"], 180))
+        user = (m.get("user") or {}).get("displayName", "unknown")
+        credit = (f"3D model: \"{m.get('name')}\" by {user}, {'CC BY 4.0' if lic == 'by' else 'CC0'}, "
+                  f"https://sketchfab.com/3d-models/{m['uid']}")
+        json.dump({"path": path, "credit": credit}, open(meta, "w"))
+        return path, credit
+    return None
+
+
+def _hdri(setname, pick=0):
+    """A CC0 Poly Haven HDRI that suits the set (indoor/studio/night/outdoor), 1k resolution."""
+    cat = SET_HDRI.get(setname, "studio")
+    path = os.path.join(CACHE, f"hdri_{cat}_{pick}.hdr")
+    if os.path.exists(path):
+        return path
+    assets = json.loads(_get(f"https://api.polyhaven.com/assets?t=hdris&c={cat}"))
+    names = sorted(assets, key=lambda n: -assets[n].get("download_count", 0))[:8]
+    if not names:
+        return None
+    files = json.loads(_get(f"https://api.polyhaven.com/files/{names[pick % len(names)]}"))
+    with open(path, "wb") as fh:
+        fh.write(_get(files["hdri"]["1k"]["hdr"]["url"], 120))
+    return path
+
+
+def fetch_3d(sc, seconds=6, landscape=False):
+    """-> (mp4 path, credit) for a "3d" scene, rendered with Blender, or None (no Blender here,
+    no SKETCHFAB_TOKEN, no suitable model, or the render failed). Cached by the shot spec."""
+    import subprocess
+    blender = _blender()
+    if not blender or not sc.get("model"):
+        return None
+    try:
+        os.makedirs(CACHE, exist_ok=True)
+        spec = {k: sc.get(k, d) for k, d in (("model", ""), ("set", "studio"), ("move", "push_in"),
+                                              ("spin", False))}
+        spec["landscape"] = landscape
+        h = "b" + hashlib.md5(json.dumps(spec, sort_keys=True).encode()).hexdigest()[:15]
+        out, meta = os.path.join(CACHE, h + ".mp4"), os.path.join(CACHE, h + ".json")
+        if os.path.exists(out) and os.path.exists(meta):
+            return out, json.load(open(meta))["credit"]
+        model = _sketchfab(sc["model"])
+        if not model:
+            return None
+        try:
+            hdri = _hdri(spec["set"], int(h[1:3], 16))
+        except Exception as e:
+            print(f"[media] hdri: {e}")
+            hdri = None
+        w, hgt = (1920, 1080) if landscape else (1080, 1920)
+        job = dict(spec, model=model[0], hdri=hdri, seconds=seconds, fps=30, width=w, height=hgt,
+                   out=out, engine=os.environ.get("BLENDER_ENGINE", "EEVEE"), samples=32)
+        jpath = os.path.join(CACHE, h + ".job.json")
+        json.dump(job, open(jpath, "w"))
+        script = os.path.join(ROOT, "shorts", "blender_shot.py")
+        if os.path.exists(out):
+            os.remove(out)  # a half-written file from a killed render
+        r = subprocess.run([blender, "-b", "--factory-startup", "-P", script, "--", jpath],
+                           capture_output=True, text=True, timeout=1800)
+        # judge by the file, not the exit code: Blender's exit code doesn't reflect script errors
+        if not os.path.exists(out) or os.path.getsize(out) < 1000:
+            print(f"[media] 3d {sc['model']!r}: blender failed: {(r.stderr or r.stdout)[-300:]}")
+            return None
+        credit = model[1] + "; HDRI: Poly Haven (CC0)" if hdri else model[1]
+        json.dump({"credit": credit}, open(meta, "w"))
+        return out, credit
+    except Exception as e:
+        print(f"[media] 3d {sc.get('model')!r}: {e}")
+        return None

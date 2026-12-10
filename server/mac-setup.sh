@@ -23,6 +23,7 @@ BREW=$(command -v brew || ls "$HOME/.homebrew/bin/brew" /opt/homebrew/bin/brew /
 [ -n "$BREW" ] || { echo "Homebrew not found. Install it from https://brew.sh then run this again."; exit 1; }
 BREWBIN="$("$BREW" --prefix)/bin"
 "$BREW" install -q python@3.12 ffmpeg rclone
+[ -d /Applications/Blender.app ] || "$BREW" install -q --cask blender   # 3D shots ("3d" scenes)
 
 git pull -q --rebase
 git config user.name "Oliver Vernoum"

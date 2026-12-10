@@ -53,6 +53,16 @@ Server cron (server/tick.sh)  ── next script → edge-tts voice → animated
 
 No GitHub Actions: the server (or Mac) does all rendering and uploading, and commits queue changes back here.
 
+## 3D shots (Blender, on the Mac)
+
+`"3d"` scenes render a real object in Blender: a CC BY / CC0 model from Sketchfab
+(`SKETCHFAB_TOKEN`), a Poly Haven HDRI, a floor for the set and an eased 50mm camera move
+(`shorts/blender_shot.py`, called by `media.fetch_3d`, cached in media_cache/). Only the Mac has
+Blender (installed by `server/mac-setup.sh`); elsewhere they fall back to stock footage. Preview:
+`.venv/bin/python -m shorts.run --channel gaming --showcase tests/showcase-3d.json --dry-run`.
+With `"uploader": "pi"` in schedule.json the Mac renders ahead (`tick.sh render`, hourly) and ships
+videos to the Oracle server (`pi_host`, key `pi_ssh_key`), whose hourly `tick.sh batch` uploads them.
+
 ## Instagram Reels
 
 `shorts/instagram.py` runs after each batch upload and posts every Short to Instagram Reels once

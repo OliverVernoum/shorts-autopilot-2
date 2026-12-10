@@ -6,7 +6,8 @@ import json
 import re
 import sys
 
-KINDS = {"title", "big", "terminal", "notes", "steps", "versus", "bars", "quiz", "timeline", "photo", "clip", "game", "video", "stock"}
+FOOTAGE = {"photo", "clip", "game", "video", "stock", "3d"}  # back-to-back footage is fine (it's a film)
+KINDS = {"title", "big", "terminal", "notes", "steps", "versus", "bars", "quiz", "timeline", "photo", "clip", "game", "video", "stock", "3d"}
 
 
 def check_scene(i, sc):
@@ -61,6 +62,13 @@ def check_scene(i, sc):
             errs.append(f"scene {i}: quiz needs 2-4 options <= 28 chars")
         elif not isinstance(ans, int) or isinstance(ans, bool) or not 0 <= ans < len(opts):
             errs.append(f"scene {i}: quiz answer must be an option index 0-{len(opts) - 1}")
+    if k == "3d":
+        if not 3 <= len(sc.get("model", "")) <= 60:
+            errs.append(f"scene {i}: 3d needs model 3-60 chars")
+        if sc.get("set", "studio") not in ("studio", "living room", "desk", "dark", "outdoor"):
+            errs.append(f"scene {i}: 3d set must be studio, living room, desk, dark or outdoor")
+        if sc.get("move", "push_in") not in ("push_in", "pull_out", "orbit", "dolly", "rise", "top_down"):
+            errs.append(f"scene {i}: 3d move must be push_in, pull_out, orbit, dolly, rise or top_down")
     if k == "video":
         if not (sc.get("search") or sc.get("url")):
             errs.append(f"scene {i}: video needs search or url")
@@ -98,7 +106,7 @@ def check(path):
     prev = None
     for i, sc in enumerate(scenes):
         k = sc.get("kind")
-        if k in KINDS and k == prev:
+        if k in KINDS and k == prev and k not in FOOTAGE:
             errs.append(f"scene {i}: same kind as previous ({k})")
         prev = k
         errs += check_scene(i, sc)
@@ -151,7 +159,7 @@ def check_long(path):
         for j, sc in enumerate(scenes):
             label = f"chapter {c} scene {j}"
             k = sc.get("kind")
-            if k in KINDS and k == prev:
+            if k in KINDS and k == prev and k not in FOOTAGE:
                 errs.append(f"{label}: same kind as previous ({k})")
             prev = k
             errs += [e.replace(f"scene {j}:", f"{label}:", 1) for e in check_scene(j, sc)]

@@ -1,0 +1,24 @@
+{
+  "id": "showcase-3d-cartridge",
+  "title": "Why Blowing Into Cartridges Never Worked 🤔",
+  "description": "Blowing into NES cartridges felt like the fix, but the real problem was the console's 72-pin connector, and your breath was quietly corroding the contacts.",
+  "tags": ["NES", "Nintendo", "retro gaming", "cartridge", "gaming myths"],
+  "series_tag": "#3D",
+  "scenes": [
+    {"kind": "3d", "model": "Nintendo Entertainment System console", "set": "living room", "move": "push_in",
+     "say": "If you ever blew into a Nintendo cartridge as a kid, you probably thought you were blowing out the dust."},
+    {"kind": "3d", "model": "NES cartridge", "set": "desk", "move": "orbit", "spin": true,
+     "say": "And it seemed to work. Blow, push it back in, and the game finally booted."},
+    {"kind": "stock", "query": "dusty old electronics close up",
+     "say": "But dust was almost never the problem. Your breath was making it worse."},
+    {"kind": "photo", "query": "NES 72 pin connector",
+     "say": "The real culprit was inside the console: a seventy two pin connector that gripped each cartridge. Over the years, those pins got loose and bent."},
+    {"kind": "stock", "query": "water droplets on metal macro",
+     "say": "Breath adds moisture, and moisture slowly corrodes the copper contacts. Nintendo even warned players not to blow into their games."},
+    {"kind": "3d", "model": "NES cartridge", "set": "dark", "move": "push_in",
+     "say": "So why did it seem to work? Pulling the cartridge out and pushing it back reseated it on the pins."},
+    {"kind": "stock", "query": "cleaning circuit board cotton swab",
+     "say": "The real fix is a cotton swab and a little isopropyl alcohol. Childhood, slightly ruined."}
+  ],
+  "sources": ["https://en.wikipedia.org/wiki/Nintendo_Entertainment_System"]
+}

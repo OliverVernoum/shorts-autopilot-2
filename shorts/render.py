@@ -31,6 +31,14 @@ Scene kinds (vary them per video, YouTube penalises same-template spam):
              Cinematic stock footage from Pexels (needs PEXELS_API_KEY): real close-ups of everyday
              objects, hands, screens, devices. Best default for anything physical. Falls back to
              a Commons clip, then photos.
+  3d       : {"model": "PlayStation 1 console", "set": "living room", "move": "push_in", "spin": false}
+             A cinematic 3D shot of a real object, rendered in Blender on the Mac: a CC BY/CC0
+             Sketchfab model (model = what to search for: consoles, controllers, discs,
+             cartridges, phones, chips, routers, laptops...) on a floor that suits "set" (studio,
+             living room, desk, dark, outdoor) under a matching HDRI, with a 50mm shallow-focus
+             camera "move" (push_in, pull_out, orbit, dolly, rise, top_down); "spin" turns the
+             object like a turntable. Best default for any physical object. Falls back to stock
+             footage of "query" (or the model name) where Blender isn't available.
   game     : {"query": "Elden Ring", "caption": "Official trailer footage"}
              Real footage of a CURRENT game (query = exact game title): Steam trailer, else official
              trailer via yt-dlp, else a Commons clip/photo, else big text. Plays up to 8s.
@@ -158,6 +166,12 @@ class Renderer:
                     self.credits.append(hit[1])
                     continue
                 sc = dict(sc, kind="photo", query=sc.get("query") or sc.get("search", ""))
+            if sc.get("kind") == "3d":
+                hit = media.fetch_3d(sc, landscape=self.W != W)
+                if hit and self._load_clip(i, hit[0]):
+                    self.credits.append(hit[1])
+                    continue
+                sc = dict(sc, kind="stock", query=sc.get("query") or sc.get("model", ""))  # no Blender: stock
             if sc.get("kind") == "stock":
                 nth = sum(1 for s2 in script["scenes"][:i] if s2.get("kind") == "stock"
                           and s2.get("query") == sc.get("query"))
@@ -201,7 +215,7 @@ class Renderer:
         self.particles = [(self.rng.random() * W, self.rng.random() * H, self.rng.uniform(10, 40),
                            self.rng.choice(glyphs)) for _ in range(28)]
 
-    MEDIA_KINDS = ("photo", "clip", "game", "video", "stock")
+    MEDIA_KINDS = ("photo", "clip", "game", "video", "stock", "3d")
 
     def _load_backdrops(self):
         """Real photos behind each drawn scene (no synthetic look). Each drawn scene gets its own
@@ -897,7 +911,8 @@ class Renderer:
                 "clip": lambda f, s, p, d: self.scene_clip(f, s, p, d, idx),
                 "game": lambda f, s, p, d: self.scene_clip(f, s, p, d, idx),
                 "video": lambda f, s, p, d: self.scene_clip(f, s, p, d, idx),
-                "stock": lambda f, s, p, d: self.scene_clip(f, s, p, d, idx)}
+                "stock": lambda f, s, p, d: self.scene_clip(f, s, p, d, idx),
+                "3d": lambda f, s, p, d: self.scene_clip(f, s, p, d, idx)}
         st, dur = timeline[idx]
         span = dur + GAP
         p = min(max((t - st) / span, 0), 1)
