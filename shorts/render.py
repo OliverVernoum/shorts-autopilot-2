@@ -359,12 +359,12 @@ class Renderer:
             frame.alpha_composite(_fade(crop, a), (0, 0))
             shade = Image.new("RGBA", (W, H), (0, 0, 0, 0))
             sd = ImageDraw.Draw(shade)
-            for y in range(H):  # darker at top (chrome) and bottom (captions), clear in the middle
-                k = max(0.0, 1 - y / 360) * 0.75 + max(0.0, (y - 1050) / (H - 1050)) * 0.8
+            for y in range(H):  # slightly darker at the bottom so captions read; footage stays clear
+                k = max(0.0, (y - 1150) / (H - 1150)) * 0.6
                 if k > 0:
                     sd.line([(0, y), (W, y)], fill=(0, 0, 0, int(255 * min(k, 0.85) * a)))
             frame.alpha_composite(shade)
-            cap = sc.get("caption")
+            cap = sc.get("caption") if sc.get("show_caption") else None  # film look: no label chips
             if cap:
                 t = text_img(cap, BODY, 46, (255, 255, 255, 255), 5)
                 chip = Image.new("RGBA", (t.width + 48, t.height + 28), (0, 0, 0, 0))

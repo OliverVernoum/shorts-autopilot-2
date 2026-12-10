@@ -93,8 +93,7 @@ def check(path):
     scenes = s.get("scenes", [])
     if not 4 <= len(scenes) <= 8:
         errs.append("need 4-8 scenes")
-    if scenes and scenes[0].get("kind") != "title":
-        errs.append("first scene must be kind=title")
+    # any scene kind may open a Short: real footage with the hook narrated over it works best
     words = 0
     prev = None
     for i, sc in enumerate(scenes):
