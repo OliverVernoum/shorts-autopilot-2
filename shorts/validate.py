@@ -6,7 +6,7 @@ import json
 import re
 import sys
 
-KINDS = {"title", "big", "terminal", "notes", "steps", "versus", "bars", "quiz", "timeline", "photo", "clip", "game", "video"}
+KINDS = {"title", "big", "terminal", "notes", "steps", "versus", "bars", "quiz", "timeline", "photo", "clip", "game", "video", "stock"}
 
 
 def check_scene(i, sc):
@@ -68,7 +68,7 @@ def check_scene(i, sc):
             errs.append(f"scene {i}: video start must be seconds >= 0")
         if len(sc.get("caption", "")) > 40:
             errs.append(f"scene {i}: video caption > 40 chars")
-    if k in ("photo", "clip", "game"):
+    if k in ("photo", "clip", "game", "stock"):
         if not 3 <= len(sc.get("query", "")) <= 60:
             errs.append(f"scene {i}: {k} needs query 3-60 chars")
         if len(sc.get("caption", "")) > 40:

@@ -27,6 +27,10 @@ Scene kinds (vary them per video, YouTube penalises same-template spam):
              "search" (top result) or "url", from "start" seconds. Credited to the uploader.
              Falls back to a photo of "query" (if given), then big text. Use it when the video
              is ABOUT that moment; keep it short (commentary, not a re-upload).
+  stock    : {"query": "scratched cd close up", "caption": "..."}
+             Cinematic stock footage from Pexels (needs PEXELS_API_KEY): real close-ups of everyday
+             objects, hands, screens, devices. Best default for anything physical. Falls back to
+             a Commons clip, then photos.
   game     : {"query": "Elden Ring", "caption": "Official trailer footage"}
              Real footage of a CURRENT game (query = exact game title): Steam trailer, else official
              trailer via yt-dlp, else a Commons clip/photo, else big text. Plays up to 8s.
@@ -154,6 +158,14 @@ class Renderer:
                     self.credits.append(hit[1])
                     continue
                 sc = dict(sc, kind="photo", query=sc.get("query") or sc.get("search", ""))
+            if sc.get("kind") == "stock":
+                nth = sum(1 for s2 in script["scenes"][:i] if s2.get("kind") == "stock"
+                          and s2.get("query") == sc.get("query"))
+                hit = media.fetch_stock(sc.get("query", ""), nth)
+                if hit and self._load_clip(i, hit[0]):
+                    self.credits.append(hit[1])
+                    continue
+                sc = dict(sc, kind="clip")  # no stock footage (or no Pexels key): try Commons
             if sc.get("kind") == "game":
                 hit = media.fetch_game(sc.get("query", ""))
                 nth = sum(1 for s2 in script["scenes"][:i] if s2.get("kind") == "game"
@@ -189,7 +201,7 @@ class Renderer:
         self.particles = [(self.rng.random() * W, self.rng.random() * H, self.rng.uniform(10, 40),
                            self.rng.choice(glyphs)) for _ in range(28)]
 
-    MEDIA_KINDS = ("photo", "clip", "game", "video")
+    MEDIA_KINDS = ("photo", "clip", "game", "video", "stock")
 
     def _load_backdrops(self):
         """Real photos behind each drawn scene (no synthetic look). Each drawn scene gets its own
@@ -774,7 +786,7 @@ class Renderer:
         return self._groups
 
     def captions(self, frame, words, t, y=1270, size=74, max_w=None, max_words=4, max_chars=22,
-                 min_size=44):
+                 min_size=44, film=False):
         """Word-highlighted captions centred on the frame (Shorts defaults; long-form passes its own)."""
         fw = frame.width
         max_w = fw - 280 if max_w is None else max_w
@@ -783,7 +795,7 @@ class Renderer:
         if not g:
             return
         f = font(BODY, size)
-        texts = [w["word"].upper() for w in g]
+        texts = [w["word"] if film else w["word"].upper() for w in g]
         space = f.getlength(" ")
         widths = [f.getlength(x) for x in texts]
         while sum(widths) + space * (len(texts) - 1) > max_w and size > min_size:
@@ -794,14 +806,14 @@ class Renderer:
         x = (fw - (sum(widths) + space * (len(texts) - 1))) / 2
         pop = back_out((t - g[0]["start"]) / 0.18)
         for w, txt, wd in zip(g, texts, widths):
-            active = w["start"] <= t <= w["end"] + 0.05
+            active = w["start"] <= t <= w["end"] + 0.05 and not film
             if active:
                 layer = Image.new("RGBA", frame.size, (0, 0, 0, 0))
                 ImageDraw.Draw(layer).rounded_rectangle(
                     [x - 14, y - 10, x + wd + 14, y + size * 1.25], 16, fill=(*self.pal[2], 235))
                 frame.alpha_composite(layer)
             col = (0, 0, 0, 255) if active else (255, 255, 255, 255)
-            img = text_img(txt, BODY, size, col, 0 if active else 5)
+            img = text_img(txt, BODY, size, col, 0 if active else (8 if film else 5))
             paste_center(frame, img, x + wd / 2, y + size * 0.6, 0.85 + 0.15 * pop)
             x += wd + space
 
@@ -884,7 +896,8 @@ class Renderer:
                 "photo": lambda f, s, p, d: self.scene_photo(f, s, p, d, idx),
                 "clip": lambda f, s, p, d: self.scene_clip(f, s, p, d, idx),
                 "game": lambda f, s, p, d: self.scene_clip(f, s, p, d, idx),
-                "video": lambda f, s, p, d: self.scene_clip(f, s, p, d, idx)}
+                "video": lambda f, s, p, d: self.scene_clip(f, s, p, d, idx),
+                "stock": lambda f, s, p, d: self.scene_clip(f, s, p, d, idx)}
         st, dur = timeline[idx]
         span = dur + GAP
         p = min(max((t - st) / span, 0), 1)
@@ -896,8 +909,7 @@ class Renderer:
         idx = self.scene_index(t, timeline)
         frame = self.backdrop(idx, t) or self.background(t)
         self.draw_scene(frame, idx, t, timeline)
-        self.chrome(frame, t, total)  # after the scene so full-screen photos/clips keep the bar
-        self.captions(frame, words, t)
+        self.captions(frame, words, t, y=1380, size=82, max_words=3, max_chars=18, film=True)
         return frame
 
 

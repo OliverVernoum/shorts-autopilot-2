@@ -291,3 +291,40 @@ def fetch_video(search=None, url=None, start=0, length=8):
     except Exception as e:
         print(f"[media] video {search or url!r}: {e}")
         return None
+
+
+# ---------- cinematic stock footage (Pexels; free licence, needs PEXELS_API_KEY) ----------
+def fetch_stock(query, nth=0):
+    """-> (path, credit) for a portrait stock video matching `query` (nth result), or None.
+    Pexels licence: free to use, no attribution required (we credit anyway). Never raises."""
+    key = os.environ.get("PEXELS_API_KEY")
+    if not key or not query:
+        return None
+    try:
+        os.makedirs(CACHE, exist_ok=True)
+        h = "p" + hashlib.md5(f"{query}|{nth}".lower().encode()).hexdigest()[:15]
+        meta = os.path.join(CACHE, h + ".json")
+        if os.path.exists(meta):
+            m = json.load(open(meta))
+            if os.path.exists(m["path"]):
+                return m["path"], m["credit"]
+        req = urllib.request.Request(
+            "https://api.pexels.com/videos/search?" + urllib.parse.urlencode(
+                {"query": query, "orientation": "portrait", "per_page": 8}),
+            headers={"Authorization": key, "User-Agent": UA})
+        vids = json.loads(urllib.request.urlopen(req, timeout=20).read()).get("videos", [])
+        vids = [v for v in vids if 4 <= v.get("duration", 0) <= 60]
+        if len(vids) <= nth:
+            return None
+        v = vids[nth]
+        files = [f for f in v.get("video_files", []) if (f.get("height") or 0) >= 1280 and f.get("link")]
+        files = sorted(files, key=lambda f: f["height"]) or v.get("video_files", [])
+        path = os.path.join(CACHE, h + ".mp4")
+        with open(path, "wb") as fh:
+            fh.write(_get(files[0]["link"], 90))
+        credit = f"Video by {v.get('user', {}).get('name', 'unknown')} on Pexels ({v.get('url', '')})"
+        json.dump({"path": path, "credit": credit}, open(meta, "w"))
+        return path, credit
+    except Exception as e:
+        print(f"[media] stock {query!r}: {e}")
+        return None
