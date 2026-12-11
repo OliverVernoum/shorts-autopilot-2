@@ -1,2 +1,2 @@
 uploads today 0/4; 0 videos waiting on the Pi; scheduled up to: {"long-cyber": "2026-12-12T15:07:00+00:00", "long-gaming": "2026-12-10T16:07:00+00:00", "short-cyber": "2026-12-12T08:07:00+00:00", "short-gaming": "2026-12-10T19:07:00+00:00"}
-run at 2026-12-11T13:07:02Z (upload)
+run at 2026-12-11T14:07:02Z (upload)
