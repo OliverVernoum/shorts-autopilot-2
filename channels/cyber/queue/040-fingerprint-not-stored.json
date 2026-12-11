@@ -1,0 +1,62 @@
+{
+  "id": "040-fingerprint-not-stored",
+  "title": "Why Your Phone Never Stores Your Actual Fingerprint 🤔",
+  "description": "Phone fingerprint unlock keeps a mathematical template in protected hardware, not a photo of your finger.",
+  "tags": [
+    "fingerprint unlock",
+    "biometrics",
+    "phone security",
+    "secure enclave",
+    "cybersecurity"
+  ],
+  "series_tag": "#040",
+  "sources": [
+    "https://support.apple.com/en-gb/guide/security/sec067eb0c9e/web"
+  ],
+  "scenes": [
+    {
+      "kind": "3d",
+      "model": "smartphone with fingerprint sensor",
+      "set": "studio",
+      "move": "push_in",
+      "say": "If you ever unlocked your phone with a fingertip, you probably thought it kept a photo of your fingerprint. It actually does not."
+    },
+    {
+      "kind": "stock",
+      "query": "finger pressing phone fingerprint sensor close up",
+      "say": "When you set it up, the sensor scans the ridges of your finger again and again from slightly different angles."
+    },
+    {
+      "kind": "3d",
+      "model": "microchip close up",
+      "set": "dark",
+      "move": "orbit",
+      "spin": true,
+      "say": "Software turns those scans into a template, a pattern of points and shapes. A mathematical summary, not a picture."
+    },
+    {
+      "kind": "3d",
+      "model": "smartphone motherboard",
+      "set": "desk",
+      "move": "top_down",
+      "say": "That template lives inside a protected chip, walled off from apps and from the main system. Apps never get to see it."
+    },
+    {
+      "kind": "stock",
+      "query": "fingerprint on glass macro",
+      "say": "When you press later, the phone makes a fresh template and compares it. It only gets a yes or a no."
+    },
+    {
+      "kind": "3d",
+      "model": "smartphone",
+      "set": "outdoor",
+      "move": "pull_out",
+      "say": "So an app that asks for your fingerprint never receives it. It only hears that the phone says it is you."
+    },
+    {
+      "kind": "stock",
+      "query": "person unlocking phone with thumb",
+      "say": "Still use a strong passcode as backup. Your finger is a key, not a secret."
+    }
+  ]
+}

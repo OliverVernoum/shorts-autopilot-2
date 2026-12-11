@@ -1,0 +1,62 @@
+{
+  "id": "038-incognito-invisible",
+  "title": "Why Incognito Mode Doesn't Make You Invisible 🤔",
+  "description": "Private browsing hides your history from the next person on the device, not from websites, your network or your internet provider.",
+  "tags": [
+    "incognito mode",
+    "private browsing",
+    "online privacy",
+    "browser myths",
+    "cybersecurity"
+  ],
+  "series_tag": "#038",
+  "scenes": [
+    {
+      "kind": "3d",
+      "model": "laptop",
+      "set": "desk",
+      "move": "push_in",
+      "say": "If you ever opened an incognito window, you probably thought nobody could see what you were doing. It was actually much narrower than that."
+    },
+    {
+      "kind": "stock",
+      "query": "person typing on laptop at night close up",
+      "say": "Incognito mode does one job. When you close the window, your browser forgets your history, cookies and anything you typed into forms."
+    },
+    {
+      "kind": "3d",
+      "model": "family desktop computer",
+      "set": "living room",
+      "move": "orbit",
+      "say": "So it protects you from the next person who uses that computer. That is why it is great for gift shopping."
+    },
+    {
+      "kind": "3d",
+      "model": "wifi router",
+      "set": "dark",
+      "move": "dolly",
+      "say": "But the websites you visit still see you. So does the network you are on, and so does your internet provider."
+    },
+    {
+      "kind": "stock",
+      "query": "office workers at computers",
+      "say": "A school or workplace network can still log which sites you reach. Private mode does not change that."
+    },
+    {
+      "kind": "3d",
+      "model": "smartphone",
+      "set": "studio",
+      "move": "rise",
+      "spin": true,
+      "say": "If you are logged in, the site knows exactly who you are, even in a private window."
+    },
+    {
+      "kind": "stock",
+      "query": "hand closing laptop lid",
+      "say": "So think of incognito as a tidy-up tool, not an invisibility cloak. Privacy needs more than a tab. Follow for more."
+    }
+  ],
+  "sources": [
+    "https://support.google.com/chrome/answer/95464"
+  ]
+}

@@ -1,0 +1,347 @@
+{
+  "id": "L012-supplier-data-breach-tesco-whoosh",
+  "title": "Supplier Data Breach Explained: Why Your Details Leak From Firms You Never Chose",
+  "description": "A supplier data breach is when a company you never signed up with loses details that a shop or service passed to it. This video explains the reported Tesco Whoosh delivery supplier breach, why third parties hold your name and address, and the checks that protect you from the scams that follow.",
+  "tags": [
+    "supplier data breach",
+    "third party data breach",
+    "Tesco Whoosh data breach",
+    "data breach what to do",
+    "breach follow-up scams",
+    "delivery app data breach",
+    "UK data breach advice",
+    "personal data protection",
+    "phishing after data breach",
+    "cyber security for beginners"
+  ],
+  "thumb_text": "Not their breach. Your data.",
+  "thumb_highlight": "Your",
+  "sources": [
+    "https://uk.news.yahoo.com/tesco-issues-warning-customers-whoosh-203136143.html",
+    "https://www.ncsc.gov.uk/guidance/data-breaches-guidance-for-individuals-and-families",
+    "https://www.ncsc.gov.uk/collection/phishing-scams"
+  ],
+  "chapters": [
+    {
+      "title": "The shop that wasn't hacked",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Your shop wasn't hacked",
+          "sub": "your data still leaked",
+          "backdrop": "Supermarket",
+          "say": "Remember when you gave a shop your address and that was the end of it? These days that address travels further. This video explains how a breach at a supplier exposes you, and the simple checks that keep you safe afterwards."
+        },
+        {
+          "kind": "3d",
+          "model": "delivery moped",
+          "set": "outdoor",
+          "move": "push_in",
+          "spin": false,
+          "say": "In December twenty twenty six, Tesco reportedly warned customers of its Whoosh rapid delivery service that a breach had hit a delivery provider called Stuart. Tesco says the problem was confined to that supplier and its own systems were not compromised."
+        },
+        {
+          "kind": "big",
+          "big": "Names, addresses",
+          "sub": "reported as possibly accessed",
+          "backdrop": "Front door",
+          "say": "According to reports, the details that may have been accessed include names, addresses, phone numbers and dates of birth. Tesco says payment details and passwords were not accessed. Tesco has not said how many customers are affected."
+        },
+        {
+          "kind": "stock",
+          "query": "person holding smartphone",
+          "caption": "Your details, held by others",
+          "say": "So the shop was not the weak point, but the damage still lands on you. That is the odd thing about modern life. The company you chose is rarely the only one holding your information."
+        },
+        {
+          "kind": "big",
+          "big": "Still reported",
+          "sub": "details may change",
+          "backdrop": "Newspaper",
+          "say": "A note on caution. These figures come from news reports of what Tesco told customers, and details can change as investigations continue. So treat this as a case study, not a final verdict. The lessons below hold whatever the final numbers turn out to be."
+        },
+        {
+          "kind": "photo",
+          "query": "Supermarket",
+          "caption": "A chain of companies behind one order",
+          "say": "Behind one grocery order there can be a shop, an app, a payment firm and a delivery firm. Each one may see parts of your details. That chain is where today's story really begins."
+        }
+      ]
+    },
+    {
+      "title": "Who really holds your data",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "The invisible chain",
+          "sub": "who sees your order",
+          "backdrop": "Delivery van",
+          "say": "Think back to your last takeaway or grocery delivery. How many companies touched it? More than you would guess. Here is the chain, and why each link matters when something goes wrong."
+        },
+        {
+          "kind": "clip",
+          "query": "Delivery van",
+          "caption": "Couriers need your address and number",
+          "say": "A courier needs your name, address and phone number to find your door. So the shop shares them with a delivery partner. That is normal and sensible, because without it, nothing arrives. The risk comes from how many places hold a copy."
+        },
+        {
+          "kind": "steps",
+          "steps": [
+            "Shop or app takes your order",
+            "Delivery partner gets name and address",
+            "Driver gets a phone number",
+            "Records sit in a database"
+          ],
+          "backdrop": "Courier bike",
+          "say": "Follow the flow. The shop takes the order, passes the essentials to a delivery partner, a driver gets a contact number, and a record is kept in a database. Each step is another place your details can rest."
+        },
+        {
+          "kind": "3d",
+          "model": "smartphone",
+          "set": "desk",
+          "move": "orbit",
+          "spin": false,
+          "say": "Even a single phone can hold the trail. Your order history, delivery notes and saved addresses live in apps and servers you never see. If one of those servers is exposed, the owner of the app may not be the one who lost the data."
+        },
+        {
+          "kind": "versus",
+          "left": {
+            "label": "What you picture",
+            "items": [
+              "One company holds my data",
+              "They guard it alone"
+            ]
+          },
+          "right": {
+            "label": "What is true",
+            "items": [
+              "Many partners hold copies",
+              "Each runs its own security"
+            ]
+          },
+          "backdrop": "Server room",
+          "say": "Here is the contrast. You picture one company guarding your details. The truth is a web of partners, each with its own security, its own staff and its own mistakes. A chain is only as strong as its weakest link."
+        },
+        {
+          "kind": "photo",
+          "query": "Data center",
+          "caption": "Servers you never see",
+          "say": "Some of these partners are small, fast growing firms. Some are large. Size is no guarantee either way. What matters is how carefully each one limits what it keeps, and how long it keeps it."
+        }
+      ]
+    },
+    {
+      "title": "Why suppliers get breached",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Why the weak link breaks",
+          "sub": "it is rarely magic",
+          "backdrop": "Padlock",
+          "say": "Why do these partners get breached at all? Mostly it is ordinary failings, not movie hacking. Understanding the boring reasons makes the whole thing less scary, and tells you what to watch for."
+        },
+        {
+          "kind": "stock",
+          "query": "laptop keyboard typing",
+          "caption": "Everyday mistakes cause most leaks",
+          "say": "The usual causes are dull. A stolen staff password, a missing software update, a misconfigured database left open, or a trick that fools an employee. None of that needs genius. It needs one gap and a bit of patience."
+        },
+        {
+          "kind": "big",
+          "big": "One gap is enough",
+          "sub": "not a clever attack",
+          "backdrop": "Locked door",
+          "say": "A big company may run thousands of safe systems and still lose data through one forgotten server. Attackers only need one way in. Defenders need to cover everything, every day. That imbalance explains a lot of headlines."
+        },
+        {
+          "kind": "3d",
+          "model": "wi-fi router",
+          "set": "dark",
+          "move": "dolly",
+          "spin": false,
+          "say": "Suppliers also sit behind other suppliers. A firm that hosts the database, a firm that sends the texts, a firm that runs the cloud. A problem in any of them can ripple outwards. Security folk call that the supply chain."
+        },
+        {
+          "kind": "timeline",
+          "events": [
+            {
+              "year": "Day 1",
+              "text": "Supplier is breached"
+            },
+            {
+              "year": "Days later",
+              "text": "Shop is told"
+            },
+            {
+              "year": "Then",
+              "text": "You are told"
+            },
+            {
+              "year": "Later",
+              "text": "Scam texts appear"
+            }
+          ],
+          "backdrop": "Calendar",
+          "say": "This is the usual timeline. A supplier is breached, the shop learns of it, you are told, and sometimes criminals use the stolen details before you hear a thing. That gap is why staying alert matters."
+        },
+        {
+          "kind": "photo",
+          "query": "Computer security",
+          "caption": "Defence is a daily job",
+          "say": "None of this means companies are helpless. Good suppliers collect less data, delete it sooner, and lock it down. When you hear about a breach, the useful question is: what did they keep, and why?"
+        }
+      ]
+    },
+    {
+      "title": "What criminals do next",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "The second wave",
+          "sub": "where the real risk is",
+          "backdrop": "Mobile phone",
+          "say": "Here is the part many people miss. The breach itself rarely hurts you. What hurts is what comes after, when someone uses your real details to sound convincing. Let us look at how that plays out."
+        },
+        {
+          "kind": "stock",
+          "query": "woman reading message on phone",
+          "caption": "A message that knows your name",
+          "say": "Imagine a text that uses your real name and says a delivery has a problem. It feels genuine because it contains true facts. That is the whole trick. Real details make a fake message believable."
+        },
+        {
+          "kind": "big",
+          "big": "True details, lies",
+          "sub": "the fake that knows you",
+          "backdrop": "Envelope",
+          "say": "A scammer holding your name, address and date of birth can phone you, claim to be from your bank, and quote facts only the real bank should know. Do not be fooled. Having your details proves nothing about who is calling."
+        },
+        {
+          "kind": "clip",
+          "query": "Telephone",
+          "caption": "Calls that sound official",
+          "say": "A call might say there has been suspicious activity and ask you to move your money. Or it may ask for a code that was just sent to your phone. A real company never needs that. Hang up, then ring the number on your card."
+        },
+        {
+          "kind": "versus",
+          "left": {
+            "label": "A genuine contact",
+            "items": [
+              "Never asks for passwords",
+              "Lets you call back",
+              "Does not rush you"
+            ]
+          },
+          "right": {
+            "label": "A scam contact",
+            "items": [
+              "Wants codes or PINs",
+              "Insists on staying on the line",
+              "Creates panic"
+            ]
+          },
+          "backdrop": "Warning sign",
+          "say": "Compare them side by side. Genuine contacts never ask for passwords or codes, happily let you call back, and do not rush you. Scam contacts do the opposite, because pressure is how they stop you thinking."
+        },
+        {
+          "kind": "stock",
+          "query": "hand holding credit card",
+          "caption": "Check before you act",
+          "say": "If something worries you, close the message and contact the firm using a number or app you already trust. A thirty second check costs nothing. Rushing is what costs money."
+        }
+      ]
+    },
+    {
+      "title": "Your plan after a breach",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Seven calm steps",
+          "sub": "no panic needed",
+          "backdrop": "Notebook",
+          "say": "You cannot stop a supplier getting breached, but you can make the stolen details far less useful. Here is a plan you can follow in ten minutes, and it works for any breach, not just this one."
+        },
+        {
+          "kind": "3d",
+          "model": "laptop",
+          "set": "desk",
+          "move": "push_in",
+          "spin": false,
+          "say": "Start with your passwords. If the breach reportedly included passwords, change them. Tesco says passwords were not accessed here, but a good habit is a unique password for every account, kept in a password manager."
+        },
+        {
+          "kind": "steps",
+          "steps": [
+            "Read the notice from the firm",
+            "Change reused passwords",
+            "Turn on two step login",
+            "Watch bank statements",
+            "Treat unexpected contact as suspect"
+          ],
+          "backdrop": "Checklist",
+          "say": "Five steps. Read the notice. Change reused passwords. Turn on two step login. Watch your bank statements. And treat unexpected calls and messages as suspect until proven otherwise. Do them once and you are covered for most breaches."
+        },
+        {
+          "kind": "stock",
+          "query": "smartphone lock screen",
+          "caption": "Two step login adds a second lock",
+          "say": "Two step login is the big one. Even if someone has your details, they still need the second proof. Use an authenticator app or a passkey where you can, rather than a text message code."
+        },
+        {
+          "kind": "quiz",
+          "question": "A text says your delivery failed. First move?",
+          "options": [
+            "Tap the link",
+            "Open the app directly",
+            "Reply with your card"
+          ],
+          "answer": 1,
+          "backdrop": "Question mark sign",
+          "say": "The best answer is to open the official app or website yourself, or ring a number you trust. Never tap the link. If the delivery is real, it will show up in your own account without any help from a stranger."
+        },
+        {
+          "kind": "photo",
+          "query": "Bank card",
+          "caption": "Tell your bank early",
+          "say": "If anything looks wrong on your account, tell your bank straight away. In the UK you can also report scams to Report Fraud, which replaced Action Fraud, and forward suspicious texts to seven eight seven two six free of charge."
+        }
+      ]
+    },
+    {
+      "title": "What to remember",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Keep the habit",
+          "sub": "not the fear",
+          "backdrop": "Family",
+          "say": "Let us pull it together. The headline said a supplier was breached. The lesson is bigger than one company, and it will still apply the next time a breach is in the news."
+        },
+        {
+          "kind": "stock",
+          "query": "family using tablet at home",
+          "caption": "Share this with your family",
+          "say": "Tell your family too, especially anyone who gets deliveries and does not follow the news. A breach notice is a good moment to remind them that a real company will never ask for a password or a code."
+        },
+        {
+          "kind": "big",
+          "big": "Not proof",
+          "sub": "a caller knowing you means nothing",
+          "backdrop": "Phone",
+          "say": "If you remember one line, make it this one. A stranger knowing your details proves nothing. Verify the sender yourself, using a route you chose, before you share a single digit."
+        },
+        {
+          "kind": "photo",
+          "query": "Letterbox",
+          "caption": "Be careful where you give your details",
+          "say": "You can also give less away. Skip optional fields, use a delivery safe place, and think twice before saving every card. Fewer details held means fewer details lost."
+        },
+        {
+          "kind": "clip",
+          "query": "Smartphone",
+          "caption": "Next up: what a breach really means",
+          "say": "If this helped, subscribe for more plain English security. Next, watch our guide to the safe account scam, which is exactly how stolen details get used on the phone. See you there."
+        }
+      ]
+    }
+  ]
+}

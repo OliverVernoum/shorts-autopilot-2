@@ -1,0 +1,298 @@
+{
+  "id": "L013-clickfix-fake-captcha-explained",
+  "title": "ClickFix Fake CAPTCHA Scams Explained: Why 'Verify You're Human' Can Be a Trap",
+  "description": "ClickFix fake CAPTCHA scams trick you into running something yourself by pretending to verify that you are human. This video explains how the fake box works, why it beats ordinary virus warnings, and the one rule that stops it, based on a Microsoft report published in December twenty twenty six.",
+  "tags": [
+    "ClickFix",
+    "fake CAPTCHA",
+    "fake captcha scam",
+    "verify you are human scam",
+    "how to spot fake captcha",
+    "clipboard scam",
+    "browser extension malware",
+    "Microsoft threat report",
+    "cyber security for beginners",
+    "stay safe online UK"
+  ],
+  "thumb_text": "Fake CAPTCHA: stop here",
+  "thumb_highlight": "stop",
+  "sources": [
+    "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
+    "https://www.ncsc.gov.uk/collection/phishing-scams",
+    "https://securityboulevard.com/2026/11/clickfix-attack-explained-how-fake-captchas-work-and-how-to-stop-them/"
+  ],
+  "chapters": [
+    {
+      "title": "The box that asks a favour",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Verify you're human?",
+          "sub": "the box that wants a favour",
+          "backdrop": "Laptop computer",
+          "say": "Remember when clicking pictures of traffic lights was the worst a CAPTCHA could ask? Now a fake one can ask for a favour that hands over your computer. This video explains the trick, and the one rule that beats it."
+        },
+        {
+          "kind": "3d",
+          "model": "laptop",
+          "set": "desk",
+          "move": "push_in",
+          "spin": false,
+          "say": "A real CAPTCHA checks you are not a bot by asking you to click, tick or pick pictures. It stays inside the web page. It never needs you to open anything on your computer. Hold on to that fact, because it is your whole defence."
+        },
+        {
+          "kind": "big",
+          "big": "You do the work",
+          "sub": "not the hacker",
+          "backdrop": "Computer screen",
+          "say": "The trick has a name, ClickFix. Instead of breaking in, the criminal asks you to let them in. A page pretends something is broken or needs verifying, then talks you into doing the risky step yourself."
+        },
+        {
+          "kind": "stock",
+          "query": "person typing on laptop at night",
+          "caption": "A page that seems routine",
+          "say": "The page can look calm and official, and it usually appears when you are busy or curious, such as looking up prices or a free download. It borrows the look of trusted services to lower your guard."
+        },
+        {
+          "kind": "big",
+          "big": "Reported Dec 2026",
+          "sub": "Microsoft Threat Intelligence",
+          "backdrop": "Newspaper",
+          "say": "Microsoft published a report on the eighth of December twenty twenty six describing one such campaign aimed at cryptocurrency users. We will use it as a case study, and keep to what it reported, with no instructions for copying it."
+        },
+        {
+          "kind": "photo",
+          "query": "Web browser",
+          "caption": "Why this works on careful people",
+          "say": "This works even on careful people because nothing is downloaded by the page in an obvious way. You are the one who presses the keys. It slips past the usual warning signs, because there is nothing to click on that looks like malware."
+        }
+      ]
+    },
+    {
+      "title": "How the fake box works",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "What the page asks",
+          "sub": "three keystrokes, no download",
+          "backdrop": "Keyboard",
+          "say": "Without giving a recipe, here is the shape of the trick. It matters, because once you recognise the shape, you will spot variants with new wording and new logos."
+        },
+        {
+          "kind": "stock",
+          "query": "close up of computer keyboard",
+          "caption": "The ask is physical",
+          "say": "In the reported case, a fake reCAPTCHA told visitors to press a short sequence of keys. Behind the scenes, the page had already placed hidden text on their clipboard, ready to be pasted. The person never sees what it says."
+        },
+        {
+          "kind": "steps",
+          "steps": [
+            "Page claims you must prove you are human",
+            "It tells you to open a system window",
+            "It tells you to paste and confirm",
+            "You run the attacker's text yourself"
+          ],
+          "backdrop": "Keyboard close up",
+          "say": "Four beats. The page says you must prove you are human. It tells you to open a system window. It tells you to paste and confirm. And that runs the attacker's own text, with your permission. That is the entire scam."
+        },
+        {
+          "kind": "3d",
+          "model": "keyboard",
+          "set": "dark",
+          "move": "orbit",
+          "spin": false,
+          "say": "Why does it work? Because your computer trusts what you type. When a person runs something, security tools often treat it as intended. So the scam gets the criminal's text approved by the one person who should have said no."
+        },
+        {
+          "kind": "big",
+          "big": "Never a real one",
+          "sub": "ever",
+          "backdrop": "Padlock",
+          "say": "Here is the rule that settles it. A genuine CAPTCHA never asks you to open a window on your computer and paste something. If a page does, close the tab. You do not need to read it, understand it or argue with it."
+        },
+        {
+          "kind": "clip",
+          "query": "Computer screen",
+          "caption": "Trust the rule, not the logo",
+          "say": "Logos and wording can look perfect, since copying them is trivial. So do not judge by looks. Judge by what the page asks you to do. The request itself is the red flag, whoever the page claims to be."
+        }
+      ]
+    },
+    {
+      "title": "What the Microsoft report found",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "A real case, carefully",
+          "sub": "what was reported",
+          "backdrop": "Document",
+          "say": "Let us look at what Microsoft reported, and nothing beyond it. It shows how the trick grows from one box into a full set up, and why one careless paste can have long consequences."
+        },
+        {
+          "kind": "photo",
+          "query": "Cryptocurrency",
+          "caption": "Crypto users were the target",
+          "say": "According to the report, the people targeted were cryptocurrency users, who are attractive to criminals because accounts can be emptied quickly and payments are hard to reverse. The fake box was shown on a compromised page about prices."
+        },
+        {
+          "kind": "big",
+          "big": "A fake PDF viewer",
+          "sub": "it had no PDF features",
+          "backdrop": "Browser window",
+          "say": "The report says the paste led to a browser add-on dressed as a PDF viewer, with no real PDF features. Microsoft says it could steal cookies and form data, take screenshots of what you view."
+        },
+        {
+          "kind": "clip",
+          "query": "Robot",
+          "caption": "An AI helper turned against you",
+          "say": "It also says a legitimate open source AI coding tool was abused to carry out extra steps. The tool itself is not the villain. Criminals just borrow whatever trusted software is lying around, which makes the activity harder to spot."
+        },
+        {
+          "kind": "timeline",
+          "events": [
+            {
+              "year": "Step 1",
+              "text": "Fake box appears"
+            },
+            {
+              "year": "Step 2",
+              "text": "Text pasted by victim"
+            },
+            {
+              "year": "Step 3",
+              "text": "Fake add-on installed"
+            },
+            {
+              "year": "Step 4",
+              "text": "Sessions and cookies at risk"
+            }
+          ],
+          "backdrop": "Clock",
+          "say": "The report describes an hourly scheduled task that kept reinstalling the add-on, so deleting the extension alone was not enough. That persistence is why prevention beats clean up, and why this story matters even if you never use crypto."
+        },
+        {
+          "kind": "stock",
+          "query": "security analyst monitoring screens",
+          "caption": "Researchers share findings",
+          "say": "Reports like this exist so defenders can spot and block the trick. As a home user, you do not need the technical detail. You only need the rule, and a calm response if you slip."
+        }
+      ]
+    },
+    {
+      "title": "If you already pasted it",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Pasted it? Stay calm",
+          "sub": "act in this order",
+          "backdrop": "Smartphone",
+          "say": "If you have ever pasted something and now feel sick, take a breath. Many people have, and quick calm action limits the harm. Here is a sensible order, from the most urgent step to the follow up."
+        },
+        {
+          "kind": "stock",
+          "query": "man looking worried at laptop",
+          "caption": "Do not panic, act in order",
+          "say": "First, disconnect that computer from the internet, so nothing more can be sent or downloaded. Do not keep using it for banking or email. Then use another clean device for the rest of these steps."
+        },
+        {
+          "kind": "steps",
+          "steps": [
+            "Disconnect from the internet",
+            "Use a different clean device",
+            "Change passwords and sign out everywhere",
+            "Tell your bank if money is involved",
+            "Run a full security scan or seek help"
+          ],
+          "backdrop": "Checklist",
+          "say": "Five steps. Disconnect from the internet. Move to a different, clean device. Change passwords and sign out of accounts everywhere. Tell your bank if money is involved. Then run a full security scan, or ask a trusted professional to check it."
+        },
+        {
+          "kind": "3d",
+          "model": "smartphone",
+          "set": "desk",
+          "move": "orbit",
+          "spin": false,
+          "say": "Use your phone for the changes. Sign out of every session, switch on two step login, and check recovery email and phone settings. Stolen sessions can stay valid until you sign out, so this step matters more than it sounds."
+        },
+        {
+          "kind": "big",
+          "big": "Remove extras too",
+          "sub": "extensions and scheduled tasks",
+          "backdrop": "Gear",
+          "say": "The report says the add-on came back every hour, so checking your browser extensions and any odd scheduled tasks matters. If that sounds daunting, a reputable repair shop or your workplace IT can do it quickly."
+        },
+        {
+          "kind": "clip",
+          "query": "Padlock",
+          "caption": "Report it, it helps others",
+          "say": "Finally, report it. In the UK you can report scam pages to the National Cyber Security Centre and fraud to Report Fraud, the service that replaced Action Fraud. Reporting is not an admission of foolishness. It helps protect the next person."
+        }
+      ]
+    },
+    {
+      "title": "Make yourself hard to trick",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Your defence kit",
+          "sub": "small habits, big effect",
+          "backdrop": "Shield",
+          "say": "Prevention is cheaper than recovery. A few small habits make this trick fail, whatever logo it wears this month. Let us build them in."
+        },
+        {
+          "kind": "stock",
+          "query": "person closing laptop lid",
+          "caption": "Close the tab. That is enough",
+          "say": "You do not have to investigate. You do not have to be sure. Closing the tab is a complete, free and instant defence. If the site really mattered, you can find the genuine one by typing its address."
+        },
+        {
+          "kind": "versus",
+          "left": {
+            "label": "Safe habit",
+            "items": [
+              "Close pages asking to paste",
+              "Type addresses yourself",
+              "Add-ons from the store"
+            ]
+          },
+          "right": {
+            "label": "Risky habit",
+            "items": [
+              "Follow the page's steps",
+              "Click link after link",
+              "Add any offered add-on"
+            ]
+          },
+          "backdrop": "Warning triangle",
+          "say": "Compare habits. Safe: close any page that tells you to paste something, type addresses yourself, and only add extensions from the official store. Risky: following whatever steps a page gives you, because the page is not your friend."
+        },
+        {
+          "kind": "quiz",
+          "question": "A page says paste this to prove you're human. You?",
+          "options": [
+            "Do it, it's quick",
+            "Close the tab",
+            "Ask the page why"
+          ],
+          "answer": 1,
+          "backdrop": "Question mark sign",
+          "say": "Close the tab. A real check does not need you to paste anything into your computer. Do not ask the page questions and do not try the steps just to see. Closing is the answer."
+        },
+        {
+          "kind": "3d",
+          "model": "padlock",
+          "set": "studio",
+          "move": "rise",
+          "spin": false,
+          "say": "Keep your protection switched on too. Updates, your built in security tools, and browser safe browsing all add layers. They are not perfect, but when you add them to a sensible rule, the odds favour you."
+        },
+        {
+          "kind": "clip",
+          "query": "Smartphone",
+          "caption": "Next up: fake downloads",
+          "say": "If this helped, subscribe for more plain English security. Next, watch our guide to fake software download sites, which are another way these traps reach your screen. See you there."
+        }
+      ]
+    }
+  ]
+}

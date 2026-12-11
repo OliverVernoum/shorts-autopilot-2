@@ -1,0 +1,335 @@
+{
+ "id": "L011-elite-1984-galaxy-seed-bbc-micro",
+ "title": "How Elite fit 2,048 planets into a 1984 BBC Micro: the seed trick",
+ "description": "How did Elite fit eight galaxies and 2,048 planets into a 1984 BBC Micro? This video explains the seed trick that let David Braben and Ian Bell generate a whole universe from a few bytes, and why procedural generation still shapes games like Elite Dangerous and No Man's Sky.",
+ "tags": [
+  "Elite 1984",
+  "BBC Micro",
+  "procedural generation",
+  "David Braben",
+  "Ian Bell",
+  "retro gaming",
+  "game history",
+  "Elite Dangerous",
+  "hardware limits",
+  "how games work"
+ ],
+ "thumb_text": "2,048 planets, 32K",
+ "thumb_highlight": "2,048",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Elite_(video_game)",
+  "https://www.iancgbell.clara.net/elite/text/index.htm"
+ ],
+ "chapters": [
+  {
+   "title": "A galaxy on a cassette",
+   "scenes": [
+    {
+     "kind": "title",
+     "big": "A galaxy in your pocket",
+     "sub": "from a 1984 cassette",
+     "backdrop": "BBC Micro",
+     "say": "You switch on a 1984 home computer, load a cassette, and a whole galaxy opens up: thousands of planets to trade and fight across. In this video you will learn how two Cambridge students squeezed that universe into a few kilobytes, by storing almost none of it."
+    },
+    {
+     "kind": "3d",
+     "model": "BBC Micro computer",
+     "set": "desk",
+     "move": "push_in",
+     "spin": false,
+     "say": "The machine was the BBC Micro, a British school and home computer with 32 kilobytes of memory in its popular model. That is smaller than a single low resolution photo on your phone, and it had to hold the program, the screen and the entire game."
+    },
+    {
+     "kind": "photo",
+     "query": "Cassette tape",
+     "caption": "Games came on tape",
+     "say": "Games came on cassette tape or small floppy discs. There was no room for a giant map file, and no way to stream one. If a galaxy was going to exist, the computer had to invent it on the spot."
+    },
+    {
+     "kind": "game",
+     "query": "Elite Dangerous",
+     "caption": "Elite's modern descendant",
+     "say": "That game was Elite, released in 1984 by David Braben and Ian Bell, and it is the ancestor of today's Elite Dangerous. The trick behind it is one of the most elegant in gaming history."
+    }
+   ]
+  },
+  {
+   "title": "Two students and a big idea",
+   "scenes": [
+    {
+     "kind": "title",
+     "big": "Two students, one dream",
+     "sub": "Braben and Bell",
+     "backdrop": "Cambridge",
+     "say": "Before the code, there was a dream. Imagine you are a student who wants to build a game where you start with a tiny ship, and end as a legend."
+    },
+    {
+     "kind": "photo",
+     "query": "University of Cambridge",
+     "caption": "Where it began",
+     "say": "David Braben and Ian Bell both studied at Cambridge University. Both loved science fiction and early computer games, and they were both young programmers who loved the idea of an open ended space game."
+    },
+    {
+     "kind": "photo",
+     "query": "Acorn Computers",
+     "caption": "Acorn, the maker",
+     "say": "Acornsoft was the software arm of Acorn Computers, the company behind the BBC Micro. Reportedly, the pair were encouraged to team up and combine Braben's design with Bell's talent for three dimensional graphics."
+    },
+    {
+     "kind": "steps",
+     "steps": [
+      "Trade goods between worlds",
+      "Fight pirates and police",
+      "Earn kills to rank up",
+      "Reach the rank of Elite"
+     ],
+     "backdrop": "Space station",
+     "say": "The design was simple but deep. You flew a ship, bought goods cheap, sold them dear, and fought off pirates. Your combat rank climbed from Harmless all the way up to the title that gave the game its name."
+    },
+    {
+     "kind": "stock",
+     "query": "stars galaxy night sky",
+     "caption": "A universe to fill",
+     "say": "But a trading game needs places to trade. The more worlds, the better it feels, and that created the big problem: where do you put them?"
+    }
+   ]
+  },
+  {
+   "title": "The problem of space",
+   "scenes": [
+    {
+     "kind": "title",
+     "big": "Where do you put a galaxy?",
+     "sub": "the memory problem",
+     "backdrop": "Computer memory",
+     "say": "Here is the problem every player never saw. A planet needs a name, a government, an economy, a tech level and a description, and the computer had almost no space to keep any of that."
+    },
+    {
+     "kind": "big",
+     "big": "2,048 planets",
+     "sub": "eight galaxies of 256",
+     "backdrop": "Galaxy",
+     "say": "The final game has eight galaxies, each with 256 planets, so 2,048 worlds in total. Storing even a short description for each would have eaten the whole memory several times over."
+    },
+    {
+     "kind": "photo",
+     "query": "Floppy disk",
+     "caption": "Storage was tiny",
+     "say": "Even worse, the team could not just ship a data file. The game had to fit in the computer's memory, with the 3D ships and the screen drawing on top. Braben has said in interviews that the original plan was far bigger, far too big for anyone to explore."
+    },
+    {
+     "kind": "quiz",
+     "question": "How did Elite store 2,048 planets?",
+     "options": [
+      "A huge data file",
+      "A short rule and a seed",
+      "It streamed from tape"
+     ],
+     "answer": 1,
+     "backdrop": "BBC Micro",
+     "say": "So how did they do it? Is the answer a huge data file, a short rule and a seed, or streaming from tape? The answer is the rule and the seed."
+    }
+   ]
+  },
+  {
+   "title": "The seed trick",
+   "scenes": [
+    {
+     "kind": "title",
+     "big": "The secret: a seed",
+     "sub": "numbers that grow worlds",
+     "backdrop": "Fibonacci",
+     "say": "Now the clever part. The whole galaxy comes from a tiny starting number, a little like planting one seed and getting a forest."
+    },
+    {
+     "kind": "clip",
+     "query": "Fibonacci sequence",
+     "caption": "Numbers from numbers",
+     "say": "Elite uses a number generator that works like the Fibonacci sequence, where each new number comes from adding earlier ones. Ian Bell has explained that the game keeps three 16 bit numbers, and each step adds them together and shifts them along."
+    },
+    {
+     "kind": "steps",
+     "steps": [
+      "Start with three numbers",
+      "Add and shift them",
+      "Read the result as a planet",
+      "Repeat 256 times"
+     ],
+     "backdrop": "Mathematics",
+     "say": "Run that step again and again, and each round gives the numbers for one planet: its name, its economy, its government and its size. The same seed always gives the same galaxy, so every player sees the same universe."
+    },
+    {
+     "kind": "3d",
+     "model": "Retro computer keyboard",
+     "set": "dark",
+     "move": "orbit",
+     "spin": false,
+     "say": "That is the magic. The galaxy is never stored. It is rebuilt from a few bytes of seed, every time you need it, and it is always identical."
+    },
+    {
+     "kind": "big",
+     "big": "6 bytes",
+     "sub": "a seed for each galaxy",
+     "backdrop": "Computer chip",
+     "say": "Three 16 bit numbers is six bytes. Six bytes of data, and a short routine, replace what would otherwise be thousands of entries."
+    }
+   ]
+  },
+  {
+   "title": "Names and worlds",
+   "scenes": [
+    {
+     "kind": "title",
+     "big": "Planets with real names",
+     "sub": "built from tiny pieces",
+     "backdrop": "Planet",
+     "say": "Here is where it gets fun. Those random numbers do not just set the economy, they also make planet names that sound real."
+    },
+    {
+     "kind": "steps",
+     "steps": [
+      "Pick from a table of syllables",
+      "Join a few pieces",
+      "Get a name like Lave",
+      "Turn numbers into a description"
+     ],
+     "backdrop": "Alphabet",
+     "say": "The game holds a small table of two letter pairs. The seed picks pairs from it and joins them, so you get names that feel pronounceable. Lave and Diso became famous this way, and fans still visit them in newer games."
+    },
+    {
+     "kind": "versus",
+     "left": {
+      "label": "Stored galaxy",
+      "items": [
+       "Every planet saved",
+       "Needs huge memory",
+       "Fixed and rigid"
+      ]
+     },
+     "right": {
+      "label": "Seeded galaxy",
+      "items": [
+       "Rebuilt from a seed",
+       "Needs a few bytes",
+       "Same for every player"
+      ]
+     },
+     "backdrop": "Galaxy",
+     "say": "Compare the two ideas. A stored galaxy needs memory for each planet. A seeded galaxy needs only the rules, and that is why a tiny computer could hold something so large."
+    },
+    {
+     "kind": "game",
+     "query": "Elite Dangerous",
+     "caption": "The idea lives on",
+     "say": "Modern space games still use the same idea. Many procedural games reduce huge worlds to a seed and a recipe, though today's rules are far more complex than a 1984 routine."
+    },
+    {
+     "kind": "stock",
+     "query": "person playing retro video game",
+     "caption": "Old-school play",
+     "say": "And it felt like a real place. Prices differed from planet to planet, so a trader who learned the map felt clever, even though the map was just arithmetic."
+    }
+   ]
+  },
+  {
+   "title": "The twist and the wireframes",
+   "scenes": [
+    {
+     "kind": "title",
+     "big": "Then they cut it down",
+     "sub": "a universe too big",
+     "backdrop": "Space",
+     "say": "One more twist. If a seed can make eight galaxies, why not many more? In fact, the creators have said they designed for a far larger number, and then cut it back."
+    },
+    {
+     "kind": "timeline",
+     "events": [
+      {
+       "year": "1984",
+       "text": "Acornsoft publishes Elite"
+      },
+      {
+       "year": "1984",
+       "text": "BBC Micro release"
+      },
+      {
+       "year": "1985",
+       "text": "Ports spread to more computers"
+      },
+      {
+       "year": "2014",
+       "text": "Elite Dangerous arrives"
+      }
+     ],
+     "backdrop": "Retro computer",
+     "say": "Here is the short story. Acornsoft published the game in 1984, and ports followed on other machines. Decades later, Elite Dangerous brought the idea to modern hardware."
+    },
+    {
+     "kind": "photo",
+     "query": "Wireframe model",
+     "caption": "Wireframe ships",
+     "say": "The cuts were practical. Braben has said the team worried that too many galaxies would feel overwhelming and make the game seem unreal. Eight galaxies was a size that players could actually enjoy."
+    },
+    {
+     "kind": "3d",
+     "model": "Spaceship toy model",
+     "set": "dark",
+     "move": "orbit",
+     "spin": true,
+     "say": "Meanwhile, Bell's 3D engine drew ships as wireframes, plain lines with hidden edges removed. That took far less memory than painted artwork, yet the ships still looked solid as they spun past your window."
+    },
+    {
+     "kind": "clip",
+     "query": "Wireframe 3D rotating",
+     "caption": "Lines instead of pixels",
+     "say": "Lines instead of fills, rules instead of data, and a screen that mixed the two. Each choice saved a few bytes, and together they made a universe."
+    }
+   ]
+  },
+  {
+   "title": "Why it still matters",
+   "scenes": [
+    {
+     "kind": "title",
+     "big": "Why it still matters",
+     "sub": "small rules, huge worlds",
+     "backdrop": "Retro games",
+     "say": "So what did Elite prove? That a small set of rules can feel bigger than any file you could store."
+    },
+    {
+     "kind": "photo",
+     "query": "No Man's Sky",
+     "caption": "Procedural worlds today",
+     "say": "Games like No Man's Sky and Minecraft are built on the same principle: generate the world from a seed instead of storing it. The first game to show how far that could go in the home computer age was Elite."
+    },
+    {
+     "kind": "bars",
+     "bars": [
+      {
+       "label": "Galaxies",
+       "value": 8
+      },
+      {
+       "label": "Planets per galaxy",
+       "value": 256
+      },
+      {
+       "label": "Seed bytes",
+       "value": 6
+      }
+     ],
+     "unit": "",
+     "title": "Elite in numbers",
+     "backdrop": "Galaxy",
+     "say": "Look at the numbers again: eight galaxies, 256 planets in each, and six bytes of seed. The size of the idea was far bigger than the size of the file."
+    },
+    {
+     "kind": "game",
+     "query": "Elite Dangerous",
+     "caption": "Official trailer footage",
+     "say": "If you enjoyed this, subscribe, and tell me which game to take apart next. Your suggestions decide what comes next."
+    }
+   ]
+  }
+ ]
+}

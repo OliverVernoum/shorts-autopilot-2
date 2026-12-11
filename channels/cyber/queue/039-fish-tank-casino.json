@@ -1,0 +1,62 @@
+{
+  "id": "039-fish-tank-casino",
+  "title": "How a Fish Tank Thermometer Hacked a Casino 😮",
+  "description": "A widely reported case where a smart aquarium thermometer became the weak link into a casino network, and what it teaches about smart gadgets.",
+  "tags": [
+    "IoT security",
+    "smart devices",
+    "casino hack",
+    "network segmentation",
+    "cybersecurity"
+  ],
+  "series_tag": "#039",
+  "sources": [
+    "https://www.washingtonpost.com/news/innovations/wp/2017/07/21/how-a-fish-tank-helped-hack-a-casino/"
+  ],
+  "scenes": [
+    {
+      "kind": "3d",
+      "model": "aquarium fish tank",
+      "set": "living room",
+      "move": "push_in",
+      "say": "If you ever bought a smart gadget and forgot about it, you probably thought it was harmless. A famous case says otherwise."
+    },
+    {
+      "kind": "stock",
+      "query": "colourful fish swimming in aquarium",
+      "say": "A casino had a fish tank in its lobby. Its thermometer was connected to the internet so staff could check the water."
+    },
+    {
+      "kind": "3d",
+      "model": "digital aquarium thermometer",
+      "set": "dark",
+      "move": "orbit",
+      "spin": true,
+      "say": "Security firm Darktrace reported that attackers got in through that tiny gadget, because it sat on the same network as everything else."
+    },
+    {
+      "kind": "stock",
+      "query": "server room corridor blinking lights",
+      "say": "From there, they reportedly found a database of high spending customers and copied it out."
+    },
+    {
+      "kind": "3d",
+      "model": "network switch",
+      "set": "studio",
+      "move": "dolly",
+      "say": "The thermometer was never the target. It was simply the unlocked side door nobody was watching."
+    },
+    {
+      "kind": "3d",
+      "model": "wifi router",
+      "set": "desk",
+      "move": "top_down",
+      "say": "The fix is simple. Keep smart gadgets on a separate guest network, so a weak one cannot reach your laptop or phone."
+    },
+    {
+      "kind": "stock",
+      "query": "hand changing wifi settings on phone",
+      "say": "Update them, change default passwords, and unplug what you no longer use. Small things, big doors."
+    }
+  ]
+}
