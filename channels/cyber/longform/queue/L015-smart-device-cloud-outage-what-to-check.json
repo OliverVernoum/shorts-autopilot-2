@@ -1,0 +1,278 @@
+{
+  "id": "L015",
+  "title": "Smart Devices Stop Working: How Cloud Outages Work and What to Check Before Buying",
+  "description": "Smart device cloud outages explain why a remote, hub or camera can stop working when the maker's servers go down. This video explains the hidden cloud engineering behind everyday gadgets, what was reported about the December 2026 Logitech Harmony outage, why support end dates matter for security, and the UK rules and buying checks that protect you.",
+  "tags": [
+    "smart device cloud outage",
+    "why smart devices stop working",
+    "Logitech Harmony outage",
+    "smart home security",
+    "UK smart device law",
+    "PSTI Act",
+    "security updates end of support",
+    "smart home for beginners",
+    "buying smart devices safely",
+    "cyber security for beginners"
+  ],
+  "thumb_text": "Remote dead? Blame the cloud",
+  "thumb_highlight": "cloud",
+  "sources": [
+    "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
+    "https://thehackernews.com/2024/04/new-uk-law-bans-default-passwords-on.html"
+  ],
+  "chapters": [
+    {
+      "title": "The remote that went quiet",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Your remote just died",
+          "sub": "and the cloud did it",
+          "backdrop": "Television remote",
+          "say": "You know that moment when the telly will not switch on, you press the remote harder, and nothing happens. Sometimes the batteries are fine and the fault is hundreds of miles away. In this video you will learn why, and the checks that protect you before you buy."
+        },
+        {
+          "kind": "3d",
+          "model": "universal TV remote control",
+          "set": "living room",
+          "move": "push_in",
+          "say": "In December twenty twenty six, BleepingComputer reported that Logitech's Harmony cloud services went down on Wednesday the ninth. Harmony remotes and hubs stopped responding or lagged badly, and some commands reportedly took up to ten minutes to register. A remote is supposed to be simple. So what went wrong?",
+          "spin": true
+        },
+        {
+          "kind": "big",
+          "big": "Needs a server",
+          "sub": "your gadget phones home",
+          "backdrop": "Cloud",
+          "say": "Here is the hidden engineering. Many modern gadgets are not whole products. They are a physical shell with an invisible partner, a company server that holds your settings, your logins and sometimes the instructions themselves. When the partner goes quiet, the shell can too."
+        },
+        {
+          "kind": "clip",
+          "query": "Living room television",
+          "caption": "Everyday kit, hidden dependency",
+          "say": "Think about your home. A smart speaker, a doorbell, a thermostat, a plug, a hub. Each one may quietly depend on a company you have never thought about. That is not automatically bad, but it is worth knowing, because it changes what could go wrong."
+        }
+      ]
+    },
+    {
+      "title": "Why gadgets phone home",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Why gadgets phone home",
+          "sub": "three jobs for the cloud",
+          "backdrop": "Wifi router",
+          "say": "Before you worry, let us understand why makers do this. It is not a plot. There are three genuine jobs a company server does, and each one is also a place where things can break. Let us go through them."
+        },
+        {
+          "kind": "3d",
+          "model": "home wifi router",
+          "set": "desk",
+          "move": "orbit",
+          "say": "Job one is the connection. Your gadget reaches out through your router to the maker's server, so you can control it from the pub or the office. You do not open anything on your router. The gadget makes the call itself, which is convenient and also means it depends on that server being there."
+        },
+        {
+          "kind": "steps",
+          "steps": [
+            "Account and login stored remotely",
+            "Settings and schedules saved online",
+            "Voice and app features run remotely",
+            "Updates delivered from the maker"
+          ],
+          "backdrop": "Server room",
+          "say": "Four things often live on the maker's side. Your account and login. Your saved settings and schedules. Features such as voice assistants or the phone app. And software updates. If any of these servers is down, or switched off for good, you can lose the lot."
+        },
+        {
+          "kind": "stock",
+          "query": "Hand holding smartphone app",
+          "caption": "The app is only a window",
+          "say": "Your phone app is only a window onto that remote system. It looks like it is talking to the device on your sofa, but often it is talking to a server first, which then passes the message back down to your home."
+        },
+        {
+          "kind": "versus",
+          "left": {
+            "label": "Cloud dependent",
+            "items": [
+              "Needs maker's servers",
+              "Stops if they go down",
+              "Ends if firm closes"
+            ]
+          },
+          "right": {
+            "label": "Works locally",
+            "items": [
+              "Talks inside your home",
+              "Survives an outage",
+              "Keeps basic controls"
+            ]
+          },
+          "backdrop": "Signpost arrows",
+          "say": "So here is the key difference. A cloud dependent gadget needs the maker's servers for even basic jobs. A gadget with local control can still do its core job inside your home when the internet or the maker is having a bad day."
+        }
+      ]
+    },
+    {
+      "title": "Outage or attack?",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Outage or attack?",
+          "sub": "what we know, and don't",
+          "backdrop": "Magnifying glass",
+          "say": "Now let us be careful, because this is where rumours spread. When something big goes dark, people assume a cyberattack. Sometimes that is true, but often nobody outside the company knows. So here is what was actually reported."
+        },
+        {
+          "kind": "photo",
+          "query": "Server room",
+          "caption": "Cause not given publicly",
+          "say": "According to BleepingComputer, Logitech said it took Harmony cloud services offline to perform security maintenance, and expected to restore them within twenty four hours. The company did not say whether this was a cyberattack, and the cause has not been confirmed. We will not guess, and neither should you."
+        },
+        {
+          "kind": "timeline",
+          "events": [
+            {
+              "year": "9 Dec",
+              "text": "Logitech acknowledges problem"
+            },
+            {
+              "year": "9 Dec",
+              "text": "Emergency maintenance stated"
+            },
+            {
+              "year": "11 Dec",
+              "text": "Services still reported down"
+            },
+            {
+              "year": "Later",
+              "text": "Restoration promised in 24h"
+            }
+          ],
+          "backdrop": "Calendar",
+          "say": "The reported timeline runs like this. On the ninth, Logitech acknowledged a problem and later spoke of emergency maintenance. By the eleventh, reports said services were still down, and users complained of little communication for nearly two days. The details may change as the story develops."
+        },
+        {
+          "kind": "clip",
+          "query": "Person frustrated at television",
+          "caption": "Users left without basic control",
+          "say": "Some users said even basic local control stopped working, and reported workarounds with mixed results, such as cutting the hub off from the internet. I will not walk through those here, because they vary by model. The lesson is bigger than one brand."
+        }
+      ]
+    },
+    {
+      "title": "When support has an end date",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Support has an end date",
+          "sub": "the quiet danger",
+          "backdrop": "Calendar",
+          "say": "There is a second problem, quieter than an outage. Every connected gadget has a day when the maker stops looking after it. That day matters for your safety, not only your convenience."
+        },
+        {
+          "kind": "3d",
+          "model": "smart speaker",
+          "set": "living room",
+          "move": "dolly",
+          "say": "Here is why. Software has flaws, and makers fix them with updates. Once a gadget stops receiving those fixes, any flaw found afterwards stays open. Your old speaker, camera or router keeps working, but it slowly becomes a weaker door in your home network.",
+          "spin": true
+        },
+        {
+          "kind": "big",
+          "big": "No fixes, risk",
+          "sub": "old kit gets riskier",
+          "backdrop": "Padlock open",
+          "say": "We saw this idea in our video on software updates and WannaCry. Unfixed flaws are what criminals look for. A gadget that still works but no longer gets security updates is a quiet risk, because nothing on screen tells you."
+        },
+        {
+          "kind": "stock",
+          "query": "Person unplugging cable",
+          "caption": "Retire gadgets that lose support",
+          "say": "The sensible habit is simple. Check how long your gadgets will get updates, and when that ends, replace the gadget or at least stop relying on it for anything important, like a camera watching your front door."
+        }
+      ]
+    },
+    {
+      "title": "The UK law that helps",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "The law on your side",
+          "sub": "UK smart device rules",
+          "backdrop": "Courthouse",
+          "say": "The good news is that UK law now pushes makers in the right direction. This is the part most buyers never hear about, and it gives you a very practical question to ask in the shop."
+        },
+        {
+          "kind": "photo",
+          "query": "Smart doorbell",
+          "caption": "Covers many connected products",
+          "say": "The UK product security rules came into force on the twenty ninth of April twenty twenty four. As reported at the time, they cover internet connectable products such as smart speakers, TVs, doorbells, cameras, baby monitors, phones, consoles and many home appliances."
+        },
+        {
+          "kind": "steps",
+          "steps": [
+            "No guessable default passwords",
+            "A way to report security flaws",
+            "A stated update period"
+          ],
+          "backdrop": "Checklist",
+          "say": "Three headline requirements. First, makers must not ship devices with guessable default passwords. Second, they must give a point of contact for reporting security issues. Third, they must state how long the device is expected to get important security updates."
+        },
+        {
+          "kind": "3d",
+          "model": "smart security camera",
+          "set": "dark",
+          "move": "orbit",
+          "say": "That third rule is your buying tool. Before you pay, look for the stated support period, in the listing, the box or the maker's website. Reported penalties for breaking the rules can reach ten million pounds or four per cent of global turnover, whichever is higher.",
+          "spin": true
+        }
+      ]
+    },
+    {
+      "title": "Your buying checklist",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Your buying checklist",
+          "sub": "four questions",
+          "backdrop": "Shopping basket",
+          "say": "So here is the payoff. Four questions before you buy any connected gadget, and a few habits afterwards. None needs technical skill, and together they can save you a dead remote, or a weak door in your home."
+        },
+        {
+          "kind": "steps",
+          "steps": [
+            "How long will it get updates?",
+            "Does it work without the cloud?",
+            "Is there a reset and local control?",
+            "Does it need an account at all?"
+          ],
+          "backdrop": "Question mark sign",
+          "say": "Ask these. How long will it get security updates? Does it still do its basic job without the maker's cloud? Can you reset it and control it locally? And does it really need an account? Fewer dependencies mean fewer ways to be stranded."
+        },
+        {
+          "kind": "stock",
+          "query": "Person setting up smart home",
+          "caption": "Change defaults, turn on updates",
+          "say": "After buying, do the basics. Set a strong unique password, switch on automatic updates, and keep gadgets on your guest network if your router offers one. Keep a cheap manual fallback too, like a plain button on the telly."
+        },
+        {
+          "kind": "quiz",
+          "question": "Before buying a smart camera, check?",
+          "options": [
+            "Stated update period",
+            "Colour of the box",
+            "Number of apps"
+          ],
+          "answer": 0,
+          "backdrop": "Question mark sign",
+          "say": "The stated update period tells you how long the maker promises to fix security flaws. It is the single most useful number on the listing, and the law now means makers have to say it."
+        },
+        {
+          "kind": "clip",
+          "query": "Home with smart lights",
+          "caption": "Pick kit that fails gracefully",
+          "say": "To recap: gadgets lean on company servers, outages happen, support ends, and UK rules give you a question to ask. If this helped, subscribe, and watch our video on updates and WannaCry next, then the one on securing your router. Thanks for watching."
+        }
+      ]
+    }
+  ]
+}

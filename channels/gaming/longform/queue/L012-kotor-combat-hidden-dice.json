@@ -1,0 +1,294 @@
+{
+  "id": "L012",
+  "title": "Knights of the Old Republic combat: the hidden dice under the lightsabers",
+  "description": "How did Knights of the Old Republic combat really work underneath the lightsaber duels? This video explains the Dungeons and Dragons style d20 rules, the round-based fights, the pause system and the Odyssey Engine behind BioWare's 2003 classic, and what the new remake announcement means.",
+  "tags": [
+    "Knights of the Old Republic",
+    "KOTOR remake",
+    "KOTOR combat",
+    "d20 system",
+    "BioWare",
+    "Star Wars games",
+    "hidden mechanics",
+    "Odyssey Engine",
+    "game history",
+    "Game Awards 2026"
+  ],
+  "thumb_text": "Your sword rolled dice",
+  "thumb_highlight": "dice",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Star_Wars:_Knights_of_the_Old_Republic_(video_game)",
+    "https://www.gamespot.com/articles/star-wars-knights-of-the-old-republic-remake-is-real-and-looks-fantastic/"
+  ],
+  "chapters": [
+    {
+      "title": "Your sword rolled dice",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Your sword rolled dice",
+          "sub": "KOTOR's hidden rulebook",
+          "backdrop": "Starfield sky",
+          "say": "You swing a lightsaber in Knights of the Old Republic, and it feels like pure action. But underneath, the game is rolling dice, like a tabletop campaign. In this video you will see how that hidden system worked, and why it matters now that a remake has been revealed."
+        },
+        {
+          "kind": "game",
+          "query": "Star Wars: Knights of the Old Republic",
+          "caption": "Knights of the Old Republic, 2003",
+          "say": "BioWare developed it and LucasArts published it. It reached Xbox in July 2003 and Windows that November. Players remember the story and the characters. Fewer remember that every fight was a quiet conversation between numbers."
+        },
+        {
+          "kind": "3d",
+          "model": "Original Xbox console",
+          "set": "living room",
+          "move": "push_in",
+          "spin": true,
+          "say": "It launched on the original Xbox, a box built for fast action. Yet its combat came from a very different world: pen and paper role-playing, where a die decides whether you hit."
+        },
+        {
+          "kind": "game",
+          "query": "Star Wars: Knights of the Old Republic",
+          "caption": "Combat in motion",
+          "say": "So what looked like a duel was really a stream of calculated outcomes. Let's open it up, and see why it worked so well. By the end, you will know exactly what happens in the half second between pressing attack and seeing the hit land."
+        }
+      ]
+    },
+    {
+      "title": "A tabletop game in disguise",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Tabletop in disguise",
+          "sub": "the d20 idea",
+          "backdrop": "Dice on a table",
+          "say": "Here is the big idea. BioWare did not invent a brand new combat system for this game. It borrowed an old one, and dressed it up in cinematic clothes. That choice saved years of design work, and gave players a rulebook that role-playing fans already trusted."
+        },
+        {
+          "kind": "photo",
+          "query": "Dice",
+          "caption": "Role-playing dice",
+          "say": "According to the game's Wikipedia entry, combat is round-based, with actions computed using Dungeons and Dragons rules, particularly the d20 system. In plain terms, a twenty-sided die, plus your skills, goes up against the target's defenses."
+        },
+        {
+          "kind": "3d",
+          "model": "Twenty-sided die",
+          "set": "desk",
+          "move": "orbit",
+          "spin": true,
+          "say": "You never saw a die on screen. The game rolled it for you, invisibly, again and again, and then showed the result as a sword swing, a blaster shot, or a miss."
+        },
+        {
+          "kind": "versus",
+          "left": {
+            "label": "What you see",
+            "items": [
+              "Lightsaber duels",
+              "Blaster fire",
+              "Smooth animation"
+            ]
+          },
+          "right": {
+            "label": "What it computes",
+            "items": [
+              "Dice rolls",
+              "Skill bonuses",
+              "Hit or miss"
+            ]
+          },
+          "backdrop": "Dice",
+          "say": "So there were two layers. On top, the show: swings, sparks and movie energy. Underneath, the rules: rolls, bonuses and outcomes. The trick of the game was keeping those two layers lined up so they felt like one."
+        }
+      ]
+    },
+    {
+      "title": "A round in slow motion",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "A round, slowed down",
+          "sub": "how a fight resolved",
+          "backdrop": "Hourglass",
+          "say": "You pressed attack and something happened fast. Let's slow it down and watch the machinery."
+        },
+        {
+          "kind": "steps",
+          "steps": [
+            "You queue an action",
+            "Dice decide each result",
+            "Fighters act together",
+            "Animations play in order"
+          ],
+          "backdrop": "Stopwatch",
+          "say": "Here is the loop. You and your enemies choose actions. The game resolves them in a round, and although combatants act simultaneously, the actions are displayed one after another, so it reads like a cinematic exchange."
+        },
+        {
+          "kind": "game",
+          "query": "Star Wars: Knights of the Old Republic",
+          "caption": "Pausing a fight",
+          "say": "The game also let you stop time. You could set combat to pause at certain events, at the end of each round, or never auto-pause at all. That pause is what made a dice-driven fight feel tactical instead of frantic. If a fight went badly, you could stop, rethink, and queue a different move, without any penalty for being slow."
+        },
+        {
+          "kind": "stock",
+          "query": "chess board pieces",
+          "caption": "Thinking in turns",
+          "say": "Think of it like chess played in a movie. You make a plan while the clock is frozen, then you press play and watch the plan collide with luck."
+        },
+        {
+          "kind": "quiz",
+          "question": "What decided if your attack landed?",
+          "options": [
+            "Aim and reflexes",
+            "Dice rule calculations",
+            "Random lightning"
+          ],
+          "answer": 1,
+          "backdrop": "Dice",
+          "say": "Quick check. What decided whether your attack landed? It was the hidden dice-style calculation, not your aim. If you guessed that, you have just understood the secret."
+        }
+      ]
+    },
+    {
+      "title": "Built to feel like a movie",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Why it felt cinematic",
+          "sub": "engine and story",
+          "backdrop": "Cinema lights",
+          "say": "So why did a dice game feel like a blockbuster? Part of the answer is the engine, and part is craft."
+        },
+        {
+          "kind": "3d",
+          "model": "Computer tower PC",
+          "set": "desk",
+          "move": "dolly",
+          "spin": false,
+          "say": "The game ran on the Odyssey Engine. Wikipedia describes it as based on BioWare's earlier Aurora Engine, but rewritten. That let BioWare place a role-playing rule set inside full three dimensional worlds."
+        },
+        {
+          "kind": "photo",
+          "query": "Film clapperboard",
+          "caption": "A movie set",
+          "say": "The team also leaned on film-like storytelling. Casey Hudson directed, Drew Karpyshyn wrote, and Jeremy Soule composed the music. Rules gave the game structure, and story gave it heart. Together they turned a spreadsheet of probabilities into a galaxy you cared about."
+        },
+        {
+          "kind": "bars",
+          "bars": [
+            {
+              "label": "Xbox score",
+              "value": 94
+            },
+            {
+              "label": "Windows score",
+              "value": 93
+            }
+          ],
+          "unit": "/100",
+          "title": "Critic scores",
+          "backdrop": "Stage lights",
+          "say": "Critics noticed. Metacritic lists scores of 94 out of 100 on Xbox and 93 on Windows. In 2004 it won the Game Developers Choice Award for Game of the Year, and it went on to sell about 3.2 million units by 2007."
+        },
+        {
+          "kind": "game",
+          "query": "Star Wars: Knights of the Old Republic",
+          "caption": "Dialogue and choices",
+          "say": "The lesson for designers was clear: hide the math, and show the drama. Players were free to think like a hero, not an accountant. The numbers worked quietly in the background, which is exactly where most players wanted them."
+        }
+      ]
+    },
+    {
+      "title": "The remake question",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Now it is coming back",
+          "sub": "the remake",
+          "backdrop": "Sci-fi city",
+          "say": "That brings us to today. At The Game Awards 2026, a remake of Knights of the Old Republic was officially revealed, and that is why you are seeing this game everywhere again."
+        },
+        {
+          "kind": "game",
+          "query": "Star Wars: Knights of the Old Republic",
+          "caption": "The original game",
+          "say": "Here is what is confirmed so far. Saber Interactive is developing it, after the project moved over from Aspyr Media. The reveal trailer used in-engine footage, with Bastila Shan, HK-47, Carth Onasi and Darth Malak returning."
+        },
+        {
+          "kind": "3d",
+          "model": "Modern game console",
+          "set": "living room",
+          "move": "pull_out",
+          "spin": true,
+          "say": "The announced platforms include PC, PlayStation 5 and Xbox Series X and S. No release date has been given, and the coverage says it will not arrive for a while."
+        },
+        {
+          "kind": "versus",
+          "left": {
+            "label": "Original, 2003",
+            "items": [
+              "Round-based dice combat",
+              "Pause at will",
+              "Rules under the hood"
+            ]
+          },
+          "right": {
+            "label": "Remake, reported",
+            "items": [
+              "More active combat",
+              "New choices",
+              "Original story kept"
+            ]
+          },
+          "backdrop": "Hologram",
+          "say": "Some writers described the trailer combat as lower to the ground and more active, but that is a reaction to a trailer, not an official spec. Whether the dice stay hidden under the surface is something we will have to wait to learn."
+        }
+      ]
+    },
+    {
+      "title": "What to watch for next",
+      "scenes": [
+        {
+          "kind": "title",
+          "big": "Spot the hidden dice",
+          "sub": "your new habit",
+          "backdrop": "Dice and controller",
+          "say": "Here is the payoff. Once you know one game hides its rules, you start seeing it everywhere. Many role-playing games do some version of this, and now you can spot it."
+        },
+        {
+          "kind": "timeline",
+          "events": [
+            {
+              "year": "2003",
+              "text": "Xbox release"
+            },
+            {
+              "year": "2004",
+              "text": "Game of the Year award"
+            },
+            {
+              "year": "2021",
+              "text": "Nintendo Switch release"
+            },
+            {
+              "year": "2026",
+              "text": "Remake revealed"
+            }
+          ],
+          "backdrop": "Old arcade cabinet",
+          "say": "Look at the journey. A 2003 console release, a Game of the Year award in 2004, a Switch release in 2021, and a remake revealed in 2026. That is a game people have refused to let go."
+        },
+        {
+          "kind": "stock",
+          "query": "video game controller",
+          "caption": "A controller",
+          "say": "Next time you play any role-playing game, ask yourself one question: is that hit coming from my aim, or from a hidden roll? The answer changes how you play, and how fair a loss feels. Thanks for watching, and see you in the next one."
+        },
+        {
+          "kind": "game",
+          "query": "The Simpsons: Hit & Run",
+          "caption": "Another 2026 comeback",
+          "say": "If you enjoyed this, subscribe, because next we will dig into how The Simpsons Hit and Run became a city you could drive around, and why its comeback is trending too."
+        }
+      ]
+    }
+  ]
+}
