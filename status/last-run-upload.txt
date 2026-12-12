@@ -1,2 +1,6 @@
 uploads today 0/4; 0 videos waiting on the Pi; scheduled up to: {"long-cyber": "2026-12-12T15:07:00+00:00", "long-gaming": "2026-12-10T16:07:00+00:00", "short-cyber": "2026-12-12T08:07:00+00:00", "short-gaming": "2026-12-10T19:07:00+00:00"}
-run at 2026-12-11T23:07:02Z (upload)
+[cyber] trends: 100 items (skipped: reddit: HTTP Error 403: Blocked)
+[gaming] trends: 94 items (skipped: reddit: HTTP Error 403: Blocked)
+::warning::[gaming] comments not fetched: HttpError: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/commentThreads?part=snippet&allThreadsRelatedToChannelId=UCqL1Y-01xuiKHaqKGaFMbQw&maxResults=100&order=time&textFormat=plainTex
+::warning::[cyber] comments not fetched: HttpError: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/commentThreads?part=snippet&allThreadsRelatedToChannelId=UCNVwgMHbfoPBbx3OwWz8w7g&maxResults=100&order=time&textFormat=plainTex
+run at 2026-12-12T00:07:06Z (upload)
